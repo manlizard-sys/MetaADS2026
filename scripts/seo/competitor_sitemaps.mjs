@@ -19,11 +19,12 @@ const COMPETITORS = {
 };
 
 const CATS = {
-  pricing: /pric|\/cost|-cost|rates?\b|how-much/,
-  alternatives: /alternative/,
-  versus: /-vs-|\/vs\/|versus|compar/,
-  calculator: /calculator|savings|roi/,
-  healthcare: /medical|dental|dentist|health|chiropract|physical-therap|physiotherap|clinic|patient|hipaa|scribe|optometr|veterinar|therapy|mental|billing|insurance-verif|prior-auth/,
+  // Whole path words only ("corporate", "accelerate" or "android" must not count as pricing or ROI pages).
+  pricing: /(^|[/-])(pricing|prices?|costs?|rates?|how-much)([/-]|$)/,
+  alternatives: /(^|[/-])alternatives?([/-]|$)/,
+  versus: /(^|[/-])(vs|versus|compare|compared|comparisons?)([/-]|$)/,
+  calculator: /(^|[/-])calculators?([/-]|$)/,
+  healthcare: /(^|[/-])(medical|dental|dentists?|healthcare|health-care|chiropract[a-z]*|physical-therap[a-z]*|physiotherap[a-z]*|clinics?|patients?|hipaa|scribes?|optometr[a-z]*|veterinar[a-z]*|insurance-verification|prior-authorization)([/-]|$)/,
   legal: /\blaw\b|law-|lawyer|legal|attorney|paralegal|immigration/,
   accounting: /accounting|accountant|bookkeep|\bcpa\b|cpa-|\btax\b|tax-|finance|financial/,
   real_estate: /real-estate|realtor|realestate|property|mortgage|\bisa\b|transaction-coord/,

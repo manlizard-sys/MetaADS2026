@@ -55,8 +55,8 @@ orchidpros.com/
 
 | Semana | Fechas | Qué | Quién | Por qué ahora |
 |---|---|---|---|---|
-| 1 | 7–13 dic | **Arreglos críticos de la auditoría:** C1 (títulos de salud y marketing), C2 (enlaces 404), C3 (salud en el menú), C4 (tagline del sitio), C6 (quitar el "setup fee" del FAQ). **Configurar** Search Console (propiedad de dominio + sitemap), Bing Webmaster (importar desde GSC) e IndexNow. **Noindex** en las landings de GHL (con tu aprobación); las de Black Friday ya vencieron. Medir PageSpeed con la llave. | Tú | Es lo que más rinde por hora: hoy Google muestra a la página de salud como si fuera de abogados. |
-| 1 | 7–13 dic | **Instalar GA4** en orchidpros.com y en go.orchidpros.com: hoy ninguno de los dos tiene etiqueta de Google (C7 en la auditoría). **Medición orgánica** (sección 4): script de fuente orgánica en los botones a GHL y canal de IA en GA4. | Tú (GA4) + Desarrollo (script) | Sin esto no se puede contar una sola visita ni un solo lead orgánico. |
+| 1 | 7–13 dic | **Arreglos críticos de la auditoría:** C1 (títulos de salud y marketing), C2 (enlaces 404), C3 (salud en el menú), C4 (tagline del sitio). C6 ("setup fee") espera la revisión legal de los Términos. **Revisar** en Site Kit si Search Console ya está conectado, y si no, configurarlo (propiedad de dominio + sitemap), Bing Webmaster (importar desde GSC) e IndexNow. **Noindex** en las landings de GHL (con tu aprobación); las de Black Friday vencen el 1 dic. Medir PageSpeed con la llave. | Tú | Es lo que más rinde por hora: hoy Google muestra a la página de salud como si fuera de abogados. |
+| 1 | 7–13 dic | **Medición orgánica** (sección 4): decidir Calendly o GHL, instalar `scripts/seo/organic_source.js` y crear el canal de IA en la propiedad GA4 **que ya existe**. | Tú | Sin esto no se sabe qué cita vino de Google. |
 | 2 | 14–20 dic | **Publicar la página de salud nueva** (brief 1) con schema Service + FAQPage. Arreglos I2, I4, I6, I7 e I10. Pedir reseñas a clientes reales (ver sección 5). | Diseño + Tú | Mercado prioritario y el de la campaña de Meta. |
 | 3 | 21–27 dic | Texto de **/pricing/** (brief 2) y especificación de la calculadora. Unificar calculadoras de abogados (I8). Noindex o enlaces de huérfanas (I9). | Diseño + Desarrollo | Semana de fiestas: trabajo de escritorio. |
 | 4 | 28 dic – 3 ene | **Publicar /pricing/ y la calculadora.** Reescribir el FAQ con H1, respuestas cortas y FAQPage. | Desarrollo + Tú | Intención comercial alta; además sirve de destino para los anuncios. |
@@ -92,7 +92,7 @@ Todo el texto para el sitio va en inglés de EE. UU. Los datos que hay que confi
 | Secundarias | bilingual medical virtual assistant, HIPAA trained virtual assistant, medical virtual assistant services, remote medical receptionist, insurance verification virtual assistant |
 
 **Secciones (H2), en orden**
-1. **Hero.** Subtítulo: `Dedicated, HIPAA-trained remote staff from Colombia who speak English and Spanish and work your hours. From $15/hour.` Botón principal: `Book a free call` (a `go.orchidpros.com/book-a-call`). Secundario: `See pricing` (a `/pricing/`). Foto real de los fundadores o del equipo, no de banco.
+1. **Hero.** Subtítulo: `Dedicated, HIPAA-trained remote staff from Colombia who speak English and Spanish and work your hours. From $15/hour.` Botón principal: `Book a free call` (al Calendly que usa hoy el sitio, o a GHL si se decide cambiar; sección 4). Secundario: `See pricing` (a `/pricing/`). Foto real de los fundadores o del equipo, no de banco.
 2. **A real person, not a bot.** Dos frases: Orchid da una persona dedicada, no un software de IA. Distingue la página de los resultados de IA que dominan la búsqueda.
 3. **What your medical virtual assistant can handle.** Los 6 roles actuales (billing & coding, insurance verification & prior authorization, scheduling & intake, virtual medical assistant & receptionist, revenue cycle & claims follow-up, bilingual patient communication), cada uno con 2–3 tareas. H3 por rol.
 4. **Why practices choose Orchid.** Seis puntos:
@@ -104,7 +104,7 @@ Todo el texto para el sitio va en inglés de EE. UU. Los datos que hay que confi
    - People choose people (selección humana, no por IA).
 5. **What HIPAA-trained means at Orchid.** Recuadro honesto, con datos del FAQ actual: capacitación en PHI, acceso por roles, acuerdos de confidencialidad y trabajo dentro de los sistemas y políticas de la práctica. **Orchid firma un Business Associate Agreement (BAA)** con la práctica (confirmado el 27 nov 2026). Se dice "HIPAA-trained" y "we sign a BAA"; nunca "HIPAA-compliant".
 6. **By specialty.** Tarjetas con enlace a Dental, Chiropractic & Physical Therapy y, más adelante, otras especialidades.
-7. **What it costs.** `From $15/hour.` Comparación: contratación local de tiempo completo ~$78k/año frente a ~$31k/año con Orchid. Fuente en pie de nota: BLS OEWS May 2025, SOC 43-6014 + BLS ECEC + SHRM cost-per-hire. Enlace a la calculadora. **`$0 to begin`**: no se cobra cuota de inicio. Hay que quitar del FAQ actual el "one-time setup fee" (ver C6 en la auditoría).
+7. **What it costs.** `From $15/hour.` Comparación: contratación local de tiempo completo ~$78k/año frente a ~$31k/año con Orchid. Fuente en pie de nota: BLS OEWS May 2025, SOC 43-6014 + BLS ECEC + SHRM cost-per-hire. Enlace a la calculadora. **`$0 to begin`**, sin agregar "no setup fee" hasta resolver los Términos (C6 en la auditoría).
 8. **How it works.** Los 3 pasos actuales, más el plazo: candidatos en 20 días hábiles (dato del FAQ actual).
 9. **Meet the founders.** Andrea Bolaños (Co-Founder & COO) y Josué Barros, con foto, 2 líneas cada uno y enlace a `/about/`. Si hay video, incrustarlo.
 10. **What practices say.** Solo reseñas reales y verificables (las 4 de Google, con permiso). Si no hay permiso, omitir la sección.
@@ -173,14 +173,14 @@ Yoast ya genera WebPage, Organization y BreadcrumbList. Las respuestas del FAQPa
 **Secciones**
 1. **Starting rate:** `From $15/hour` en grande. Una frase sobre de qué depende el precio: **la experiencia del candidato** (confirmado el 27 nov 2026), y medio tiempo o tiempo completo. No se publican tarifas por rol: el precio exacto se da en la llamada.
 2. **What's included.** Lista tomada de la página actual de salud y del FAQ: recruiting and verification, background screening, onboarding, HR support and coaching, time and accountability tools, replacement protection, business email, phone number and Google Workspace.
-3. **`$0 to begin`.** No se cobra cuota de inicio: la búsqueda de candidatos, las entrevistas y la incorporación no tienen costo previo. Se dice igual en todo el sitio y nunca como oferta "por tiempo limitado", porque no lo es. Se pueden reutilizar las frases "No setup fee" y "Review and interview candidates before committing".
+3. **`$0 to begin`.** En la práctica no se cobra cuota de inicio (confirmado el 27 nov 2026), pero los Términos publicados la exigen al firmar. **Bloqueado:** no publicar "No setup fee" hasta que los Términos y el Service Agreement digan lo mismo (C6).
 4. **U.S. hire vs Orchid (calculadora).** Campos: rol (por defecto, administrative assistant), horas por semana y salario local (opcional). Resultado: costo anual estimado de una contratación local frente a Orchid, con el desglose (salario, beneficios e impuestos patronales, costo de contratación).
    - **Fuentes visibles bajo la calculadora:** BLS OEWS May 2025, SOC 43-6014 (salario); BLS ECEC (beneficios como % de la remuneración); SHRM (costo por contratación). Cada una con su enlace y la fecha de consulta.
    - Valores por defecto que dan ~$78k frente a ~$31k: **~60% menos**. Es la única cifra de ahorro en todo el sitio (decidido el 27 nov 2026). El "40–50%" del video de los fundadores no se repite en texto.
    - **Desarrollo:** JavaScript en un bloque HTML, sin servicios externos. El número se calcula en el navegador. Botón `Book a free call` debajo del resultado.
 5. **How Orchid compares.** Tabla por modelo, no por marca: freelancer de marketplace, agencia offshore (Filipinas), Orchid (Colombia) y empleado local. Filas: horario, idioma, quién maneja RR. HH., reemplazo y rango de precio. Los rangos salen del PDF de competencia del 24 nov 2026, con esa fecha.
 6. **FAQ:**
-   - Is there a setup fee? (No: $0 to begin.)
+   - Is there a setup fee? **Bloqueada hasta resolver C6.**
    - What's included in the hourly rate?
    - What if the hire doesn't work out? (Reemplazo sin costo.)
    - Do you sign a BAA for healthcare practices? (Sí.)
@@ -243,41 +243,37 @@ Yoast ya genera WebPage, Organization y BreadcrumbList. Las respuestas del FAQPa
 | Páginas indexadas / con problemas | Search Console → Indexación | Sitemap enviado frente a indexadas; ninguna URL de go.orchidpros.com indexada | 100% de las páginas nuevas indexadas en ≤14 días |
 | Sesiones orgánicas en páginas de servicio | GA4 → Adquisición de tráfico, canal "Organic Search" + página de destino | Solo páginas de mercado, precios y calculadora | Base en el mes 1 |
 | Clics a la cita desde el sitio | GA4, evento `cta_book_call` (nuevo, ver abajo) | Por página de origen | Base en el mes 1 |
-| **Leads orgánicos** | GoHighLevel: contactos con `utm_source=organic` o `utm_source=ai` (ver abajo) | Excluyendo etiquetas spam/lead-falso, igual que `scripts/ghl.py` | El número que importa; base en el mes 1 |
-| **Citas agendadas orgánicas** | GHL: citas del calendario de esos contactos | Calificadas = "I want to hire" | Igual |
+| **Leads orgánicos** | Calendly: citas con `utm_source` organic o ai (o GHL, según la decisión de la sección 4) | Excluyendo spam y quien busca empleo | El número que importa; base en el mes 1 |
+| **Citas agendadas orgánicas** | Las mismas citas, asistidas y calificadas | Calificadas = quiere contratar | Igual |
 | Tráfico desde IA | GA4, canal personalizado "AI" (abajo) | chatgpt.com, perplexity.ai, copilot.microsoft.com, gemini.google.com, claude.ai | Base |
 | Menciones en IA | Prueba manual mensual (sección 5) | Prompts con Orchid citado / total | ≥2 de 10 al día 90 |
 
 No pongo metas numéricas de leads porque hoy no hay ninguna medición orgánica. Las metas salen del mes 1.
 
-**Cómo se marca el tráfico orgánico en GoHighLevel (Desarrollo, semana 1)**
+**Cómo se marca el tráfico orgánico (semana 1)** · corregido el 30 nov 2026
 
-El formulario y la cita viven en go.orchidpros.com. Si alguien llega de Google a orchidpros.com y hace clic en "Book a free call", GHL solo ve que viene de orchidpros.com y se pierde que era orgánico. La solución:
-1. Un script pequeño en WordPress (en el header, o con un plugin de código como WPCode). En la primera página que ve el visitante, mira `document.referrer`:
-   - google, bing, duckduckgo, yahoo o ecosia → `organic`
-   - chatgpt.com, perplexity.ai, copilot.microsoft.com o gemini.google.com → `ai`
-   - Si la URL ya trae `utm_*` (anuncios), lo respeta.
+Los botones de orchidpros.com van a **Calendly** (`calendly.com/orchid-pros/discovery-call-orchid`) y el formulario de contacto es de Fluent Forms. Ninguna página revisada enlaza a GoHighLevel. Por eso hay que decidir primero:
+- **A. Cambiar los botones a `go.orchidpros.com/book-a-call`.** Anuncios y orgánico quedan en el mismo CRM. Antes hay que quitar de esa página la oferta de Black Friday (hoy está en su título).
+- **B. Seguir con Calendly.** Las citas orgánicas se leen en Calendly, o se conecta Calendly con GHL.
 
-   Guarda la fuente y la página de entrada en una cookie propia por 30 días. No guarda datos personales.
-2. A cada enlace hacia `go.orchidpros.com` le agrega `utm_source=<organic|ai|direct|referral>&utm_medium=<motor>&utm_campaign=seo&utm_content=<página de entrada>`.
-3. GHL ya guarda las UTM del formulario y de la cita (así se leen hoy `utm_content` y `lp_variant`). Hay que crear un Smart List "Leads orgánicos" con `utm_source = organic` y otra para `ai`, y agregar la etiqueta en el workflow "01 - Lead nuevo".
-4. **GA4 (hoy no está instalado en ninguno de los dos sitios; revisado el 27 nov 2026):**
-   - Crear una propiedad GA4 con un solo flujo web para `orchidpros.com`.
-   - **WordPress:** instalar el plugin gratuito **Site Kit by Google** y conectar esa propiedad, o pegar la etiqueta en el header con WPCode.
-   - **GoHighLevel:** en cada funnel o sitio, Settings → Tracking Code → Head, pegar la misma etiqueta de GA4 (el mismo ID `G-…`).
-   - En GA4: Admin → Flujos de datos → Configurar etiqueta → **Configurar dominios**: agregar `orchidpros.com` y `go.orchidpros.com`. Así una visita que pasa del sitio a la cita no se cuenta como dos personas.
-   - Marcar como **eventos clave**: `cta_book_call` (clic en los botones a GHL), el envío del formulario y la página de gracias de la cita.
-   - Agregar un grupo de canales personalizado "AI" con la expresión regular de dominios de IA.
+El script `scripts/seo/organic_source.js` sirve para las dos:
+1. Detecta de dónde llegó la visita: `organic` (buscadores), `ai` (ChatGPT, Perplexity, Copilot, Gemini, Claude), `referral` o `direct`. Respeta las UTM de los anuncios.
+2. Agrega `utm_source`, `utm_medium`, `utm_campaign=seo` y `utm_content=<página de entrada>` a los enlaces y al calendario incrustado.
+3. Envía a GA4 el evento `cta_book_call` al hacer clic en un enlace de cita.
+4. Guarda la fuente solo mientras la pestaña está abierta (`sessionStorage`): no cubre a quien vuelve otro día. Mencionarlo en la política de cookies.
 
-`scripts/ghl.py` puede sumar un conteo de leads con `utm_source=organic` o `ai` al informe de los lunes.
+No marca el formulario de Fluent Forms: para eso hay que agregarle campos ocultos. Pruebas: `node scripts/seo/organic_source.test.mjs` (navegador simulado; falta probarlo en el sitio). Se instala con WPCode, con tu aprobación.
 
----
+**GA4:** ya está en WordPress (`G-YN9ZXD0YBK`, por Site Kit). **No crear otra propiedad.**
+- Si se elige A: pegar esa misma etiqueta en el head de las páginas de GHL y agregar `go.orchidpros.com` en Configurar dominios.
+- Marcar `cta_book_call` como evento clave.
+- Crear el grupo de canales "AI".
 
 ## 5. Visibilidad en buscadores con IA (Copilot/Bing, ChatGPT, Google AI Overviews)
 
 Copilot y la búsqueda de ChatGPT usan en buena parte el índice de Bing. Las AI Overviews usan el de Google. Todo empieza por estar bien indexado y por ser una entidad clara.
 
-1. **Bing primero:** Bing Webmaster + IndexNow en la semana 1. Revisar que nada bloquee a `bingbot`, `OAI-SearchBot`, `GPTBot`, `PerplexityBot` ni `Google-Extended`. **Revisado el 27 nov 2026:** `robots.txt` está abierto, el sitio no pasa por Cloudflare (servidor LiteSpeed) y `scripts/seo/bot_access.mjs` confirma que Googlebot, Bingbot, OAI-SearchBot, ChatGPT-User, GPTBot, PerplexityBot y ClaudeBot reciben la misma página que un navegador (32 pruebas, 0 diferencias). Ese script no detecta bloqueos por IP, así que hay que hacer dos verificaciones más:
+1. **Bing primero:** Bing Webmaster + IndexNow en la semana 1. Revisar que nada bloquee a `bingbot`, `OAI-SearchBot`, `GPTBot`, `PerplexityBot` ni `Google-Extended`. **Revisado el 27 nov 2026:** `robots.txt` está abierto, el sitio no pasa por Cloudflare (servidor LiteSpeed) y `scripts/seo/bot_access.mjs` confirma que Googlebot, Bingbot, OAI-SearchBot, ChatGPT-User, GPTBot, PerplexityBot y ClaudeBot reciben la misma página que un navegador (28 pruebas: 7 bots en la home, salud, `robots.txt` y `llms.txt`; 0 diferencias). Ese script no detecta bloqueos por IP, así que hay que hacer dos verificaciones más:
    - En Search Console y en Bing Webmaster, "Inspeccionar URL" → **probar la URL publicada** en la home y en salud. Si sale "URL disponible", el bot real entra.
    - En el panel del hosting y en cualquier plugin de seguridad (Wordfence, LiteSpeed, el del hosting), buscar opciones como "block AI bots", "bot protection" o reglas por país, y confirmar que no estén activas para estos bots.
    - Repetir `node scripts/seo/bot_access.mjs` cada mes, junto con la prueba de visibilidad en IA.

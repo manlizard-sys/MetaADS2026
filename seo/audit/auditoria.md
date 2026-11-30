@@ -2,6 +2,8 @@
 
 Fecha del rastreo: 27 nov 2026. Solo lectura: no se cambió nada en WordPress, GoHighLevel ni ningún otro sistema.
 
+> **Corregido el 30 nov 2026.** La versión del 27 nov tenía errores: decía que no había GA4 (sí hay), que dos landings eran copias exactas (son las dos variantes de la prueba A/B) y que el "setup fee" solo salía en el FAQ (está en 5 páginas, incluidos los términos legales). Tampoco decía que el sitio agenda por Calendly.
+
 **Cómo se hizo**
 - `scripts/seo/crawl.mjs`: rastrea las 21 URLs del sitemap de Yoast y las 20 páginas publicadas de la API de WordPress (no hay entradas de blog), más los enlaces internos que apuntan fuera de ese grupo.
 - `scripts/seo/ghl_pages.mjs`: revisa las páginas de go.orchidpros.com citadas en este repo.
@@ -30,7 +32,7 @@ La base técnica está sana:
 1. **La página de salud, que es el mercado prioritario, está mal configurada.** Usa el título y la meta descripción de la página de abogados, no está en el menú y no dice HIPAA-trained, ni el precio, ni Colombia o el mismo horario.
 2. **El sitio todavía se presenta como "for Law Firms & Real Estate".** Eso sale en el título de 10 páginas, en el schema del sitio y en `llms.txt`.
 3. **Hay enlaces rotos en la home y en la página de bienes raíces.** En bienes raíces, uno de ellos es probablemente un botón de contacto.
-4. **Las landings de anuncios de go.orchidpros.com son indexables.** Dos de ellas son copias exactas, y las de Black Friday vencen el 1 de diciembre.
+4. **Las landings de anuncios de go.orchidpros.com son indexables**, incluidas las dos variantes de cada prueba A/B de Black Friday (la oferta vence el 1 de diciembre).
 5. **No hay contenido informativo:** 0 entradas de blog. Tampoco hay schema de servicio, FAQ ni de los fundadores.
 
 ---
@@ -46,21 +48,21 @@ La base técnica está sana:
 | C3 | **La página de salud no está en el menú y le llega un solo enlace, con redirección** | El menú "Industries" lista Law Firm, Real Estate y Other professionals. La home enlaza `/healthcare/`, que hace 301 a `/solutions/healthcare/`. Ninguna página del sitio enlaza directo a la URL final. | Agregar "Healthcare" al menú (Apariencia → Menús, o el header de Elementor). Cambiar los enlaces de la home a `/solutions/healthcare/` y `/solutions/marketing-creative/`. | Tú |
 | C4 | **El nombre del sitio dice "for Law Firms & Real Estate"** | Es el sufijo de 10 títulos (por ejemplo, "FAQ - Orchid – Ethical Outsourcing for Law Firms & Real Estate"). También sale en la descripción del schema WebSite y en `llms.txt`, que es lo que leen los buscadores con IA. | Ajustes → Generales → "Descripción corta" (tagline) y Yoast → Ajustes → Site basics. Propuesta: `Bilingual Remote Staff from Colombia`. Dejar el separador de título en `\|`. | Tú |
 | C5 | **La página de salud no usa los diferenciadores** | Su texto no dice HIPAA-trained, "desde $15/hora", Colombia ni el mismo horario de EE. UU. Tiene 431 palabras de contenido, solo 3 preguntas frecuentes y errores de ortografía ("commiting", "proffesionals"). | Reescribirla con el brief del Paso 3. Mientras tanto, corregir los errores de ortografía. | Diseño (texto), Tú (publicar) |
-| C6 | **El FAQ contradice la oferta "$0 to begin"** | `/frequently-asked-questions/` dice "We do charge a one-time setup fee" y explica qué incluye. La página de salud dice "$0 to begin", y en la práctica nunca se cobra (confirmado el 27 nov 2026). | Reescribir las dos respuestas del FAQ ("Are there any hidden fees?" y "What is included in the setup fee?") con "No setup fee: $0 to begin". Lo que hoy describe la cuota (selección, verificación, incorporación) pasa a "What's included". | Tú |
-| C7 | **No hay Google Analytics (GA4) en ninguno de los dos sitios** | Revisado el 27 nov 2026: el HTML de orchidpros.com (WordPress) no tiene ninguna etiqueta `G-…` ni de Google Tag Manager. Las páginas de go.orchidpros.com (GoHighLevel) solo tienen el píxel de Meta. Sin GA4 no se puede medir el tráfico orgánico ni de dónde vienen los leads. | Instalar la misma propiedad GA4 en los dos dominios, con dominios cruzados. Pasos en la sección 4 de `seo/plan.md`. | Tú |
+| C6 | **El "setup fee" contradice "$0 to begin"** | Aparece en 5 páginas: home, FAQ, `/interview-scorecard/`, `/attorney-calculator/` ("pay a full set-up fee") y los **Términos**, que dicen que se paga al firmar (5.1) y no es reembolsable (5.4). La página de salud dice "$0 to begin". El 27 nov se confirmó que en la práctica no se cobra, pero el texto legal publicado dice lo contrario. | **No publicar "No setup fee" todavía.** Primero revisar, con quien maneja lo legal, los Términos y el Service Agreement. Después, cambiar las 5 páginas a la vez con el mismo mensaje. | Tú + legal |
+| C7 | **La conversión no se sigue hasta la cita** | WordPress **sí tiene GA4** (`G-YN9ZXD0YBK`, por Site Kit con la etiqueta `GT-PBGVW83L`; ya estaba el 27 nov). Los botones del sitio van a **Calendly** y ninguna página revisada enlaza a go.orchidpros.com. En 7 páginas de GoHighLevel revisadas no hay etiqueta de Google en el HTML. | **No crear otra propiedad ni otro flujo de GA4:** duplicaría las visitas. Usar la existente. Elegir si el sitio agenda por Calendly o por GHL, e instalar el script de la sección 4 de `seo/plan.md`. | Tú |
 
 ### Importante (próximas 2–4 semanas)
 
 | # | Problema | Evidencia | Arreglo | Quién |
 |---|---|---|---|---|
-| I1 | **Landings de anuncios indexables y duplicadas** | Ninguna página de go.orchidpros.com tiene `noindex` (ver sección 4). `practices-free-month` y `practices-free-month-page-865761` son idénticas (2,301 palabras). Las de Black Friday vencen el 1 dic. | Poner noindex como en la sección 4. Necesita tu aprobación. | Tú (GHL) |
+| I1 | **Landings de anuncios indexables** | Ninguna tiene `noindex` en el head (sección 4). `practices-free-month` y `business-free-month` redirigen (302) al azar a dos variantes cada una, por la prueba A/B. Vencen el 1 dic. | Poner noindex en las **cuatro variantes** y en las demás. | Tú (GHL) |
 | I2 | **9 páginas sin meta descripción** | cookie-policy, frequently-asked-questions, privacy-policy-2, guillermo-enmovimiento, solutions, iwill-orchid, interview-scorecard, attorney-calculator y terms-and-conditions. | Escribir una descripción de 120–155 caracteres en Yoast para FAQ, solutions, interview-scorecard y las calculadoras. Las páginas legales pueden quedar sin descripción. | Tú |
 | I3 | **12 títulos pasan de 60 caracteres** | Van de 62 a 85 caracteres y Google los corta. En 9 la causa es el sufijo de C4; los otros 3 son los títulos copiados de C1. | Se corrige con C4 y C1. Revisar después en `urls.csv` (columna `title_len`). | Tú |
 | I4 | **Faltan H1 en páginas clave** | About, FAQ y las 3 páginas legales tienen 0 H1. La home usa "Buy Your Time Back", que no dice qué vende Orchid. | About: H1 `About Orchid: Bilingual Remote Staffing from Colombia`. FAQ: `Orchid FAQ: Hiring Remote Bilingual Staff`. En Elementor, cambiar la etiqueta del encabezado principal a H1. Para la home, ver el brief del Paso 3. | Tú |
 | I5 | **Schema mínimo** | Solo hay el schema por defecto de Yoast (Organization, WebSite, WebPage y BreadcrumbList). No hay Service, FAQPage ni Person para los fundadores. Organization no tiene teléfono, email, fundadores ni área de servicio. | Organization con `founder`, `contactPoint` (+1 973-283-5923, info@orchidpros.com) y `areaServed` US/CA. `Service` en cada página de mercado. `FAQPage` en `/frequently-asked-questions/`; ojo: Google ya casi no muestra FAQ enriquecidos, sirve sobre todo para Bing y la IA. `Person` en About. Se hace con un widget HTML de Elementor por página que lleva el bloque JSON-LD, sin plugins pagos; el plan (`seo/plan.md`) trae el JSON listo. | Desarrollo |
 | I6 | **El sitemap y llms.txt incluyen el pie de página de Elementor** | `/elementor-hf/footer/` está en el sitemap (`elementor-hf-sitemap.xml`) y en `llms.txt`, y hace 301 a la home. | Yoast → Ajustes → Content types → "Elementor Header & Footer" → "Show in search results" en **off**. | Tú |
 | I7 | **llms.txt incompleto y desactualizado** | Lista solo 5 páginas (Work with us, Home, Terms, Healthcare, Marketing) y dice "for Law Firms & Real Estate". | Yoast → Site features → llms.txt → elegir las páginas a mano: home, healthcare, law-firm, real-estate, other-professionals, about, FAQ y contact. Se actualiza solo con C4. | Tú |
-| I8 | **Dos calculadoras de abogados duplicadas y huérfanas** | `/attorney-calculator/` y `/attorney-income-calculator/` hacen lo mismo y no reciben ningún enlace interno. | Quedarse con `/attorney-income-calculator/`, que tiene título y descripción. Hacer 301 de la otra con el plugin gratuito Redirection, y enlazarla desde `/law-firm/`. | Tú |
+| I8 | **Dos calculadoras de abogados duplicadas y huérfanas** | `/attorney-calculator/` y `/attorney-income-calculator/` tratan el mismo tema y no reciben enlaces internos. `/attorney-calculator/` incluye además una promoción con términos propios. | Quedarse con `/attorney-income-calculator/`, que tiene título y descripción. Si la promoción de la otra ya terminó, hacerle 301 con el plugin gratuito Redirection. Enlazar la primera desde `/law-firm/`. | Tú |
 | I9 | **Páginas huérfanas e indexables** | `guillermo-enmovimiento`, `iwill-orchid` e `interview-scorecard` no reciben ningún enlace del sitio. | Si las dos primeras son de alianzas o campañas, ponerles noindex en Yoast → Avanzado. `interview-scorecard` es un recurso útil: enlazarla desde About o desde una guía. | Tú |
 | I10 | **Datos de contacto y de marca inconsistentes** | El pie de página dice "proffesionals with law and real estate teams" y el horario "Mon–Tues… Fri" no incluye miércoles ni jueves. En el schema, Instagram es `instagram.com/orchid.pros`, pero el brief dice `@orchidpros.staffing`. La foto de los fundadores dice "Andrea and Josue Bolanos" (el apellido es Barros). En About aparece "and and pending admissi…". | Corregir el pie de página y la descripción de la foto. En Yoast → Ajustes → Site representation, cambiar Instagram a `https://www.instagram.com/orchidpros.staffing/` (el correcto, confirmado el 27 nov 2026) y usar ese usuario en todas partes. | Tú |
 | I11 | **Velocidad sin medir; la home es pesada** | PageSpeed falló: cuota pública agotada. Indicadores del HTML de la home: 342 KB de HTML, 17 scripts, 35 hojas de estilo, 101 KB de CSS en línea y 58 imágenes. El servidor responde rápido (~180 ms). | Medir con la llave (sección 3). Los arreglos típicos en Elementor y Astra son cargar solo los recursos que se usan, posponer el JavaScript, convertir imágenes a WebP con medidas fijas y precargar la imagen principal. | Desarrollo |
@@ -95,7 +97,7 @@ Si prefieres no crear la llave, corre las 6 URLs a mano en https://pagespeed.web
 
 ## 4. go.orchidpros.com (GoHighLevel)
 
-`robots.txt` vacío, y `sitemap.xml` responde 200 pero sin ninguna URL. Ninguna página tiene `noindex` ni `X-Robots-Tag`. Detalle en [`ghl_pages.csv`](ghl_pages.csv).
+`robots.txt` vacío, y `sitemap.xml` responde 200 pero sin ninguna URL. Ninguna página tiene `noindex` en el head ni `X-Robots-Tag`. `book-a-call-thanks` tiene uno dentro de un bloque de código en el cuerpo: no es confiable, hay que ponerlo en el head. Detalle en [`ghl_pages.csv`](ghl_pages.csv).
 
 | Página | Qué es | Palabras | ¿noindex hoy? | Recomendación |
 |---|---|---|---|---|
@@ -103,10 +105,12 @@ Si prefieres no crear la llave, corre las 6 URLs a mano en https://pagespeed.web
 | /hire-form | solo formulario | 94 | No | **noindex** |
 | /hire-50off | oferta 50% (nov) | 1,429 | No | **noindex** |
 | /50off-form | solo formulario 50% | 1,477 | No | **noindex** |
-| /practices-free-month | BF salud | 2,301 | No | **noindex** (vence el 1 dic y repite el contenido de la página de salud) |
-| /practices-free-month-page-865761 | copia exacta de la anterior | 2,301 | No | **noindex** o borrarla si ya no se usa |
-| /business-free-month | BF emprendedores | 447 | No | **noindex** |
-| /business-free-month-page | variante larga | 1,548 | No | **noindex** |
+| /practices-free-month | BF salud: redirige (302) a una de las dos variantes | — | — | El noindex va en las variantes |
+| /practices-free-month-page | variante corta, salud | 518 | No | **noindex** |
+| /practices-free-month-page-865761 | variante larga, salud | 2,301 | No | **noindex** |
+| /business-free-month | BF emprendedores: redirige (302) a una de las dos variantes | — | — | El noindex va en las variantes |
+| /practices-free-month-page-678510 | variante corta, **emprendedores** (pese al nombre) | 447 | No | **noindex** |
+| /business-free-month-page | variante larga, emprendedores | 1,548 | No | **noindex** |
 | /practices-free-month-thanks, /business-free-month-thanks, /book-a-call-thanks, /brief-thanks | páginas de gracias | 33–186 | No | **noindex, nofollow**. Además, si se indexan, entran visitas sin conversión que ensucian la medición. |
 | /book-a-call | agendar llamada | 325 | No | **noindex**. La página para buscadores debe ser `/contact/` en el sitio principal. |
 | /brief | registro a The Delegate Brief | 301 | No | **noindex** aquí, y crear `orchidpros.com/the-delegate-brief/` en WordPress con el formulario incrustado y el archivo de ediciones (contenido que sí posiciona). |

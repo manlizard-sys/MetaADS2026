@@ -1,11 +1,11 @@
 {
-  "fetched_at": "2026-11-27T16:12:22.083Z",
+  "fetched_at": "2026-11-30T18:10:27.279Z",
   "note": "Conteos por patrón en la ruta de la URL; una URL puede caer en varias categorías. 0 URLs = sitemap no encontrado o bloqueado.",
   "results": [
     {
       "competitor": "Wing Assistant",
       "domain": "wingassistant.com",
-      "total_urls": 1018,
+      "total_urls": 1019,
       "sitemaps_found": 7,
       "examples": {
         "pricing": [
@@ -36,20 +36,18 @@
           "/blog/prialto-vs-wing/"
         ],
         "calculator": [
-          "/blog/virtual-executive-assistant-roi/",
-          "/android-developer/",
           "/mgma-calculator/",
           "/roi-calculator/"
         ],
         "healthcare": [
+          "/blog/healthcare-va-agencies/",
           "/blog/philippines-medical-virtual-assistant/",
           "/blog/hipaa-compliant-virtual-assistant/",
           "/blog/what-is-a-medical-scribe/",
           "/blog/medical-billing-outsourcing/",
           "/blog/healthcare-virtual-assistant-salary/",
           "/blog/medical-va-services-for-clinics/",
-          "/blog/medical-virtual-assistant-services/",
-          "/blog/healthcare-bpo-services/"
+          "/blog/medical-virtual-assistant-services/"
         ],
         "legal": [
           "/blog/virtual-legal-assistant/",
@@ -108,28 +106,28 @@
           "/bilingual-healthcare-virtual-assistant/"
         ],
         "guide_blog": [
+          "/blog/virtual-assistant-outsourcing-companies/",
           "/blog/timeboxing/",
           "/blog/growth-mindset-business/",
           "/blog/best-virtual-executive-assistant-services/",
           "/blog/how-much-hire-cpa/",
+          "/blog/healthcare-va-agencies/",
           "/blog/best-virtual-assistant-companies-2/",
-          "/blog/executive-assistant-agency-for-executives/",
-          "/blog/wing-assistant-real-estate-reviews/",
-          "/blog/virtual-assistant-companies-in-the-philippines/"
+          "/blog/executive-assistant-agency-for-executives/"
         ]
       },
-      "pricing": 16,
+      "pricing": 14,
       "alternatives": 5,
       "versus": 95,
-      "calculator": 4,
-      "healthcare": 124,
+      "calculator": 2,
+      "healthcare": 116,
       "legal": 11,
       "accounting": 29,
       "real_estate": 32,
       "small_business": 43,
       "country_region": 17,
       "bilingual": 4,
-      "guide_blog": 543
+      "guide_blog": 544
     },
     {
       "competitor": "Wishup",
@@ -142,8 +140,8 @@
           "/blog/myoutdesk-pricing/",
           "/blog/zirtual-pricing/",
           "/blog/time-etc-pricing/",
-          "/blog/cost-of-poor-delegation/",
           "/blog/wing-assistant-pricing/",
+          "/blog/cost-of-poor-delegation/",
           "/blog/belay-virtual-assistant-pricing/",
           "/blog/virtual-receptionist-pricing/"
         ],
@@ -164,59 +162,59 @@
           "/blog/wishup-vs-freeup-comparing-two-different-models-for-hiring-virtual-assistants/",
           "/blog/prialto-vs-belay/",
           "/blog/coverdesk-vs-wishup/",
-          "/blog/wishup-vs-medva-healthcare-virtual-assistants/",
-          "/blog/wishup-vs-myoutdesk-virtual-assistant/"
+          "/blog/wishup-vs-myoutdesk-virtual-assistant/",
+          "/blog/what-should-i-delegate-to-a-virtual-assistant-vs-an-ai-assistant/"
         ],
         "calculator": [],
         "healthcare": [
-          "/service/answering-service-for-healthcare",
-          "/service/accountant-for-dentists",
-          "/service/patient-management",
-          "/service/virtual-medical-scribe",
-          "/service/legal-billing-virtual-assistant",
-          "/service/virtual-assistant-medical-billing",
-          "/service/healthcare-bookkeeping",
-          "/service/medical-transcription-services"
+          "/blog/virtual-assistant-for-healthcare-reputation-management/",
+          "/blog/virtual-assistant-for-longevity-clinics/",
+          "/blog/virtual-assistant-for-medical-billing-companies/",
+          "/blog/how-to-automate-healthcare-workflows-with-a-virtual-assistant/",
+          "/blog/virtual-assistant-for-medical-courier-companies/",
+          "/blog/medical-virtual-assistant-for-podiatrists/",
+          "/blog/medical-virtual-assistant-for-urologists/",
+          "/blog/virtual-assistant-for-medical-supply-distributors/"
         ],
         "legal": [
-          "/service/bookkeeping-for-law-firms",
-          "/service/legal-research-virtual-assistant",
-          "/service/law-firm-client-intake-va",
-          "/service/legal-document-preparation-va",
-          "/service/legal-billing-virtual-assistant",
           "/blog/top-legal-outsourcing-companies/",
           "/blog/legal-operations-management/",
-          "/blog/how-virtual-assistants-support-personal-injury-law-firms/"
+          "/blog/how-legal-virtual-assistants-help-family-law-attorneys-manage-cases/",
+          "/blog/how-virtual-assistants-support-personal-injury-law-firms/",
+          "/blog/law-firm-virtual-receptionist/",
+          "/blog/law-firm-operations-va-case-study/",
+          "/blog/criminal-law-firm-gets-the-right-virtual-assistant/",
+          "/blog/how-virtual-assistants-help-immigration-law-firms-manage-workflows/"
         ],
         "accounting": [
-          "/service/accountant-for-ecommerce",
-          "/service/bookkeeping-for-law-firms",
-          "/service/accountant-for-dentists",
-          "/service/daycare-bookkeeping",
-          "/service/bookkeeping-automation-va",
-          "/service/real-estate-accounting",
-          "/service/financial-advisor-virtual-assistant",
-          "/service/accountant-for-amazon-sellers"
+          "/hire/virtual-bookkeeper",
+          "/hire/virtual-assistant-for-accountants",
+          "/blog/virtual-accounting-services-for-car-dealerships/",
+          "/blog/best-bookkeeping-software/",
+          "/blog/bookkeeping-for-auto-repair-shops/",
+          "/blog/outsource-bookkeeping-services/",
+          "/blog/year-end-bookkeeping-checklist/",
+          "/blog/bookkeeping-for-home-builders/"
         ],
         "real_estate": [
-          "/service/real-estate-transaction-coordinator",
-          "/service/real-estate-accounting",
           "/blog/hire-real-estate-workflow-automation-virtual-assistant/",
           "/blog/what-does-a-real-estate-virtual-assistant-do/",
           "/blog/tasks-you-can-outsource-to-your-real-estate-virtual-assistant/",
           "/blog/real-estate-va-increased-sales-efficiency/",
           "/blog/real-estate-virtual-assistant-streamlines-compliance-and-bookings/",
-          "/blog/real-estate-virtual-assistant-listing-management/"
+          "/blog/real-estate-virtual-assistant-listing-management/",
+          "/blog/top-lead-generation-tasks-for-your-real-estate-virtual-assistant/",
+          "/blog/real-estate-virtual-assistant-for-virtual-wholesaling-real-estate/"
         ],
         "small_business": [
-          "/service/accountant-for-ecommerce",
-          "/service/ecommerce-catalogue-management",
-          "/service/ecommerce-vendor-management",
-          "/service/ecommerce-inventory-management",
           "/blog/ecommerce-virtual-assistant-handled-inventory-management/",
           "/blog/bookkeeping-for-startups/",
           "/blog/how-a-virtual-assistant-rebuilt-ecommerce-catalog-operations/",
-          "/blog/hire-a-bookkeeper-for-small-business/"
+          "/blog/hire-a-bookkeeper-for-small-business/",
+          "/blog/ecommerce-brand-beat-accounting-stress-with-a-virtual-assistant/",
+          "/blog/how-a-virtual-assistant-helped-healthcare-startup-regain-time-and-control/",
+          "/blog/ecommerce-customer-service-outsourcing/",
+          "/blog/best-fiverr-alternatives-for-businesses-and-entrepreneurs/"
         ],
         "country_region": [
           "/blog/offshore-shared-services-in-india/",
@@ -228,21 +226,21 @@
         ],
         "bilingual": [],
         "guide_blog": [
-          "/blog/outsource-industry-specific-business-operations/",
+          "/blog/ecommerce-virtual-assistant-handled-inventory-management/",
           "/blog/virtual-assistant-for-hvac-company/",
           "/blog/virtual-assistant-for-pediatricians/",
           "/blog/virtual-assistant-for-healthcare-reputation-management/",
-          "/blog/executive-assistant-staffing-agency/",
           "/blog/time-etc-vs-belay/",
-          "/blog/ecommerce-virtual-assistant-handled-inventory-management/",
-          "/blog/virtual-assistant-for-drywall-contractors/"
+          "/blog/executive-assistant-staffing-agency/",
+          "/blog/outsource-industry-specific-business-operations/",
+          "/blog/virtual-assistant-for-roofing-company/"
         ]
       },
       "pricing": 13,
       "alternatives": 8,
       "versus": 39,
       "calculator": 0,
-      "healthcare": 73,
+      "healthcare": 70,
       "legal": 16,
       "accounting": 76,
       "real_estate": 22,
@@ -274,7 +272,7 @@
           "/clinical-medical-assistant-vs-medical-assistant/",
           "/in-house-vs-virtual-admin-support-which-saves-more-for-general-practices/",
           "/medical-virtual-receptionist-vs-answering-service-which-is-better/",
-          "/10-best-medical-coding-companies-for-2026-comparing-top-agencies-and-virtual-solutions/"
+          "/medical-assistant-vs-dental-assistant/"
         ],
         "calculator": [
           "/medical-practice-calculators/"
@@ -301,9 +299,9 @@
       },
       "pricing": 6,
       "alternatives": 0,
-      "versus": 11,
+      "versus": 10,
       "calculator": 1,
-      "healthcare": 163,
+      "healthcare": 155,
       "legal": 0,
       "accounting": 0,
       "real_estate": 0,
@@ -319,16 +317,13 @@
       "sitemaps_found": 7,
       "examples": {
         "pricing": [
-          "/resources/news/medical-virtual-assistant-provider-medva-celebrates-growth-milestonesrapid-expansion-propels-medva/",
           "/resources/news/medva-expands-with-launch-of-bizva-brings-virtual-assistant-efficiency-and-cost-savings/",
           "/resources/blogs/pricing/"
         ],
         "alternatives": [],
         "versus": [],
         "calculator": [
-          "/resources/news/medva-expands-with-launch-of-bizva-brings-virtual-assistant-efficiency-and-cost-savings/",
-          "/virtual-assistant-savings-calculator/",
-          "/resources/blogs/whats-the-potential-roi-of-hiring-a-medical-virtual-assistant/"
+          "/virtual-assistant-savings-calculator/"
         ],
         "healthcare": [
           "/resources/news/medva-2000-virtual-assistants-healthcare-efficiency/",
@@ -336,9 +331,9 @@
           "/resources/news/medical-virtual-assistant-provider-medva-celebrates-growth-milestonesrapid-expansion-propels-medva/",
           "/resources/news/medva-awarded-healthcare-virtual-assistant-company-of-2024/",
           "/healthcare-systems/vas-for-healthcare-systems/",
-          "/virtual-assistant-specialties/psychiatry-mental-health/",
           "/virtual-assistant-skillsets/remote-patient-monitoring/",
-          "/virtual-assistant-skillsets/virtual-medical-claims/"
+          "/virtual-assistant-skillsets/virtual-medical-claims/",
+          "/healthcare-systems/"
         ],
         "legal": [],
         "accounting": [],
@@ -359,11 +354,11 @@
           "/resources/news/medva-awarded-healthcare-virtual-assistant-company-of-2024/"
         ]
       },
-      "pricing": 3,
+      "pricing": 2,
       "alternatives": 0,
       "versus": 0,
-      "calculator": 3,
-      "healthcare": 47,
+      "calculator": 1,
+      "healthcare": 43,
       "legal": 0,
       "accounting": 0,
       "real_estate": 0,
@@ -444,11 +439,7 @@
           "/blog/in-house-vs-bpo-healthcare-operations/",
           "/blog/insourcing-vs-outsourcing-strategy-guide/"
         ],
-        "calculator": [
-          "/blog/healthcare-virtual-assistant-roi-hours-saved-by-specialty-in-2026/",
-          "/blog/how-to-calculate-the-true-roi-of-healthcare-outsourcing-a-5-step-framework/",
-          "/blog/outsourcing-cost-savings-formula/"
-        ],
+        "calculator": [],
         "healthcare": [
           "/healthcare/",
           "/healthcare/ai-patient-support/",
@@ -504,8 +495,8 @@
       "pricing": 16,
       "alternatives": 0,
       "versus": 16,
-      "calculator": 3,
-      "healthcare": 241,
+      "calculator": 0,
+      "healthcare": 210,
       "legal": 2,
       "accounting": 5,
       "real_estate": 1,
@@ -535,16 +526,10 @@
           "/virtual-assistants-vs-ai-tools-which-support-solution-is-better/"
         ],
         "calculator": [
-          "/is-a-real-estate-va-an-expense-or-an-investment-breaking-down-the-roi-for-your-agency/",
           "/savings-calculator/"
         ],
         "healthcare": [
-          "/the-fundamentals-of-being-a-virtual-assistant/",
-          "/types-of-virtual-assistants-health-and-wellness-biz/",
-          "/17-health-and-wellness-business-ideas/",
-          "/virtual-assistant-for-health-coaches/",
-          "/complete-guide-healthcare-virtual-assistant-skills/",
-          "/health-and-wellness-business-trends/"
+          "/complete-guide-healthcare-virtual-assistant-skills/"
         ],
         "legal": [
           "/the-essential-role-of-a-virtual-legal-assistant-in-the-legal-services-industry/",
@@ -601,8 +586,8 @@
       "pricing": 6,
       "alternatives": 0,
       "versus": 3,
-      "calculator": 2,
-      "healthcare": 6,
+      "calculator": 1,
+      "healthcare": 1,
       "legal": 14,
       "accounting": 6,
       "real_estate": 11,
@@ -647,10 +632,7 @@
           "/blog/executive-assistant-vs-administrative-assistant",
           "/blog/executive-assistant-vs-virtual-assistant"
         ],
-        "calculator": [
-          "/blog/cost-savings-latam-remote-staffing",
-          "/roles/android-developer"
-        ],
+        "calculator": [],
         "healthcare": [
           "/hipaa-virtual-assistant",
           "/blog/dental-billing-companies",
@@ -664,12 +646,12 @@
         "legal": [
           "/blog/interview-questions-for-a-legal-assistant",
           "/blog/law-firm-answering-service",
+          "/blog/law-firm-bookkeeping",
           "/blog/law-firm-virtual-assistant",
           "/blog/legal-intake-services",
           "/blog/legal-staffing-solutions",
           "/blog/paralegal-job-description",
-          "/blog/paralegal-vs-legal-assistant",
-          "/blog/virtual-legal-assistant-cost"
+          "/blog/paralegal-vs-legal-assistant"
         ],
         "accounting": [
           "/blog/accounting-staffing-agencies",
@@ -685,21 +667,21 @@
           "/blog/hire-real-estate-virtual-assistant",
           "/blog/property-management-virtual-assistant",
           "/blog/real-estate-transaction-coordinator",
-          "/blog/real-estate-virtual-assistant",
           "/roles/bookkeeper-real-estate-agents",
           "/roles/property-management-virtual-assistant",
           "/roles/real-estate-isa",
-          "/roles/real-estate-virtual-assistant"
+          "/roles/real-estate-virtual-assistant",
+          "/roles/social-media-manager-real-estate-agents"
         ],
         "small_business": [
           "/blog/answering-service-for-small-business",
           "/blog/bookkeeping-for-startups",
           "/blog/bookkeeping-services-for-small-business",
+          "/blog/ecommerce-bookkeeping",
           "/blog/ecommerce-customer-service-outsourcing",
           "/blog/ecommerce-outsourcing",
           "/blog/ecommerce-virtual-assistant-services",
-          "/blog/virtual-assistant-for-small-business",
-          "/roles/ecommerce-customer-service-specialist"
+          "/blog/virtual-assistant-for-small-business"
         ],
         "country_region": [
           "/nearshore-staffing",
@@ -730,15 +712,15 @@
           "/blog/ai-automation-services"
         ]
       },
-      "pricing": 40,
+      "pricing": 39,
       "alternatives": 15,
       "versus": 41,
-      "calculator": 2,
-      "healthcare": 21,
-      "legal": 12,
-      "accounting": 29,
-      "real_estate": 14,
-      "small_business": 11,
+      "calculator": 0,
+      "healthcare": 20,
+      "legal": 13,
+      "accounting": 30,
+      "real_estate": 13,
+      "small_business": 12,
       "country_region": 50,
       "bilingual": 6,
       "guide_blog": 265
@@ -746,7 +728,7 @@
     {
       "competitor": "Virtual Latinos",
       "domain": "www.virtuallatinos.com",
-      "total_urls": 622,
+      "total_urls": 623,
       "sitemaps_found": 6,
       "examples": {
         "pricing": [
@@ -775,9 +757,7 @@
           "/blog/virtual-assistant-vs-call-center-agent/",
           "/blog/executive-assistant-vs-virtual-assistant/"
         ],
-        "calculator": [
-          "/blog/cost-savings-with-real-estate-assistants/"
-        ],
+        "calculator": [],
         "healthcare": [
           "/blog/hipaa-compliant-virtual-assistant/",
           "/blog/outsource-medical-billing/",
@@ -855,11 +835,11 @@
           "/blog/bilingual-legal-intake-bottlenecks/"
         ]
       },
-      "pricing": 22,
+      "pricing": 20,
       "alternatives": 4,
       "versus": 20,
-      "calculator": 1,
-      "healthcare": 17,
+      "calculator": 0,
+      "healthcare": 16,
       "legal": 74,
       "accounting": 11,
       "real_estate": 26,
@@ -871,7 +851,7 @@
     {
       "competitor": "CallForce",
       "domain": "callforce.global",
-      "total_urls": 337,
+      "total_urls": 335,
       "sitemaps_found": 2,
       "examples": {
         "pricing": [
@@ -905,11 +885,11 @@
           "/calculator/",
           "/tools/medicare-aep-staffing-calculator/",
           "/tools/cpqm-calculator/",
-          "/blog/sdr-outsourcing-roi-math-2026/",
           "/calculator/medicare/",
           "/calculator/solar/",
           "/calculator/b2b-sdr/",
-          "/calculator/home-services/"
+          "/calculator/home-services/",
+          "/tools/erlang-calculator/"
         ],
         "healthcare": [
           "/blog/healthcare-call-center-outsourcing/",
@@ -986,7 +966,7 @@
       "pricing": 24,
       "alternatives": 5,
       "versus": 23,
-      "calculator": 13,
+      "calculator": 12,
       "healthcare": 16,
       "legal": 2,
       "accounting": 6,
@@ -994,12 +974,12 @@
       "small_business": 8,
       "country_region": 27,
       "bilingual": 7,
-      "guide_blog": 124
+      "guide_blog": 121
     },
     {
       "competitor": "Rose Talent",
       "domain": "rosetalentsolutions.io",
-      "total_urls": 741,
+      "total_urls": 769,
       "sitemaps_found": 1,
       "examples": {
         "pricing": [
@@ -1010,7 +990,7 @@
           "/blog/bilingual-virtual-assistant-cost-comparison",
           "/blog/cost-of-bad-hire-roi-hiring-mistakes-employee-retention",
           "/blog/cost-of-hiring-a-junior-bdr-2025",
-          "/blog/cost-of-hiring-sales-development-reps"
+          "/blog/cost-of-hiring-a-virtual-assistant-in-the-usa"
         ],
         "alternatives": [],
         "versus": [
@@ -1023,25 +1003,16 @@
           "/blog/compare-platforms-for-hiring-remote-exec-assistants",
           "/blog/cost-of-outsourced-dermatology-billing-vs-in-house"
         ],
-        "calculator": [
-          "/blog/bilingual-virtual-assistant-roi",
-          "/blog/cost-of-bad-hire-roi-hiring-mistakes-employee-retention",
-          "/blog/cost-savings-benchmarks",
-          "/blog/hire-ai-developers-mexico-android-app-developers",
-          "/blog/hire-nearshore-react-developers-android-app-developers",
-          "/blog/hire-virtual-assistant-for-marketing-uk-adoption-rates-cost-savings-and-roi-data",
-          "/blog/how-to-measure-the-roi-of-an-outsourced-sdr-program",
-          "/blog/nearshore-mobile-developer-ios-and-android"
-        ],
+        "calculator": [],
         "healthcare": [
           "/blog/accounts-receivable-follow-up-medical-billing-outsourcing",
-          "/blog/athenahealth-virtual-billing-assistant-services",
           "/blog/average-monthly-cost-for-remote-dental-virtual-assistant",
           "/blog/best-medical-billing-virtual-assistant-services-2026",
           "/blog/best-virtual-assistant-for-dental-practice",
           "/blog/best-virtual-medical-scribe-services-2026",
           "/blog/best-virtual-medical-scribes",
-          "/blog/can-a-virtual-medical-scribe-use-epic-or-cerner"
+          "/blog/can-a-virtual-medical-scribe-use-epic-or-cerner",
+          "/blog/chiropractic-office-virtual-assistant"
         ],
         "legal": [
           "/blog/best-virtual-paralegal-services-for-solo-attorneys-2026",
@@ -1081,7 +1052,7 @@
           "/blog/best-nearshore-bookkeeping-services-for-us-startups",
           "/blog/best-nearshore-sdr-services-for-b2b-startups",
           "/blog/best-nearshore-staffing-agencies-for-startups",
-          "/blog/best-virtual-assistant-services-for-us-small-businesses"
+          "/blog/best-nearshoring-companies-for-startups"
         ],
         "country_region": [
           "/blog/accountants-latin-america",
@@ -1112,34 +1083,34 @@
           "/blog/accounting-practice-hr-management-hiring-staff-retention"
         ]
       },
-      "pricing": 80,
+      "pricing": 84,
       "alternatives": 0,
       "versus": 55,
-      "calculator": 11,
-      "healthcare": 55,
+      "calculator": 0,
+      "healthcare": 52,
       "legal": 19,
-      "accounting": 120,
+      "accounting": 123,
       "real_estate": 20,
-      "small_business": 39,
-      "country_region": 254,
+      "small_business": 41,
+      "country_region": 265,
       "bilingual": 6,
-      "guide_blog": 692
+      "guide_blog": 720
     },
     {
       "competitor": "VA Masters",
       "domain": "vamasters.com",
-      "total_urls": 1667,
+      "total_urls": 1672,
       "sitemaps_found": 8,
       "examples": {
         "pricing": [
-          "/from-corporate-to-va-agency-founder-how-joyce-built-gtq-global-support/",
           "/pricing-analyst-virtual-assistant/",
           "/conversion-rate-optimization-specialist-virtual-assistants/",
           "/ukraine-developer-rates-2026/",
           "/software-development-outsourcing-rates-by-country/",
           "/cost-to-build-mvp-eastern-europe/",
           "/cost-to-hire-development-team-ukraine/",
-          "/bpo-industry-salary-rates-philippines-2026/"
+          "/bpo-industry-salary-rates-philippines-2026/",
+          "/how-much-does-amazon-virtual-assistant-cost/"
         ],
         "alternatives": [
           "/20four7va-alternatives/",
@@ -1162,24 +1133,24 @@
           "/philippines-vs-pakistan-outsourcing/"
         ],
         "calculator": [
-          "/10-tasks-to-delegate-to-a-virtual-assistant-with-roi-estimates-va-masters/",
-          "/hire-mobile-app-developer-ios-android-virtual-assistants/",
-          "/roi-hiring-virtual-assistant-real-numbers/",
-          "/ecommerce-virtual-assistant-statistics-adoption-roi/",
-          "/outsourcing-roi-statistics-real-company-numbers/",
           "/time-savings-calculator-va-agency-vs-diy-hiring-va-masters/",
-          "/outsourcing-philippines-cost-savings/",
-          "/filipino-va-cost-savings-calculator-see-how-much-you-can-save-in-2025/"
+          "/filipino-va-cost-savings-calculator-see-how-much-you-can-save-in-2025/",
+          "/virtual-assistant-roi-calculator-calculate-your-va-investment-returns-va-masters/",
+          "/recruitment-cost-comparison-calculator-in-house-vs-va-masters-2025/",
+          "/time-value-calculator-how-much-is-your-time-really-worth-va-masters/",
+          "/operational-efficiency-calculator-measure-va-impact-on-processes-va-masters/",
+          "/calculator/delegation-calculator/",
+          "/calculator/"
         ],
         "healthcare": [
-          "/environmental-impact-remote-outsourcing/",
-          "/billing-collections-virtual-assistant/",
           "/home-health-care-virtual-assistant/",
-          "/telehealth-virtual-assistant/",
           "/veterinary-virtual-assistant/",
           "/best-outsourcing-companies-healthcare/",
           "/hipaa-compliant-virtual-assistant/",
-          "/best-medical-virtual-assistant-services/"
+          "/best-medical-virtual-assistant-services/",
+          "/dental-lab-virtual-assistant/",
+          "/medical-billing-virtual-assistant/",
+          "/optometry-virtual-assistant/"
         ],
         "legal": [
           "/outsource-legal-support-philippines/",
@@ -1239,15 +1210,15 @@
           "/blog/"
         ]
       },
-      "pricing": 65,
+      "pricing": 64,
       "alternatives": 31,
       "versus": 96,
-      "calculator": 14,
-      "healthcare": 45,
+      "calculator": 9,
+      "healthcare": 35,
       "legal": 19,
       "accounting": 47,
       "real_estate": 56,
-      "small_business": 52,
+      "small_business": 53,
       "country_region": 87,
       "bilingual": 2,
       "guide_blog": 1
@@ -1255,7 +1226,7 @@
     {
       "competitor": "Hire Overseas",
       "domain": "www.hireoverseas.com",
-      "total_urls": 525,
+      "total_urls": 528,
       "sitemaps_found": 1,
       "examples": {
         "pricing": [
@@ -1269,24 +1240,24 @@
           "/blogs/virtual-assistant-cost"
         ],
         "alternatives": [
+          "/alternatives/hire-overseas-vs-andela",
           "/alternatives/hire-overseas-vs-bairesdev",
           "/alternatives/hire-overseas-vs-belkins",
           "/alternatives/hire-overseas-vs-callbox",
           "/alternatives/hire-overseas-vs-cience",
           "/alternatives/hire-overseas-vs-hire-with-near",
-          "/alternatives/hire-overseas-vs-martal-group",
-          "/alternatives/hire-overseas-vs-remote",
-          "/alternatives/hire-overseas-vs-saleshive"
+          "/alternatives/hire-overseas-vs-leadium",
+          "/alternatives/hire-overseas-vs-martal-group"
         ],
         "versus": [
+          "/alternatives/hire-overseas-vs-andela",
           "/alternatives/hire-overseas-vs-bairesdev",
           "/alternatives/hire-overseas-vs-belkins",
           "/alternatives/hire-overseas-vs-callbox",
           "/alternatives/hire-overseas-vs-cience",
           "/alternatives/hire-overseas-vs-hire-with-near",
-          "/alternatives/hire-overseas-vs-martal-group",
-          "/alternatives/hire-overseas-vs-remote",
-          "/alternatives/hire-overseas-vs-saleshive"
+          "/alternatives/hire-overseas-vs-leadium",
+          "/alternatives/hire-overseas-vs-martal-group"
         ],
         "calculator": [],
         "healthcare": [
@@ -1296,8 +1267,8 @@
           "/blogs/medical-scribe-services",
           "/blogs/outsource-healthcare-software-development",
           "/blogs/outsource-medical-billing",
-          "/blogs/telehealth-virtual-assistant",
-          "/blogs/top-healthcare-virtual-assistant-companies"
+          "/blogs/top-healthcare-virtual-assistant-companies",
+          "/blogs/top-medical-billing-companies"
         ],
         "legal": [
           "/blogs/benefits-of-hiring-openclaw-developer",
@@ -1350,10 +1321,10 @@
         ]
       },
       "pricing": 11,
-      "alternatives": 30,
-      "versus": 34,
+      "alternatives": 33,
+      "versus": 37,
       "calculator": 0,
-      "healthcare": 23,
+      "healthcare": 21,
       "legal": 19,
       "accounting": 17,
       "real_estate": 3,
@@ -1365,7 +1336,7 @@
     {
       "competitor": "Stealth Agents",
       "domain": "stealthagents.com",
-      "total_urls": 38166,
+      "total_urls": 38170,
       "sitemaps_found": 18,
       "examples": {
         "pricing": [
@@ -1401,12 +1372,7 @@
         "calculator": [
           "/roi-calculator",
           "/docs/virtual-assistant-roi-calculator",
-          "/research/executive-delegation-roi-statistics-2026",
-          "/research/nearshore-bpo-cost-savings-statistics-2026",
-          "/research/executive-administrative-support-roi-statistics-2026",
-          "/research/hybrid-work-commute-time-savings-statistics-2026",
-          "/research/remote-work-commute-savings-statistics-2026",
-          "/research/smb-email-marketing-roi-statistics-2026"
+          "/virtual-assistant-roi-calculator"
         ],
         "healthcare": [
           "/services/healthcare-va",
@@ -1429,14 +1395,14 @@
           "/research/legal-intake-response-time-statistics-2026"
         ],
         "accounting": [
-          "/news/bp-moves-3-000-finance-staff-to-wipro-in-outsourcing-deal",
-          "/news/wipro-to-take-over-bp-finance-operations-involving-3-000-employees",
           "/services/finance-payroll",
           "/services/financial-reporting-assistant",
           "/services/bookkeeping-virtual-assistant-services",
           "/services/virtual-accountant",
           "/services/tax-preparation-assistant",
-          "/research/bookkeeping-clerk-staffing-statistics-2026"
+          "/research/bookkeeping-clerk-staffing-statistics-2026",
+          "/research/accounting-client-document-collection-workload-statistics-2026",
+          "/research/financial-services-outsourcing-compliance-statistics-2026"
         ],
         "real_estate": [
           "/services/real-estate",
@@ -1459,14 +1425,14 @@
           "/services/ecommerce-operations-assistant"
         ],
         "country_region": [
-          "/news/transcom-adds-a-seventh-philippine-site-as-bpo-capacity-grows",
-          "/news/philippine-bpos-shift-to-fitted-offices-as-clients-demand-speed",
           "/top-45-south-african-bpo-companies",
           "/services/offshore-virtual-assistant-services",
           "/services/outsourcing-services-philippines",
           "/research/nearshore-outsourcing-wage-inflation-statistics-2026",
           "/research/nearshore-bpo-growth-statistics-2026",
-          "/research/nearshore-bpo-cost-savings-statistics-2026"
+          "/research/nearshore-bpo-cost-savings-statistics-2026",
+          "/research/nearshore-outsourcing-time-zone-overlap-statistics-2026",
+          "/research/nearshore-bpo-market-statistics-2026"
         ],
         "bilingual": [
           "/spanish-speaking-virtual-assistant",
@@ -1474,16 +1440,16 @@
         ],
         "guide_blog": []
       },
-      "pricing": 621,
+      "pricing": 601,
       "alternatives": 1840,
-      "versus": 433,
-      "calculator": 324,
-      "healthcare": 2509,
+      "versus": 429,
+      "calculator": 3,
+      "healthcare": 2043,
       "legal": 721,
       "accounting": 1334,
       "real_estate": 1509,
       "small_business": 777,
-      "country_region": 492,
+      "country_region": 493,
       "bilingual": 2,
       "guide_blog": 0
     },
@@ -1512,8 +1478,7 @@
         "healthcare": [
           "/industries/medical",
           "/blog/posts/40-fewer-meetings-healthcare-ceo-has-more-time-thanks-to-an-executive-assistant",
-          "/blog/posts/no-wait-healthcare-appointments-smart-delegation-for-medical-visits",
-          "/blog/posts/transform-your-new-years-health-goals-with-your-assistant"
+          "/blog/posts/no-wait-healthcare-appointments-smart-delegation-for-medical-visits"
         ],
         "legal": [
           "/industries/legal",
@@ -1552,7 +1517,7 @@
       "alternatives": 0,
       "versus": 10,
       "calculator": 0,
-      "healthcare": 4,
+      "healthcare": 3,
       "legal": 3,
       "accounting": 4,
       "real_estate": 1,
@@ -1564,18 +1529,18 @@
     {
       "competitor": "BELAY",
       "domain": "belaysolutions.com",
-      "total_urls": 1892,
+      "total_urls": 1891,
       "sitemaps_found": 2,
       "examples": {
         "pricing": [
-          "/how-accelerate-business-growth",
           "/how-much-does-a-social-media-strategist-cost",
-          "/four-ways-integrate-remote-employees-company-culture",
           "/how-much-does-a-bookkeeper-cost",
           "/how-to-hire-your-first-employee-costs",
           "/true-office-cost-calculator-how-remote-work-can-save-your-workforce",
-          "/how-to-demonstrate-gratitude-celebrating-rewarding-your-team-remotely",
-          "/gratitude-generosity-stories-belays-corporate-team"
+          "/how-much-does-a-fractional-cfo-cost",
+          "/how-much-does-an-executive-assistant-cost",
+          "/how-much-does-a-payroll-specialist-cost",
+          "/how-much-does-an-accounting-clerk-cost"
         ],
         "alternatives": [],
         "versus": [
@@ -1590,23 +1555,17 @@
         ],
         "calculator": [
           "/true-office-cost-calculator-how-remote-work-can-save-your-workforce",
-          "/the-roi-of-ai-how-virtual-assistants-can-drive-organizational-success",
-          "/managing-your-marketing-roi",
-          "/why-not-hiring-a-bookkeeper-could-haunt-your-roi",
-          "/the-roi-of-outsourcing-to-a-fractional-accounting-professional",
-          "/the-roi-of-hiring-a-marketing-assistant-how-they-maximize-your-marketing-budget",
-          "/the-roi-of-hiring-a-belay-executive-assistant-during-budget-cuts",
-          "/from-inbox-to-impact-the-roi-of-a-belay-assistant-in-90-days"
+          "/resources/executive-assistant-roi-calculator",
+          "/resources/billable-rate-calculator-checklist",
+          "/resources/financial-task-calculator",
+          "/resources/billable-rate-calculator"
         ],
         "healthcare": [
-          "/industries/health-wellness-fs",
           "/industries/private-healthcare-fs",
-          "/hr/health-coverage-tax-documents",
-          "/the-top-3-metrics-businesses-need-to-measure-financial-health",
-          "/unlocking-church-health-insights",
-          "/former-bf-client-hifu-prostate-services-acquires-vituro-health",
           "/case-study-kanning-dental",
-          "/how-a-health-coach-scaled-her-business-while-living-her-dream-lifestyle-across-continents"
+          "/industries/private-healthcare",
+          "/industries/private-healthcare-as",
+          "/client-success-stories/case-study-kanning-dental"
         ],
         "legal": [
           "/what-a-virtual-assistant-can-do-for-your-law-firm",
@@ -1662,11 +1621,11 @@
           "/resources/the-ultimate-guide-to-working-with-a-belay-accounting-professional"
         ]
       },
-      "pricing": 42,
+      "pricing": 29,
       "alternatives": 0,
       "versus": 14,
-      "calculator": 14,
-      "healthcare": 13,
+      "calculator": 5,
+      "healthcare": 5,
       "legal": 2,
       "accounting": 261,
       "real_estate": 6,
@@ -1682,14 +1641,14 @@
       "sitemaps_found": 6,
       "examples": {
         "pricing": [
-          "/blog/collaborate-smarter-at-meetings-with-these-apps/",
-          "/blog/2-tools-to-communicate-and-collaborate-better-with-your-virtual-assistant/",
-          "/blog/using-trello-to-collaborate-with-your-virtual-assistant/",
           "/blog/here-is-what-not-having-an-executive-assistant-costs/",
           "/blog/are-hiring-costs-driving-your-profits-down/",
           "/blog/how-much-does-an-executive-assistant-cost/",
           "/blog/how-much-experience-should-your-executive-assistant-have/",
-          "/pricing-plans/"
+          "/pricing-plans/",
+          "/pricing-plans-new-york/",
+          "/pricing-plans-ceo/",
+          "/pricing-plans-new-york-ceo/"
         ],
         "alternatives": [],
         "versus": [
@@ -1703,12 +1662,7 @@
           "/compare/compare-temp-agency/"
         ],
         "calculator": [],
-        "healthcare": [
-          "/blog/freshbooks-keep-your-virtual-team-billing-simple/",
-          "/blog/subscribe-to-a-better-way-of-hiring-with-remote-staffing/",
-          "/subscribe/",
-          "/blog/tag/emotional-health/"
-        ],
+        "healthcare": [],
         "legal": [
           "/blog/hire-the-best-legal-assistant-by-looking-for-these-5-traits/",
           "/blog/is-this-legal-a-complete-guide-to-remote-staffing-compliance/",
@@ -1751,11 +1705,11 @@
           "/blog/communication-how-to-find-the-right-balance-for-remote-working/"
         ]
       },
-      "pricing": 11,
+      "pricing": 8,
       "alternatives": 0,
       "versus": 11,
       "calculator": 0,
-      "healthcare": 4,
+      "healthcare": 0,
       "legal": 4,
       "accounting": 15,
       "real_estate": 0,
@@ -1773,12 +1727,10 @@
         "pricing": [
           "/blog/cost-effective-executive-assistants",
           "/blog/how-much-does-a-virtual-assistant-cost",
-          "/blog/how-to-celebrate-national-administrative-professionals-day-at-your-office",
           "/blog/vas-reduce-costs-increase-productivity",
-          "/blog/how-and-why-to-celebrate-the-holidays-with-global-teams",
-          "/blog/luxury-corporate-gifts-your-clients-will-love",
-          "/blog/how-effective-onboarding-accelerates-business-performance",
-          "/blog/small-business-admin-costs"
+          "/blog/small-business-admin-costs",
+          "/blog/should-you-hire-a-virtual-assistant-to-minimize-the-cost-of-employee-turnover",
+          "/pricing"
         ],
         "alternatives": [
           "/blog/7-alternative-sites-to-try-instead-of-linkedin",
@@ -1795,17 +1747,8 @@
           "/blog/ai-vs-hiring-real-virtual-assistant",
           "/blog/admin-ai-vs-human"
         ],
-        "calculator": [
-          "/blog/outsourcing-roi-sales-team-support",
-          "/blog/how-to-get-an-roi-from-your-networking-activities",
-          "/blog/virtual-assistant-roi",
-          "/blog/how-to-maximize-the-roi-of-your-training-investment"
-        ],
-        "healthcare": [
-          "/case-studies/zus-health",
-          "/blog/refocus-email-best-practices-with-jocelyn-glei-of-unsubscribe",
-          "/blog/mental-golf-lessons-improve-business-productivity"
-        ],
+        "calculator": [],
+        "healthcare": [],
         "legal": [
           "/blog/virtual-assistants-for-lawyers"
         ],
@@ -1855,11 +1798,11 @@
           "/blog/small-business-annual-planning"
         ]
       },
-      "pricing": 10,
+      "pricing": 6,
       "alternatives": 3,
       "versus": 14,
-      "calculator": 4,
-      "healthcare": 3,
+      "calculator": 0,
+      "healthcare": 0,
       "legal": 1,
       "accounting": 11,
       "real_estate": 15,
@@ -1898,9 +1841,7 @@
           "/blog/outsourcing-workforce-to-the-philippines-vs-india-which-is-better/",
           "/blog/virtual-assistant-vs-employee/"
         ],
-        "calculator": [
-          "/webinars/john-israel-create-roi-with-gratitude/"
-        ],
+        "calculator": [],
         "healthcare": [
           "/blog/category/healthcare/",
           "/blog/healthcare-roles-you-can-outsource/",
@@ -1969,8 +1910,8 @@
       "pricing": 6,
       "alternatives": 4,
       "versus": 10,
-      "calculator": 1,
-      "healthcare": 14,
+      "calculator": 0,
+      "healthcare": 12,
       "legal": 1,
       "accounting": 7,
       "real_estate": 55,
@@ -2041,24 +1982,17 @@
           "/post/outsourcing-vs-us-hiring-costs-scaling-teams"
         ],
         "calculator": [
-          "/calculator",
-          "/post/ai-marketing-tech-offshore-revops-case-study-465k-savings",
-          "/post/commercial-landscaping-company-offshore-hiring-115k-payroll-savings",
-          "/post/construction-engineering-offshore-hiring-case-study-645k-savings",
-          "/post/food-beverage-brand-offshore-talent-payroll-savings",
-          "/post/global-talent-arbitrage-private-equity-payroll-savings",
-          "/post/hire-offshore-virtual-assistants-cost-savings-2026",
-          "/post/how-a-marketing-agency-scaled-41-global-hires-saved-1-2m-p-payroll-savings"
+          "/calculator"
         ],
         "healthcare": [
           "/post/dental-opperator-saves-481k-offshore-talent-hiring-somewhere",
           "/post/healthcare-growth-consultancy-saved-offshore-hiring-success-story",
           "/post/how-a-chiropractic-care-provider-hired-an-insurance-verifier-for-1-010-month",
-          "/post/how-a-class-action-law-firm-hired-a-billing-finance-assistant-for-1-200-month",
           "/post/how-a-dental-ai-service-provider-hired-an-administrative-assistant-for-1-125-month",
           "/post/how-a-dental-blog-site-hired-a-content-writer-for-1-000-month",
           "/post/how-a-dental-device-manufacturer-hired-a-creative-designer-for-550-month",
-          "/post/how-a-health-and-wellness-retailer-hired-a-virtual-shopify-admin-assistant-for-900-month"
+          "/post/how-a-healthcare-developer-hired-an-admin-assistant-for-800-month",
+          "/post/how-a-healthcare-sales-platform-hired-a-call-center-representative-for-1-450-month"
         ],
         "legal": [
           "/lp/dream-team/law",
@@ -2115,11 +2049,11 @@
           "/guides/global-hiring-guide"
         ]
       },
-      "pricing": 18,
+      "pricing": 15,
       "alternatives": 1,
       "versus": 17,
-      "calculator": 16,
-      "healthcare": 24,
+      "calculator": 1,
+      "healthcare": 12,
       "legal": 34,
       "accounting": 76,
       "real_estate": 72,
@@ -2131,7 +2065,7 @@
     {
       "competitor": "South",
       "domain": "www.hireinsouth.com",
-      "total_urls": 2202,
+      "total_urls": 2200,
       "sitemaps_found": 1,
       "examples": {
         "pricing": [
@@ -2164,24 +2098,16 @@
           "/post/andela-vs-south-for-ai-developers",
           "/post/aws-vs-azure"
         ],
-        "calculator": [
-          "/post/best-android-app-development-companies",
-          "/post/hire-android-app-developers",
-          "/post/hiring-an-android-developer-nearshore-benefits-skills-and-top-hiring-partners",
-          "/post/how-nearshore-hiring-improves-roi",
-          "/post/where-to-find-and-hire-the-best-remote-android-developers",
-          "/roles/android-developer",
-          "/skills/android"
-        ],
+        "calculator": [],
         "healthcare": [
           "/post/best-healthcare-marketing-agencies",
           "/post/best-healthcare-software-development-companies",
           "/post/best-virtual-medical-assistant-services",
           "/post/dental-virtual-assistant",
-          "/post/how-a-consulting-firm-hired-a-billing-specialist-for-2-000-a-month",
           "/post/how-a-dental-marketing-services-company-hired-a-sr-account-manager-for-3-500-a-month",
           "/post/how-a-healthcare-company-hired-a-social-media-manager-for-1-700-a-month",
-          "/post/how-a-healthcare-company-hired-an-sdr-for-1-800-a-month"
+          "/post/how-a-healthcare-company-hired-an-sdr-for-1-800-a-month",
+          "/post/insurance-verification-outsourcing"
         ],
         "legal": [
           "/post/a-u-s-legal-firm-hired-an-operations-manager-at-72-lower-cost",
@@ -2242,16 +2168,16 @@
           "/post/guide-to-hiring-google-ads-experts"
         ]
       },
-      "pricing": 126,
+      "pricing": 124,
       "alternatives": 10,
       "versus": 97,
-      "calculator": 7,
-      "healthcare": 32,
+      "calculator": 0,
+      "healthcare": 28,
       "legal": 7,
       "accounting": 125,
       "real_estate": 17,
       "small_business": 48,
-      "country_region": 282,
+      "country_region": 280,
       "bilingual": 3,
       "guide_blog": 2
     },
@@ -2263,37 +2189,32 @@
       "examples": {
         "pricing": [
           "/business/hidden-cost-of-doing-it-yourself/",
-          "/administration/delegate-first-hr-tasks-costing-time-focus/",
-          "/hiring/corporate-social-responsibility-manager/",
-          "/hiring/corporate-communications-manager/",
           "/business/how-much-does-it-cost-to-hire-an-assistant/",
           "/pricing/",
           "/glossary/indirect-labor-costs/",
-          "/glossary/corporate-staffing/"
+          "/executive-assistants/for-conversion-rate-optimization-specialists/"
         ],
         "alternatives": [],
         "versus": [
+          "/business/executive-assistant-vs-virtual-assistant/",
           "/business/belay-vs-boldly-vs-persona/",
-          "/business/zirtual-vs-time-etc-vs-persona/",
           "/business/time-etc-vs-belay/",
           "/business/zirtual-vs-belay-vs-persona/",
           "/business/prialto-vs-belay-vs-persona/",
+          "/business/zirtual-vs-time-etc-vs-persona/",
           "/hiring/employer-of-record-vs-staffing-agency/",
-          "/business/executive-assistant-vs-virtual-assistant/",
           "/business/chief-of-staff-vs-executive-assistant/"
         ],
-        "calculator": [
-          "/success-stories/software-savings/"
-        ],
+        "calculator": [],
         "healthcare": [
-          "/hiring/health-and-safety-coordinator/",
           "/medical-leave-coverage/",
           "/roles/medical-coder/",
           "/glossary/health-care-staffing/",
-          "/executive-assistants/clinical-psychologists/",
-          "/executive-assistants/environmental-consultants/",
-          "/executive-assistants/telehealth-providers/",
-          "/executive-assistants/for-dentists/"
+          "/executive-assistants/for-dentists/",
+          "/executive-assistants/veterinarians/",
+          "/executive-assistants/physiotherapists/",
+          "/executive-assistants/medical-writers/",
+          "/executive-assistants/medical-researchers/"
         ],
         "legal": [
           "/roles/legal-assistant/",
@@ -2340,11 +2261,11 @@
           "/articles/"
         ]
       },
-      "pricing": 12,
+      "pricing": 5,
       "alternatives": 0,
       "versus": 11,
-      "calculator": 1,
-      "healthcare": 17,
+      "calculator": 0,
+      "healthcare": 8,
       "legal": 7,
       "accounting": 21,
       "real_estate": 8,

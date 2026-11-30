@@ -82,29 +82,29 @@ Las 5 búsquedas de muestra están en el CSV con `pais = CA`.
 
 ## Brechas: qué tiene la competencia y Orchid no
 
-Conteo de URLs por tipo en el sitemap de cada competidor (27 nov 2026). Es un conteo por patrones en la URL: sirve como orden de magnitud. Los ejemplos de cada uno están en el JSON.
+Conteo de URLs por tipo en el sitemap de cada competidor (30 nov 2026). Cuenta palabras completas en la URL: sirve como orden de magnitud. **Corregido:** el conteo del 27 nov incluía falsos positivos (por ejemplo, "corporate" contaba como precio). Los ejemplos de cada uno están en el JSON.
 
 | Competidor | URLs totales | Precios / costos | "Alternatives" | "vs" / comparativas | Calculadoras* | Salud | Ejemplo útil |
 |---|---|---|---|---|---|---|---|
-| Stealth Agents | 38,166 | 621 | 1,840 | 433 | `/roi-calculator` | 2,509 | `/services/hipaa-compliant-virtual-assistant`, `/spanish-speaking-virtual-assistant` |
-| VA Masters | 1,667 | 65 | 31 | 96 | artículos de ROI | 45 | `/bilingual-spanish-english-virtual-assistants/`, `/va-masters-vs-belay/` |
-| Wing Assistant | 1,018 | 16 | 5 | 95 | `/roi-calculator/`, `/mgma-calculator/` | 124 | `/hellorache-vs-wing-assistant/`, `/medva-vs-wing-assistant/`, `/bilingual-healthcare-virtual-assistant/` |
-| South | 2,202 | 126 | 10 | 97 | — | 32 | `/post/bilingual-virtual-assistant`, `/post/best-virtual-medical-assistant-services` |
-| Virtustant | 535 | 40 | 15 | 41 | — | 21 | `/hipaa-virtual-assistant`, `/blog/bilingual-virtual-assistant-rates-by-country`, `/blog/2026-nearshore-rate-report` |
-| Rose Talent (Colombia) | 741 | 80 | 0 | 55 | artículos de ROI | 55 | `/blog/best-bilingual-virtual-assistant-companies-in-colombia`, `/blog/average-monthly-cost-for-remote-dental-virtual-assistant` |
-| HelpSquad | 570 | 16 | 0 | 16 | artículos de ROI | 241 | `/healthcare/chiropractors/`, `/blog/is-an-offshore-virtual-assistant-hipaa-compliant/` |
-| HelloRache | 246 | 6 | 0 | 11 | `/medical-practice-calculators/` | 163 | `/virtual-assistant-cost/`, `/virtual-receptionist-pricing/` |
-| MedVA | 91 | 3 | 0 | 0 | `/virtual-assistant-savings-calculator/` | 47 | alianza con la Michigan Dental Association |
-| CallForce (Colombia) | 337 | 24 | 5 | 23 | `/calculator/` y herramientas | 16 | `/services/dental-answering-service/`, `/blog/canadian-smb-nearshore-outsourcing/` |
-| Somewhere | 1,610 | 18 | 1 | 17 | `/calculator` | 24 | **casos con precio real** ("chiropractic care provider hired an insurance verifier for $1,010/month") |
-| Virtual Latinos | 622 | 22 | 4 | 20 | — | 17 | 74 páginas legales: `/blog/bilingual-legal-virtual-assistant/` |
+| Stealth Agents | 38,170 | 601 | 1,840 | 429 | `/roi-calculator` | 2,043 | `/services/hipaa-compliant-virtual-assistant`, `/spanish-speaking-virtual-assistant` |
+| VA Masters | 1,672 | 64 | 31 | 96 | 9 URLs | 35 | `/bilingual-spanish-english-virtual-assistants/`, `/va-masters-vs-belay/` |
+| Wing Assistant | 1,019 | 14 | 5 | 95 | `/roi-calculator/`, `/mgma-calculator/` | 116 | `/hellorache-vs-wing-assistant/`, `/medva-vs-wing-assistant/`, `/bilingual-healthcare-virtual-assistant/` |
+| South | 2,200 | 124 | 10 | 97 | — | 28 | `/post/bilingual-virtual-assistant`, `/post/best-virtual-medical-assistant-services` |
+| Virtustant | 535 | 39 | 15 | 41 | — | 20 | `/hipaa-virtual-assistant`, `/blog/bilingual-virtual-assistant-rates-by-country`, `/blog/2026-nearshore-rate-report` |
+| Rose Talent (Colombia) | 769 | 84 | 0 | 55 | — | 52 | `/blog/best-bilingual-virtual-assistant-companies-in-colombia`, `/blog/average-monthly-cost-for-remote-dental-virtual-assistant` |
+| HelpSquad | 570 | 16 | 0 | 16 | — | 210 | `/healthcare/chiropractors/`, `/blog/is-an-offshore-virtual-assistant-hipaa-compliant/` |
+| HelloRache | 246 | 6 | 0 | 10 | `/medical-practice-calculators/` | 155 | `/virtual-assistant-cost/`, `/virtual-receptionist-pricing/` |
+| MedVA | 91 | 2 | 0 | 0 | `/virtual-assistant-savings-calculator/` | 43 | alianza con la Michigan Dental Association |
+| CallForce (Colombia) | 335 | 24 | 5 | 23 | `/calculator/` y herramientas | 16 | `/services/dental-answering-service/`, `/blog/canadian-smb-nearshore-outsourcing/` |
+| Somewhere | 1,610 | 15 | 1 | 17 | `/calculator` | 12 | **casos con precio real** ("chiropractic care provider hired an insurance verifier for $1,010/month") |
+| Virtual Latinos | 623 | 20 | 4 | 20 | — | 16 | 74 páginas legales: `/blog/bilingual-legal-virtual-assistant/` |
 | **Orchid** | **20** | **0** | **0** | **0** | 2 calculadoras de abogados, sin enlaces | **1** (con título equivocado) | — |
 
-\* La columna de calculadoras del CSV también cuenta URLs que contienen "roi" (como "android"). Aquí solo se citan calculadoras verificadas en la URL.
+\* Se identifican por la URL; no se abrió cada calculadora.
 
 ### Las brechas, en orden de impacto en leads
 1. **Página de servicio de salud bilingüe que diga lo que la competencia no junta.** Wing, Stealth Agents, Virtustant y HelpSquad tienen páginas de "HIPAA" y "bilingual". Ninguna junta Colombia, mismo horario, HIPAA-trained, apoyo de RR. HH. incluido y fundadores con cara (según el PDF de competencia). Es la página que más leads puede traer, y hoy la de Orchid tiene el título de abogados.
-2. **Precios y calculadora.** Casi todos tienen `/pricing`. HelloRache, MedVA, Wing, Somewhere y CallForce tienen calculadora. Orchid no publica precio en el sitio, aunque tiene un dato mejor documentado que la mayoría: BLS OEWS mayo 2025, SOC 43-6014, más ECEC y SHRM.
+2. **Precios y calculadora.** Los 22 competidores con sitemap legible tienen al menos una URL de precios o costos. HelloRache, MedVA, Wing, Somewhere y CallForce tienen calculadora. Orchid no publica precio en el sitio, aunque tiene un dato mejor documentado que la mayoría: BLS OEWS mayo 2025, SOC 43-6014, más ECEC y SHRM.
 3. **Subpáginas por especialidad de salud:** dental, quiropráctica y fisioterapia, facturación, verificación de seguros. HelpSquad, Portiva y Stealth Agents las tienen. Calzan con el público de las campañas de Meta.
 4. **Comparativas honestas.** Wing tiene páginas como "hellorache-vs-wing-assistant" y "medva-vs-wing-assistant", y VA Masters, Stealth Agents y Virtustant tienen "alternatives". Para Orchid tienen sentido `colombia-vs-philippines` y un "Orchid vs" contra competidores de salud (Wing, HelloRache, MedVA, Portiva), con datos públicos fechados.
 5. **Casos con números reales**, como hace Somewhere: rol, especialidad, costo al mes y resultado. Solo con clientes que lo autoricen. Sirven para Google, para la IA y para los anuncios.
