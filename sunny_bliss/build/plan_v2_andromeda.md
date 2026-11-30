@@ -96,3 +96,9 @@ Names: "SB · <OFFER> · <LANG> · Nov 2026 v5 · 239". GHL triggers "FB · <OFF
 
 ## Alcance (2026-11-23, instrucción del usuario)
 - Las campañas de hiring (Tech Hiring Plumber/Electrician, Retail Brand Ambassador) NO las manejamos nosotros. No se revisan, no se reportan, no se comparan y no se tocan. Los reportes y análisis cubren solo: SB · Leads, SB · Awareness y SB · Electrical Launch.
+
+## Promos de fin de año (estado 2026-11-30)
+- Plan aprobado en principio por Mehdi (WhatsApp, 27 nov): 1-24 dic "Guest-ready" (flush del calentador + drenaje); 26 dic-2 ene limpieza de drenajes; enero especial de Año Nuevo del Silver Plan.
+- Cambio pedido por Mehdi: la oferta de drenajes debe ser amplia (limpieza de drenajes, idealmente por registro / clean-out), no solo el drenaje de cocina.
+- Precios: los define su equipo, plazo fin del lunes 30 nov.
+- Competencia: análisis de Ad Library (Miami-Dade y Broward) hecho por el usuario con Claude en Chrome el 27 nov; ver build/competencia_nov2026.md.
