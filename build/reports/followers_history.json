@@ -1,0 +1,190 @@
+{
+ "updated": "2026-11-30T19:00+00:00",
+ "ig_total_now": 61,
+ "days": [
+  {
+   "date": "2026-11-01",
+   "fb_follows": 0,
+   "fb_unfollows": 0,
+   "fb_total": 14
+  },
+  {
+   "date": "2026-11-02",
+   "fb_follows": 0,
+   "fb_unfollows": 0,
+   "fb_total": 14
+  },
+  {
+   "date": "2026-11-03",
+   "fb_follows": 0,
+   "fb_unfollows": 0,
+   "fb_total": 14
+  },
+  {
+   "date": "2026-11-04",
+   "fb_follows": 0,
+   "fb_unfollows": 0,
+   "fb_total": 14
+  },
+  {
+   "date": "2026-11-05",
+   "fb_follows": 0,
+   "fb_unfollows": 0,
+   "fb_total": 14
+  },
+  {
+   "date": "2026-11-06",
+   "fb_follows": 0,
+   "fb_unfollows": 0,
+   "fb_total": 14
+  },
+  {
+   "date": "2026-11-07",
+   "fb_follows": 0,
+   "fb_unfollows": 0,
+   "fb_total": 14
+  },
+  {
+   "date": "2026-11-08",
+   "fb_follows": 0,
+   "fb_unfollows": 0,
+   "fb_total": 14
+  },
+  {
+   "date": "2026-11-09",
+   "fb_follows": 0,
+   "fb_unfollows": 0,
+   "fb_total": 14
+  },
+  {
+   "date": "2026-11-10",
+   "fb_follows": 0,
+   "fb_unfollows": 0,
+   "fb_total": 14
+  },
+  {
+   "date": "2026-11-11",
+   "fb_follows": 0,
+   "fb_unfollows": 0,
+   "fb_total": 14
+  },
+  {
+   "date": "2026-11-12",
+   "fb_follows": 0,
+   "fb_unfollows": 0,
+   "fb_total": 14
+  },
+  {
+   "date": "2026-11-13",
+   "fb_follows": 0,
+   "fb_unfollows": 0,
+   "fb_total": 14
+  },
+  {
+   "date": "2026-11-14",
+   "fb_follows": 0,
+   "fb_unfollows": 0,
+   "fb_total": 14
+  },
+  {
+   "date": "2026-11-15",
+   "fb_follows": 0,
+   "fb_unfollows": 0,
+   "fb_total": 14
+  },
+  {
+   "date": "2026-11-16",
+   "fb_follows": 0,
+   "fb_unfollows": 0,
+   "fb_total": 14
+  },
+  {
+   "date": "2026-11-17",
+   "fb_follows": 0,
+   "fb_unfollows": 0,
+   "fb_total": 14
+  },
+  {
+   "date": "2026-11-18",
+   "fb_follows": 0,
+   "fb_unfollows": 0,
+   "fb_total": 14
+  },
+  {
+   "date": "2026-11-19",
+   "fb_follows": 0,
+   "fb_unfollows": 0,
+   "fb_total": 14
+  },
+  {
+   "date": "2026-11-20",
+   "fb_follows": 0,
+   "fb_unfollows": 0,
+   "fb_total": 14
+  },
+  {
+   "date": "2026-11-21",
+   "fb_follows": 0,
+   "fb_unfollows": 0,
+   "fb_total": 14
+  },
+  {
+   "date": "2026-11-22",
+   "fb_follows": 0,
+   "fb_unfollows": 0,
+   "fb_total": 14
+  },
+  {
+   "date": "2026-11-23",
+   "fb_follows": 0,
+   "fb_unfollows": 0,
+   "fb_total": 14
+  },
+  {
+   "date": "2026-11-24",
+   "fb_follows": 1,
+   "fb_unfollows": 0,
+   "fb_total": 15
+  },
+  {
+   "date": "2026-11-25",
+   "fb_follows": 0,
+   "fb_unfollows": 0,
+   "fb_total": 15
+  },
+  {
+   "date": "2026-11-26",
+   "fb_follows": 0,
+   "fb_unfollows": 0,
+   "fb_total": 15
+  },
+  {
+   "date": "2026-11-27",
+   "fb_follows": 0,
+   "fb_unfollows": 0,
+   "fb_total": 15
+  },
+  {
+   "date": "2026-11-28",
+   "fb_follows": 0,
+   "fb_unfollows": 0,
+   "fb_total": 15
+  },
+  {
+   "date": "2026-11-29",
+   "fb_follows": 0,
+   "fb_unfollows": 0,
+   "fb_total": 15
+  },
+  {
+   "date": "2026-11-30",
+   "fb_follows": 0,
+   "fb_unfollows": 0,
+   "fb_total": 15
+  }
+ ],
+ "notes": [
+  "IG follower_count: empty (Meta only reports it for accounts with 100+ followers)",
+  "IG follows_and_unfollows: no data returned (Meta withholds it for accounts under 100 followers)"
+ ]
+}

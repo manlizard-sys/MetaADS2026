@@ -37,7 +37,7 @@ def post_follows(notes):
         m = (ad.get("creative") or {}).get("effective_instagram_media_id")
         if m and "🟢" in ad["campaign"]["name"]:
             media.setdefault(m, {"media_id": m, "ads": []})["ads"].append(ad["name"])
-    out = []
+    out, unsupported = [], {}
     for m in media.values():
         try:
             info = f.get(m["media_id"], f.TOKEN, fields="permalink,media_product_type,timestamp")
@@ -45,7 +45,12 @@ def post_follows(notes):
                    for x in f.get(f"{m['media_id']}/insights", f.TOKEN, metric="follows,profile_visits,reach")["data"]}
             out.append({**m, "permalink": info.get("permalink"), "type": info.get("media_product_type"), **ins})
         except MetaError as e:
-            notes.append(f"Post {m['media_id']}: {e}")
+            msg = str(e)
+            key = "does not support" if "does not support" in msg else msg
+            unsupported.setdefault(key, []).append(m["media_id"])
+    for k, ids in unsupported.items():
+        notes.append(f"Follows per post unavailable for {len(ids)} ad post(s): "
+                     + ("Meta does not give follows/profile_visits for ad-only (dark) posts" if k == "does not support" else k))
     return sorted(out, key=lambda r: -(r.get("follows") or 0))
 
 
