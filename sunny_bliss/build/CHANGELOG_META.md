@@ -99,3 +99,7 @@ No old form or trigger was deleted or changed.
 ## 2026-11-26 · Thanksgiving ads paused (approved by the user on Nov 20)
 - TG · FL EN/ES and TG · TU EN/ES set to PAUSED at 9:30 pm ET.
 - Results (Nov 20-26): $116, 7 leads, CPL ~$17. Best: TG · FL ES ("¿Visita en Thanksgiving?") $97, 5 leads. Concept "full house / guests" to reuse for the Christmas promo.
+
+## 2026-12-01 · IAQ ES v5 form not reaching GHL; daily check back
+- 6 real leads from "SB · IAQ · ES · Nov 2026 v5 · 239" (Nov 29-30) never reached GHL (no Slack/email alerts). Other v5 forms OK. Likely the GHL trigger "FB · IAQ · ES · v5" or its field mapping. Fix prompt and an import CSV (scratchpad only, personal data) given to the user.
+- Daily Meta vs GHL check recreated (trig_01AQGrJtHJQEbefr3bsf6sHc, 7:47 am ET).
