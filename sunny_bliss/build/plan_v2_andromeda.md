@@ -102,3 +102,8 @@ Names: "SB · <OFFER> · <LANG> · Nov 2026 v5 · 239". GHL triggers "FB · <OFF
 - Cambio pedido por Mehdi: la oferta de drenajes debe ser amplia (limpieza de drenajes, idealmente por registro / clean-out), no solo el drenaje de cocina.
 - Precios: los define su equipo, plazo fin del lunes 30 nov.
 - Competencia: análisis de Ad Library (Miami-Dade y Broward) hecho por el usuario con Claude en Chrome el 27 nov; ver build/competencia_nov2026.md.
+
+## Promos de fin de año: aprobadas por Mehdi (WhatsApp, 1 dic 2026)
+- Guest-Ready (1-24 dic): flush de calentador DE TANQUE + limpieza de drenaje por registro, $229 (regular $596: $298 cada uno). Sin tanque: +$100 ($329).
+- Limpieza de drenajes (26 dic-2 ene): $149, con letra pequeña "*Main line cleaning through an accessible clean-out. Extra charges may apply."
+- Silver de Año Nuevo (enero): $150/año.
