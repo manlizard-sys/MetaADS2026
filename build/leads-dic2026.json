@@ -18,30 +18,96 @@
     "ads": [
       {
         "name": "Entrepreneurs",
+        "image": "40k_less",
         "ad_id": "120258101698800196",
-        "creative_id": "1493900609356921"
+        "creative_id": "1773184031194741"
+      },
+      {
+        "name": "Entrepreneurs",
+        "image": "save_40k",
+        "ad_id": "120258101762010196",
+        "creative_id": "1857164135732315"
+      },
+      {
+        "name": "Entrepreneurs",
+        "image": "get_help",
+        "ad_id": "120258101763210196",
+        "creative_id": "1728950855939367"
       },
       {
         "name": "Realtors",
+        "image": "40k_less",
         "ad_id": "120258101699550196",
-        "creative_id": "1097361890025552"
+        "creative_id": "1173893698391447"
+      },
+      {
+        "name": "Realtors",
+        "image": "save_40k",
+        "ad_id": "120258101766020196",
+        "creative_id": "1657205305883563"
+      },
+      {
+        "name": "Realtors",
+        "image": "get_help",
+        "ad_id": "120258101766770196",
+        "creative_id": "1840332713779757"
       },
       {
         "name": "Healthcare",
+        "image": "40k_less",
         "ad_id": "120258101700190196",
-        "creative_id": "3013602832325667"
+        "creative_id": "2470828343744860"
+      },
+      {
+        "name": "Healthcare",
+        "image": "save_40k",
+        "ad_id": "120258101769270196",
+        "creative_id": "1464211829161450"
+      },
+      {
+        "name": "Healthcare",
+        "image": "get_help",
+        "ad_id": "120258101770790196",
+        "creative_id": "1878108683435432"
       },
       {
         "name": "Finance",
+        "image": "40k_less",
         "ad_id": "120258101700420196",
-        "creative_id": "2453050311769894"
+        "creative_id": "1037930322671359"
+      },
+      {
+        "name": "Finance",
+        "image": "save_40k",
+        "ad_id": "120258101777430196",
+        "creative_id": "1171880165198518"
+      },
+      {
+        "name": "Finance",
+        "image": "get_help",
+        "ad_id": "120258101779070196",
+        "creative_id": "2653217635128068"
       },
       {
         "name": "Accounting",
+        "image": "40k_less",
         "ad_id": "120258101700680196",
-        "creative_id": "4557057687773229"
+        "creative_id": "1772291233836962"
+      },
+      {
+        "name": "Accounting",
+        "image": "save_40k",
+        "ad_id": "120258101781830196",
+        "creative_id": "1161462919559191"
+      },
+      {
+        "name": "Accounting",
+        "image": "get_help",
+        "ad_id": "120258101784300196",
+        "creative_id": "1158914263778257"
       }
-    ]
+    ],
+    "note": "v2: 15 anuncios PAC (4:5 feed / 9:16 stories-reels); v1 perdió las imágenes"
   },
   "engagement": {
     "campaign_id": "120258101700770196",
