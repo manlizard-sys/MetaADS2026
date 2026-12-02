@@ -107,3 +107,10 @@ No old form or trigger was deleted or changed.
 ## 2026-12-02 · Guest-Ready holiday ads published (approved by the user; prices approved by Mehdi Dec 1)
 - Services ad set: GR · Guest-Ready Package $229 · EN (120255311692810640) and GR · Paquete Visitas $229 · ES (120255311694300640). $229 (reg. $596): tank water heater flush + main line drain cleaning through an accessible clean-out; tankless +$100; extra charges may apply. v5 water heater flush forms (GHL tag meta-fl-*). Placement customization 4:5 / 9:16. Script: scripts/gr_publish.py.
 - To pause on Dec 24 at night (reminder scheduled).
+
+## 2026-12-02 · Root cause: Facebook → GHL connection lost (fixed by the user with Claude in Chrome)
+- Cause: in the permissions Manuel's Facebook account gives LeadConnector, the page "Sunny Bliss Plumbing & Air" was left unselected (likely a Facebook reconnect from another GHL sub-account on Dec 1 with "only current pages"). All forms of the page stopped reaching GHL; the IAQ ES trigger was never the problem.
+- Fix: reconnected Facebook with Manuel's account (page admin), added the Sunny Bliss page and business without removing other clients; "Access leads for your Pages" active; page re-linked in GHL. Mapping, workflow and v5 triggers checked OK. Test lead on FL EN v5 created the contact, tag, email and Slack alert.
+- Lost leads Dec 1-2 (2 real ones): imported by CSV instead of GHL "Sync Leads" (which would fire SMS/email/Slack for old leads).
+- Rule: whenever Facebook is reconnected from another GHL sub-account, keep every client's page selected.
+- Out of scope, still open: Social Planner expired connection, Instagram permissions for Sunny Bliss, OzziOS and Zapier (234230510040096) webhooks failing on the page.
