@@ -1,0 +1,67 @@
+{
+  "created_at": "2026-12-02T20:28:31.773369+00:00",
+  "image_hashes": {
+    "40k_less.png": "cee0b0be7e7cfe20dc317d50d60ea653",
+    "save_40k.png": "87868f948fe315d3a0bfa5658d412a7d",
+    "get_help.png": "9e9ed0eb081f1a30373271c8bea3975d",
+    "40k_less_9x16.png": "1b7a17eedb44ee709ee38829ee38509c",
+    "save_40k_9x16.png": "4d573d6ee9a04d920a99dff738e252ef",
+    "get_help_9x16.png": "44424fa96aa58d246a83236da743a9fd",
+    "gift_time.png": "d43d27a56605ba450c82d16b99c1b12a",
+    "reloj_arena.png": "35b85f1af46d1608d0b09144cf0f9d82",
+    "new_year_resolution.png": "f1389af8b4d44666f895394e2d8ad082"
+  },
+  "form_id": "1368968231894154",
+  "leads": {
+    "campaign_id": "120258101697370196",
+    "adset_id": "120258101697590196",
+    "ads": [
+      {
+        "name": "Entrepreneurs",
+        "ad_id": "120258101698800196",
+        "creative_id": "1493900609356921"
+      },
+      {
+        "name": "Realtors",
+        "ad_id": "120258101699550196",
+        "creative_id": "1097361890025552"
+      },
+      {
+        "name": "Healthcare",
+        "ad_id": "120258101700190196",
+        "creative_id": "3013602832325667"
+      },
+      {
+        "name": "Finance",
+        "ad_id": "120258101700420196",
+        "creative_id": "2453050311769894"
+      },
+      {
+        "name": "Accounting",
+        "ad_id": "120258101700680196",
+        "creative_id": "4557057687773229"
+      }
+    ]
+  },
+  "engagement": {
+    "campaign_id": "120258101700770196",
+    "adset_id": "120258101700870196",
+    "ads": [
+      {
+        "name": "gift_time",
+        "ad_id": "120258101701300196",
+        "creative_id": "1099212119837343"
+      },
+      {
+        "name": "reloj_arena",
+        "ad_id": "120258101701500196",
+        "creative_id": "2079115849250770"
+      },
+      {
+        "name": "new_year_resolution",
+        "ad_id": "120258101701690196",
+        "creative_id": "1892043695571235"
+      }
+    ]
+  }
+}

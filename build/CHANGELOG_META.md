@@ -160,3 +160,14 @@ Las horas están en hora de Nueva York (zona horaria de la cuenta).
 - Las 7 páginas (salud y emprendedores corta/larga, book-a-call, gracias, brief) seguían con la oferta vencida. Parche temporal build/landings/post_bf_patch.html (oculta oferta y cuenta regresiva, "Book a Free Call"), probado en vivo con Playwright. Prompt: build/prompts/chrome_quitar_black_friday.md (incluye SEO y correo 05 sin oferta).
 - Token de Meta sin acceso a la cuenta desde el 1 dic (usuario HL_Insights, error #200): no se pudo pausar ni editar anuncios. Los anuncios BF siguen activos; Manuel debe pausarlos a mano.
 - Tarea diaria del tablero desactivada el 1 dic, como estaba previsto.
+
+## 2026-12-02 · Lanzamiento leads broad + engagement (aprobado por el dueño: "publica")
+- **Leads:** 🟢 Orchid · Leads · Broad IF · Dic 2026 (120258101697370196).
+  - Conjunto Broad · US + CA sin Quebec · 30-65 · sin intereses, Advantage+ off, excluye WEB - Leads 180D. $55/día. Termina el 21 dic 00:00 ET; se reactiva el 2 ene a ~$47/día.
+  - Ubicaciones: feed, stories y reels de FB/IG. Sin Audience Network ni superpuestos.
+  - Formulario de mayor intención 1368968231894154: hire/job, tipo de negocio, timing, nombre, email, teléfono. La pantalla final va a book-a-call con UTM.
+  - 5 anuncios por vertical (Entrepreneurs, Realtors, Healthcare, Finance, Accounting), cada uno con los 3 morados en 4:5 y 9:16, botón Sign up.
+- **Engagement:** 🟢 Orchid · Engagement · Holiday · Dic 2026 (120258101700770196). $6/día con gift_time, reloj_arena y new_year_resolution (creativos corregidos con Higgsfield).
+- Las campañas Nov (awareness, IG, retargeting) las pausó otra persona hoy a las 9:43 ET; no se tocaron.
+- Lead de prueba TEST 58 creado en Meta. No se pudo verificar que llegue a GHL (al token le falta leads_retrieval): el prompt build/prompts/chrome_formulario_dic2026_ghl.md mapea el formulario y prueba.
+- Script: scripts/launch_leads_dic2026.py · IDs: build/leads-dic2026.json.
