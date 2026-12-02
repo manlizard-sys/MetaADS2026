@@ -43,7 +43,7 @@ Fuentes: wevion.ai, leadsync.me, olbuz.com, tofuads.com, zephraai.com, keepersdi
 - Edad: público Advantage+ con edad mínima 30, sin intereses.
 - Exclusiones: leads y clientes actuales (público personalizado GHL).
 - Ubicaciones: Feed de Facebook e Instagram, Stories, Reels (con la versión 9:16). **Fuera:** Audience Network, anuncios superpuestos en Reels, columna derecha, Messenger.
-- Presupuesto: **$55/día del 3 al 22 dic, $35/día del 23 al 31** (feriados, baja la intención B2B). Total leads ≈ $1,415. Ver sección 9.
+- Presupuesto: **$55/día del 3 al 20 dic, pausa del 21 dic al 1 ene, ~$47/día en enero.** Ver sección 9.
 - Botón: "Sign up" ("Book now" no se acepta con formulario instantáneo; lo vimos en octubre).
 
 **5 anuncios, uno por vertical.** Cada uno lleva los 3 creativos morados (formato flexible, Meta elige la imagen) y el copy de su vertical:
@@ -109,15 +109,20 @@ Fuentes: wevion.ai, leadsync.me, olbuz.com, tofuads.com, zephraai.com, keepersdi
 3. ¿Incluir Canadá (sin Quebec) para no-healthcare?
 4. ¿P3 (timing) sí o no?
 
-## 9. Presupuesto de diciembre: $1,800
+## 9. Presupuesto: diciembre $1,800 (lo no gastado pasa a enero) + enero $1,000
 
-| Partida | Cálculo | Total |
-|---|---|---|
-| Gastado 1–2 dic (awareness) | real | ~$6 |
-| Leads, 3–22 dic | 20 días × $55 | $1,100 |
-| Leads, 23–31 dic | 9 días × $35 | $315 |
-| Awareness/engagement | 29 días × $6 | $174 |
-| Reserva para escalar | solo si el lead calificado cuesta < $80 | ~$205 |
-| **Total** | | **$1,800** |
+| Periodo | Leads | Awareness | Total |
+|---|---|---|---|
+| 1–2 dic (real) | — | ~$3/día | ~$6 |
+| 3–20 dic | $55/día | $6/día | ~$1,100 |
+| 21 dic–1 ene | **pausada** | $6/día | ~$70 |
+| **Gasto diciembre** | | | **~$1,170** |
+| **Pasa a enero** | | | **~$630** |
+| **Enero** ($1,000 + $630) | ~$47/día | ~$6/día | **~$1,630** |
 
-Por qué: a $55/día el conjunto puede sacar ~25–35 leads en 3 semanas (con un CPL de $35–45), suficiente para salir de aprendizaje y para que ventas califique. La reserva solo se usa si los números lo justifican; si no, no se gasta.
+Por qué:
+- Se lanza ahora para llegar a enero con la campaña optimizada y el flujo de GHL y de ventas probado.
+- Se pausa en feriados, cuando la intención B2B cae y los CPM suben.
+- Enero mantiene casi el mismo ritmo diario: Meta no tiene que reaprender y aprovechamos el pico de "New Year".
+- Reactivar el 2 de enero a $47/día, el mismo conjunto: no se duplica, para no perder el aprendizaje.
+- Pausa de hasta ~12 días: Meta conserva el aprendizaje si no se edita el conjunto.
