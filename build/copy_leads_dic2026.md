@@ -14,7 +14,7 @@ Botón: Sign up. Cada anuncio usa los 3 creativos morados (40k_less, save_40k, g
 **Primary text**
 Business owners: you didn't start a company to answer emails at 10 PM.
 
-Orchid matches you with a bilingual professional from Colombia who works your U.S. hours. Inbox, calendar, follow-ups, CRM, invoicing: off your plate.
+Orchid matches you with a bilingual professional from Colombia who works your hours (U.S. and Canadian time zones). Inbox, calendar, follow-ups, CRM, invoicing: off your plate.
 
 ✓ Selected by people, not AI
 ✓ Ongoing HR support from Orchid
@@ -29,7 +29,7 @@ Tell us what's taking your time. We'll show you what to hand off first on a free
 **Primary text**
 Realtors: every hour on admin is an hour you're not showing homes.
 
-An Orchid assistant handles the busywork: listing updates, showing schedules, lead follow-up in English and Spanish, CRM notes and transaction paperwork. They work your U.S. hours, from Colombia.
+An Orchid assistant handles the busywork: listing updates, showing schedules, lead follow-up in English and Spanish, CRM notes and transaction paperwork. They work your hours, from Colombia.
 
 ✓ Bilingual, so no Spanish-speaking lead waits
 ✓ Ongoing HR support from Orchid
@@ -42,7 +42,7 @@ Book a free 30-minute call and we'll map what to delegate first.
 
 ## 3 · Healthcare
 **Primary text**
-Practice owners: your front desk shouldn't depend on one overworked person.
+U.S. practice owners: your front desk shouldn't depend on one overworked person.
 
 Orchid places HIPAA-trained, bilingual professionals from Colombia who work your U.S. hours remotely. They handle phones, scheduling, appointment reminders, insurance verification and patient follow-up in English and Spanish.
 
@@ -59,7 +59,7 @@ Book a free 30-minute call to see what your team could hand off.
 **Primary text**
 Advisors: the admin around every client is eating the time you should spend with them.
 
-An Orchid professional takes over onboarding paperwork, meeting scheduling, CRM updates, follow-up emails and renewal reminders. Bilingual, working your U.S. hours from Colombia.
+An Orchid professional takes over onboarding paperwork, meeting scheduling, CRM updates, follow-up emails and renewal reminders. Bilingual, working your hours from Colombia.
 
 ✓ Selected by people, not AI
 ✓ Ongoing HR support from Orchid
@@ -74,7 +74,7 @@ Book a free 30-minute call and we'll show you what to delegate first.
 **Primary text**
 Accountants and bookkeepers: tax season is about 8 weeks away.
 
-Get help in place before it starts. An Orchid professional handles document collection, client reminders, data entry, scheduling and inbox triage. Bilingual, working your U.S. hours from Colombia.
+Get help in place before it starts. An Orchid professional handles document collection, client reminders, data entry, scheduling and inbox triage. Bilingual, working your hours from Colombia.
 
 ✓ Selected by people, not AI
 ✓ Ongoing HR support from Orchid
@@ -83,7 +83,7 @@ Get help in place before it starts. An Orchid professional handles document coll
 Book a free 30-minute call now, so your new help is trained before the rush.
 
 **Headline:** Get help before tax season hits
-**Description:** Bilingual support · Your U.S. hours
+**Description:** Bilingual support · Your hours
 
 ---
 

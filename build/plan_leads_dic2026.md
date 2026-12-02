@@ -39,7 +39,7 @@ Fuentes: wevion.ai, leadsync.me, olbuz.com, tofuads.com, zephraai.com, keepersdi
 
 **Un solo conjunto broad.** Con $30/día, partir en 5 conjuntos deja a cada uno con ~5 leads/mes, y ninguno sale de aprendizaje. Lo que define el vertical es el anuncio: con la segmentación abierta, Meta busca a la persona según el creativo y el copy.
 
-- País: EE. UU. (Canadá pendiente de Orchid; healthcare siempre solo EE. UU.).
+- País: **EE. UU. + Canadá sin Quebec** (confirmado). El anuncio de healthcare dice "U.S. practices" para filtrar solo (HIPAA es de EE. UU.). Los leads canadienses (+1 con código de área de Canadá) se etiquetan "canada" en GHL.
 - Edad: público Advantage+ con edad mínima 30, sin intereses.
 - Exclusiones: leads y clientes actuales (público personalizado GHL).
 - Ubicaciones: Feed de Facebook e Instagram, Stories, Reels (con la versión 9:16). **Fuera:** Audience Network, anuncios superpuestos en Reels, columna derecha, Messenger.
@@ -106,7 +106,7 @@ Fuentes: wevion.ai, leadsync.me, olbuz.com, tofuads.com, zephraai.com, keepersdi
 
 1. ~~Presupuesto~~ → definido: $1,800 en diciembre.
 2. ¿"~20 days" es real?
-3. ¿Incluir Canadá (sin Quebec) para no-healthcare?
+3. ~~Canadá~~ → sí, sin Quebec.
 4. ¿P3 (timing) sí o no?
 
 ## 9. Presupuesto: diciembre $1,800 (lo no gastado pasa a enero) + enero $1,000
