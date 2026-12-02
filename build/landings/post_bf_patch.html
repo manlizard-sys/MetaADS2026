@@ -1,0 +1,42 @@
+<!-- ORCHID | Parche post Black Friday (2 dic 2026)
+  Pegar AL FINAL del código personalizado del bloque 1 de cada página (o en Settings > Tracking code > Footer de la página).
+  Quita la oferta vencida ($0 upfront / free onboarding, 50% off, cuenta regresiva, "Black Friday") y deja "Book a free call".
+  Lo que se mantiene porque sigue siendo verdad: llamada gratis de 30 min, reemplazo a $0, HIPAA-trained, apoyo de RR. HH.
+  Es temporal: cuando Orchid defina la oferta de año nuevo se reescriben los bloques. -->
+<style>
+.bf-offer,.bf-count,.bf-terms,.bfband,.gsf,.bigclock,.offerbar,.spots,.cta-row .terms,.mini-offer,.offer-pill,.count-label,
+#orchid-lp-book .units,.hero .units,.orx-postbf-hide{display:none!important}
+</style>
+<script>
+(function(){
+  var DROP=/50\s?%|\$0 (upfront|down)|black friday|december 1st|dec 1\b|onboarding is on us|free onboarding|getting started is free|before the deadline|lock in the offer|you keep the offer/i;
+  var SWAP=[
+    [/Get Started (Free|FREE)/g,'Book a Free Call'],[/Get started free/g,'Book a free call'],[/Get started for free/gi,'Book a free call'],
+    [/^Start for (free|\$0 down)$/i,'Start working together'],
+    [/^Black Friday · Limited spots$/,'Free 30-minute call'],[/^Black Friday · for our subscribers$/,'For Delegate Brief subscribers'],
+    [/^Your Black Friday offer is locked in$/,'Your call is booked'],
+    [/^FREE onboarding, 50% off month one$/,'Free 30-minute discovery call'],
+    [/The Black Friday offer has ended\.?/,'Book a free 30-minute call.'],
+    [/^onboarding fee, and \$0 to replace a fit that isn't right$/,"to replace a fit that isn't right"]
+  ];
+  var HIDE_PARENT=/^(What does the Black Friday offer include\?|What's the Black Friday offer\?|What if my call is after December 1st\?|\$0 down|50% off|50% off your first month|Only until December 1st|Booked before December 1st|Subscribers get the Black Friday offer too)$/;
+  function fix(){
+    var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT),n,list=[];
+    while(n=w.nextNode()){var p=n.parentElement; if(p&&!/^(SCRIPT|STYLE|NOSCRIPT)$/.test(p.tagName)) list.push(n);}
+    list.forEach(function(n){
+      var t=n.textContent, s=t.trim(); if(!s) return;
+      if(HIDE_PARENT.test(s)){var el=n.parentElement.closest('details,li,.card,.vert')||n.parentElement; el.classList.add('orx-postbf-hide'); return;}
+      var lead=(t.match(/^\s*/)||[''])[0], tail=(t.match(/\s*$/)||[''])[0], o=s; SWAP.forEach(function(r){o=o.replace(r[0],r[1]);});
+      if(DROP.test(o)){
+        var kept=o.split(/(?<=[.!?])\s+/).filter(function(x){return !DROP.test(x);}).join(' ');
+        if(!kept.trim()){var el=n.parentElement; if(el.tagName==='SMALL'||el.tagName==='B') el=el.parentElement; el.classList.add('orx-postbf-hide'); return;}
+        o=kept;
+      }
+      if(o!==s) n.textContent=lead+o+tail;
+    });
+    document.title=document.title.replace(/Black Friday:? ?Get Started Free/i,'Book a Free Call').replace(/Black Friday at Orchid \| \$0 Down \+ 50% Off Your First Month/i,'Book a Free Call with Orchid');
+  }
+  function run(){fix(); var c=0,iv=setInterval(function(){fix(); if(++c>8) clearInterval(iv);},700);}
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',run); else run();
+})();
+</script>

@@ -155,3 +155,8 @@ Las horas están en hora de Nueva York (zona horaria de la cuenta).
 - 2026-11-26: Correos v2 (tras publicar en GHL): etiqueta del encabezado y botones con bgcolor en td (los editores de GHL borran fondos de span), URL de empleo como constante, 08 con variante para el calendario Newsletter, cheatsheet reescrito con los dos métodos de publicación. ID del calendario Newsletter confirmado por API: jgKkDzsDyVnOGqkIMxaT (I mayúscula).
 - 2026-11-26: Correos v2 publicados en GHL por Claude de Chrome (10 correos, ambos calendarios, 5 plantillas, 3 workflows). Pruebas 07 y 02 OK en Gmail. Reporte en build/emails/orchid/_publicado_v2/REPORTE.md; cheatsheet con el paso de reescribir asunto y pre-header.
 - 2026-11-26: Correos v3 (aprobado): botones violeta/blanco y etiqueta amarilla con borde (sin relleno) por contraste en modo oscuro de Gmail. Republicado en GHL el 26 nov (confirmado por Manuel).
+
+## 2026-12-02 · Fin de Black Friday
+- Las 7 páginas (salud y emprendedores corta/larga, book-a-call, gracias, brief) seguían con la oferta vencida. Parche temporal build/landings/post_bf_patch.html (oculta oferta y cuenta regresiva, "Book a Free Call"), probado en vivo con Playwright. Prompt: build/prompts/chrome_quitar_black_friday.md (incluye SEO y correo 05 sin oferta).
+- Token de Meta sin acceso a la cuenta desde el 1 dic (usuario HL_Insights, error #200): no se pudo pausar ni editar anuncios. Los anuncios BF siguen activos; Manuel debe pausarlos a mano.
+- Tarea diaria del tablero desactivada el 1 dic, como estaba previsto.
