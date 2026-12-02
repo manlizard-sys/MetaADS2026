@@ -44,6 +44,9 @@ for r in get_all(f"{ACT}/insights", level="ad", time_increment=1, fields=FIELDS,
         "qualified": int(act(r, "offsite_conversion.fb_pixel_complete_registration")),
         "schedules": int(act(r, "offsite_conversion.fb_pixel_schedule", "schedule_total")),
         "profile_visits": int(sum(float(a["value"]) for a in r.get("actions") or [] if "profile_visit" in a["action_type"])),
+        # page/IG follows credited to the ad, if Meta reports any ("like" = page follow)
+        "follows": int(sum(float(a["value"]) for a in r.get("actions") or []
+                           if a["action_type"] == "like" or "follow" in a["action_type"])),
         "video_3s": int(act(r, "video_view")), "video_50": int(first(r, "video_p50_watched_actions")),
         "thruplay": int(first(r, "video_thruplay_watched_actions")),
     })
@@ -97,3 +100,5 @@ out.write_text(json.dumps({"rows": rows, "meta": [
     {"label": "Updated", "value": dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes")},
 ]}, ensure_ascii=False))
 print(out, len(rows), "rows")
+# followers vs. ads (reads the files written above; read-only)
+subprocess.run([sys.executable, str(Path(__file__).with_name("follower_attribution.py"))], timeout=300)

@@ -34,11 +34,16 @@ def main():
     rng = dict(since=since.isoformat(), until=(until + dt.timedelta(days=1)).isoformat())
     days, notes = {}, []
     row = lambda d: days.setdefault(d, {"date": d})
+    # daily insights are stamped with end_time = end of the day (next day 07/08:00 UTC): shift back one day
+    day_of = lambda end: (dt.date.fromisoformat(end[:10]) - dt.timedelta(days=1)).isoformat()
 
     # Instagram: new followers per day (follower_count) and gained/lost (follows_and_unfollows)
     try:
-        for v in get(f"{IG}/insights", TOKEN, metric="follower_count", period="day", **rng)["data"][0]["values"]:
-            row(v["end_time"][:10])["ig_new_followers"] = v["value"]
+        data = get(f"{IG}/insights", TOKEN, metric="follower_count", period="day", **rng)["data"]
+        if not data:  # Meta returns nothing for accounts under 100 followers
+            notes.append("IG follower_count: empty (Meta only reports it for accounts with 100+ followers)")
+        for v in (data[0]["values"] if data else []):
+            row(day_of(v["end_time"]))["ig_new_followers"] = v["value"]
     except MetaError as e:
         notes.append(f"IG follower_count: {e}")
     try:
@@ -52,6 +57,8 @@ def main():
                     row(d.isoformat())[k] = row(d.isoformat()).get(k, 0) + x["value"]
     except MetaError as e:
         notes.append(f"IG follows_and_unfollows: {e}")
+    if not any("ig_follows" in r or "ig_unfollows" in r for r in days.values()):
+        notes.append("IG follows_and_unfollows: no data returned (Meta withholds it for accounts under 100 followers)")
 
     # Facebook page: needs a Page token derived from the insights token
     try:
@@ -59,7 +66,7 @@ def main():
         for m in get(f"{PAGE}/insights", ptoken, metric="page_daily_follows_unique,page_daily_unfollows_unique,page_follows",
                      period="day", **rng)["data"]:
             for v in m["values"]:
-                row(v["end_time"][:10])[{"page_daily_follows_unique": "fb_follows", "page_daily_unfollows_unique": "fb_unfollows",
+                row(day_of(v["end_time"]))[{"page_daily_follows_unique": "fb_follows", "page_daily_unfollows_unique": "fb_unfollows",
                                           "page_follows": "fb_total"}[m["name"]]] = v["value"]
     except MetaError as e:
         notes.append(f"FB page insights: {e}")
