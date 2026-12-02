@@ -103,3 +103,7 @@ No old form or trigger was deleted or changed.
 ## 2026-12-01 · IAQ ES v5 form not reaching GHL; daily check back
 - 6 real leads from "SB · IAQ · ES · Nov 2026 v5 · 239" (Nov 29-30) never reached GHL (no Slack/email alerts). Other v5 forms OK. Likely the GHL trigger "FB · IAQ · ES · v5" or its field mapping. Fix prompt and an import CSV (scratchpad only, personal data) given to the user.
 - Daily Meta vs GHL check recreated (trig_01AQGrJtHJQEbefr3bsf6sHc, 7:47 am ET).
+
+## 2026-12-02 · Guest-Ready holiday ads published (approved by the user; prices approved by Mehdi Dec 1)
+- Services ad set: GR · Guest-Ready Package $229 · EN (120255311692810640) and GR · Paquete Visitas $229 · ES (120255311694300640). $229 (reg. $596): tank water heater flush + main line drain cleaning through an accessible clean-out; tankless +$100; extra charges may apply. v5 water heater flush forms (GHL tag meta-fl-*). Placement customization 4:5 / 9:16. Script: scripts/gr_publish.py.
+- To pause on Dec 24 at night (reminder scheduled).
