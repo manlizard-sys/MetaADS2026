@@ -43,7 +43,7 @@ Fuentes: wevion.ai, leadsync.me, olbuz.com, tofuads.com, zephraai.com, keepersdi
 - Edad: público Advantage+ con edad mínima 30, sin intereses.
 - Exclusiones: leads y clientes actuales (público personalizado GHL).
 - Ubicaciones: Feed de Facebook e Instagram, Stories, Reels (con la versión 9:16). **Fuera:** Audience Network, anuncios superpuestos en Reels, columna derecha, Messenger.
-- Presupuesto: $30/día (≈$900 en diciembre, escenario $1,000) o $60/día (escenario $2,000).
+- Presupuesto: **$55/día del 3 al 22 dic, $35/día del 23 al 31** (feriados, baja la intención B2B). Total leads ≈ $1,415. Ver sección 9.
 - Botón: "Sign up" ("Book now" no se acepta con formulario instantáneo; lo vimos en octubre).
 
 **5 anuncios, uno por vertical.** Cada uno lleva los 3 creativos morados (formato flexible, Meta elige la imagen) y el copy de su vertical:
@@ -104,7 +104,20 @@ Fuentes: wevion.ai, leadsync.me, olbuz.com, tofuads.com, zephraai.com, keepersdi
 
 ## 8. Pendiente de Orchid antes de publicar
 
-1. Presupuesto: $30/día o $60/día.
+1. ~~Presupuesto~~ → definido: $1,800 en diciembre.
 2. ¿"~20 days" es real?
 3. ¿Incluir Canadá (sin Quebec) para no-healthcare?
 4. ¿P3 (timing) sí o no?
+
+## 9. Presupuesto de diciembre: $1,800
+
+| Partida | Cálculo | Total |
+|---|---|---|
+| Gastado 1–2 dic (awareness) | real | ~$6 |
+| Leads, 3–22 dic | 20 días × $55 | $1,100 |
+| Leads, 23–31 dic | 9 días × $35 | $315 |
+| Awareness/engagement | 29 días × $6 | $174 |
+| Reserva para escalar | solo si el lead calificado cuesta < $80 | ~$205 |
+| **Total** | | **$1,800** |
+
+Por qué: a $55/día el conjunto puede sacar ~25–35 leads en 3 semanas (con un CPL de $35–45), suficiente para salir de aprendizaje y para que ventas califique. La reserva solo se usa si los números lo justifican; si no, no se gasta.
