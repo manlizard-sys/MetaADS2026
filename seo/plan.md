@@ -56,7 +56,7 @@ orchidpros.com/
 | Semana | Fechas | Qué | Quién | Por qué ahora |
 |---|---|---|---|---|
 | 1 | 7–13 dic | **Arreglos críticos de la auditoría:** C1 (títulos de salud y marketing), C2 (enlaces 404), C3 (salud en el menú), C4 (tagline del sitio). C6 ("setup fee") espera la revisión legal de los Términos. **Revisar** en Site Kit si Search Console ya está conectado, y si no, configurarlo (propiedad de dominio + sitemap), Bing Webmaster (importar desde GSC) e IndexNow. **Noindex** en las landings de GHL (con tu aprobación); las de Black Friday vencen el 1 dic. Medir PageSpeed con la llave. | Tú | Es lo que más rinde por hora: hoy Google muestra a la página de salud como si fuera de abogados. |
-| 1 | 7–13 dic | **Medición orgánica** (sección 4): decidir Calendly o GHL, instalar `scripts/seo/organic_source.js` y crear el canal de IA en la propiedad GA4 **que ya existe**. | Tú | Sin esto no se sabe qué cita vino de Google. |
+| 1 | 7–13 dic | **Medición orgánica** (sección 4): limpiar y etiquetar `book-a-call` en GHL, cambiar los botones del sitio a esa página, instalar `scripts/seo/organic_source.js` y crear el canal de IA en la propiedad GA4 **que ya existe**. | Tú | Sin esto no se sabe qué cita vino de Google. |
 | 2 | 14–20 dic | **Publicar la página de salud nueva** (brief 1) con schema Service + FAQPage. Arreglos I2, I4, I6, I7 e I10. Pedir reseñas a clientes reales (ver sección 5). | Diseño + Tú | Mercado prioritario y el de la campaña de Meta. |
 | 3 | 21–27 dic | Texto de **/pricing/** (brief 2) y especificación de la calculadora. Unificar calculadoras de abogados (I8). Noindex o enlaces de huérfanas (I9). | Diseño + Desarrollo | Semana de fiestas: trabajo de escritorio. |
 | 4 | 28 dic – 3 ene | **Publicar /pricing/ y la calculadora.** Reescribir el FAQ con H1, respuestas cortas y FAQPage. | Desarrollo + Tú | Intención comercial alta; además sirve de destino para los anuncios. |
@@ -92,7 +92,7 @@ Todo el texto para el sitio va en inglés de EE. UU. Los datos que hay que confi
 | Secundarias | bilingual medical virtual assistant, HIPAA trained virtual assistant, medical virtual assistant services, remote medical receptionist, insurance verification virtual assistant |
 
 **Secciones (H2), en orden**
-1. **Hero.** Subtítulo: `Dedicated, HIPAA-trained remote staff from Colombia who speak English and Spanish and work your hours. From $15/hour.` Botón principal: `Book a free call` (al Calendly que usa hoy el sitio, o a GHL si se decide cambiar; sección 4). Secundario: `See pricing` (a `/pricing/`). Foto real de los fundadores o del equipo, no de banco.
+1. **Hero.** Subtítulo: `Dedicated, HIPAA-trained remote staff from Colombia who speak English and Spanish and work your hours. From $15/hour.` Botón principal: `Book a free call` (a `go.orchidpros.com/book-a-call`; sección 4). Secundario: `See pricing` (a `/pricing/`). Foto real de los fundadores o del equipo, no de banco.
 2. **A real person, not a bot.** Dos frases: Orchid da una persona dedicada, no un software de IA. Distingue la página de los resultados de IA que dominan la búsqueda.
 3. **What your medical virtual assistant can handle.** Los 6 roles actuales (billing & coding, insurance verification & prior authorization, scheduling & intake, virtual medical assistant & receptionist, revenue cycle & claims follow-up, bilingual patient communication), cada uno con 2–3 tareas. H3 por rol.
 4. **Why practices choose Orchid.** Seis puntos:
@@ -243,20 +243,29 @@ Yoast ya genera WebPage, Organization y BreadcrumbList. Las respuestas del FAQPa
 | Páginas indexadas / con problemas | Search Console → Indexación | Sitemap enviado frente a indexadas; ninguna URL de go.orchidpros.com indexada | 100% de las páginas nuevas indexadas en ≤14 días |
 | Sesiones orgánicas en páginas de servicio | GA4 → Adquisición de tráfico, canal "Organic Search" + página de destino | Solo páginas de mercado, precios y calculadora | Base en el mes 1 |
 | Clics a la cita desde el sitio | GA4, evento `cta_book_call` (nuevo, ver abajo) | Por página de origen | Base en el mes 1 |
-| **Leads orgánicos** | Calendly: citas con `utm_source` organic o ai (o GHL, según la decisión de la sección 4) | Excluyendo spam y quien busca empleo | El número que importa; base en el mes 1 |
+| **Leads orgánicos** | GHL: contactos con cita cuyo `utm_source` es un buscador o una IA y `utm_campaign=seo`; GA4: evento `book_call_done` del canal orgánico | Excluyendo spam y quien busca empleo | El número que importa; base en el mes 1 |
 | **Citas agendadas orgánicas** | Las mismas citas, asistidas y calificadas | Calificadas = quiere contratar | Igual |
 | Tráfico desde IA | GA4, canal personalizado "AI" (abajo) | chatgpt.com, perplexity.ai, copilot.microsoft.com, gemini.google.com, claude.ai | Base |
 | Menciones en IA | Prueba manual mensual (sección 5) | Prompts con Orchid citado / total | ≥2 de 10 al día 90 |
 
 No pongo metas numéricas de leads porque hoy no hay ninguna medición orgánica. Las metas salen del mes 1.
 
-**Cómo se marca el tráfico orgánico (semana 1)** · corregido el 30 nov 2026
+**Cómo se marca el tráfico orgánico (semana 1)** · decidido el 2 dic 2026: **las citas orgánicas van a GoHighLevel**
 
-Los botones de orchidpros.com van a **Calendly** (`calendly.com/orchid-pros/discovery-call-orchid`) y el formulario de contacto es de Fluent Forms. Ninguna página revisada enlaza a GoHighLevel. Por eso hay que decidir primero:
-- **A. Cambiar los botones a `go.orchidpros.com/book-a-call`.** Anuncios y orgánico quedan en el mismo CRM. Antes hay que quitar de esa página la oferta de Black Friday (hoy está en su título).
-- **B. Seguir con Calendly.** Las citas orgánicas se leen en Calendly, o se conecta Calendly con GHL.
+Hoy los botones de orchidpros.com van a Calendly (`calendly.com/orchid-pros/discovery-call-orchid`) y el formulario de contacto es de Fluent Forms. Se cambian a `go.orchidpros.com/book-a-call`, para que anuncios y orgánico queden en el mismo CRM. Revisión de esa página el 2 dic:
 
-El script `scripts/seo/organic_source.js` sirve para las dos:
+| Qué | Hoy | Qué hacer (tú, en GHL) |
+|---|---|---|
+| Título | `Black Friday at Orchid \| $0 Down + 50% Off Your First Month` y 13 menciones de Black Friday en la página (la oferta venció el 1 dic) | Quitar la oferta. Título sugerido: `Book a Free Call \| Orchid`. Si los anuncios necesitan una oferta, que usen su propia landing. |
+| Página de gracias | `book-a-call-thanks` también menciona Black Friday (4 veces) | Quitar la oferta. |
+| Etiqueta de Google | Ninguna en las dos páginas | Pegar la etiqueta de la propiedad GA4 **que ya existe** (`G-YN9ZXD0YBK`) en el head de las dos. |
+| noindex | Ninguno en el head | Ponerlo en las dos. No frena a quien llega desde un botón; solo evita que Google la muestre en vez de `/contact/`. |
+| Dominios en GA4 | Solo orchidpros.com | Admin → Flujos de datos → Configurar dominios: agregar `orchidpros.com` y `go.orchidpros.com`, para que la visita no se corte al pasar de un dominio al otro. |
+| Fuente en el contacto | Sin probar | Hacer una cita de prueba desde `go.orchidpros.com/book-a-call?utm_source=google&utm_medium=organic&utm_campaign=seo` y ver si la ficha del contacto en GHL guarda esas UTM (atribución). Si no, agregar campos ocultos UTM al calendario. |
+
+Orden: primero limpiar y etiquetar la página de GHL; después cambiar los botones del sitio; después instalar el script. Mientras tanto, Calendly sigue funcionando.
+
+El script `scripts/seo/organic_source.js` ya marca los enlaces a `go.orchidpros.com`:
 1. Detecta de dónde llegó la visita: `organic` (buscadores), `ai` (ChatGPT, Perplexity, Copilot, Gemini, Claude), `referral` o `direct`. Respeta las UTM de los anuncios.
 2. Agrega `utm_source`, `utm_medium`, `utm_campaign=seo` y `utm_content=<página de entrada>` a los enlaces y al calendario incrustado.
 3. Envía a GA4 el evento `cta_book_call` al hacer clic en un enlace de cita.
@@ -265,7 +274,8 @@ El script `scripts/seo/organic_source.js` sirve para las dos:
 No marca el formulario de Fluent Forms: para eso hay que agregarle campos ocultos. Pruebas: `node scripts/seo/organic_source.test.mjs` (navegador simulado; falta probarlo en el sitio). Se instala con WPCode, con tu aprobación.
 
 **GA4:** ya está en WordPress (`G-YN9ZXD0YBK`, por Site Kit). **No crear otra propiedad.**
-- Si se elige A: pegar esa misma etiqueta en el head de las páginas de GHL y agregar `go.orchidpros.com` en Configurar dominios.
+- Pegar esa misma etiqueta en el head de `book-a-call` y `book-a-call-thanks`, y configurar los dos dominios (tabla de arriba).
+- Crear el evento clave `book_call_done` cuando se vea `book-a-call-thanks` (GA4 → Eventos → Crear evento, condición `page_location` contiene `book-a-call-thanks`).
 - Marcar `cta_book_call` como evento clave.
 - Crear el grupo de canales "AI".
 
