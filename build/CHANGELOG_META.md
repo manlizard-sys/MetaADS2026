@@ -202,3 +202,11 @@ Las horas están en hora de Nueva York (zona horaria de la cuenta).
 - Formulario v2 (filtra a quien busca empleo). UTM utm_campaign=leads_dic26_hanukkah.
 - Anuncios: A · 8 tasks (8nights_1), B · Take all eight (8nights_2), C · Carrusel (ambos). 4:5 en feed; 9:16 hechos con Higgsfield (gpt_image_2_6) en stories y reels. Vistas previas revisadas.
 - Claim "Verified + NDA" confirmado por Manuel (3 dic).
+
+## 2026-12-03 · Revisión de coherencia creativo/copy
+- Interacción: los 3 anuncios tenían títulos heredados ("Black Friday at Orchid | $0 Down…" y "Ethical Outsourcing for Law Firms & Real Estate"). Se crearon creativos nuevos con título propio:
+  - new_year_resolution: "Book a free 30-minute call", botón "Book now".
+  - reloj_arena y gift_time: "Get a few hours back every week".
+  - Mismo ad id; los likes previos quedan en las publicaciones viejas.
+- Facebook volvió a leer book-a-call; su título ahora es "Book a Free Call | Orchid".
+- Pendiente para la revisión del 4 dic: añadir "✓ About 60% less than a U.S. hire" a los 4 anuncios de la v2 con imágenes de $40k. Confirmar el claim "Verified U.S. experience" de 40k_less.
