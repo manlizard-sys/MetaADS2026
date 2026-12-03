@@ -209,4 +209,4 @@ Las horas están en hora de Nueva York (zona horaria de la cuenta).
   - reloj_arena y gift_time: "Get a few hours back every week".
   - Mismo ad id; los likes previos quedan en las publicaciones viejas.
 - Facebook volvió a leer book-a-call; su título ahora es "Book a Free Call | Orchid".
-- Pendiente para la revisión del 4 dic: añadir "✓ About 60% less than a U.S. hire" a los 4 anuncios de la v2 con imágenes de $40k. Confirmar el claim "Verified U.S. experience" de 40k_less.
+- Pendiente para la revisión del 4 dic: añadir "✓ About 60% less than a U.S. hire" a los 4 anuncios de la v2 con imágenes de $40k. Claim "Verified U.S. experience" (40k_less) confirmado por Manuel (3 dic).
