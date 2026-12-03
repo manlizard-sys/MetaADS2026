@@ -180,3 +180,6 @@ Las horas están en hora de Nueva York (zona horaria de la cuenta).
   - El workflow "Meta CAPI · Lead calificado" ahora se dispara solo con esa etapa y sigue enviando CompleteRegistration (Funnel Event).
   - GHL tiene "Lead Event" con Stage Name y Lead ID (equivale a la integración CRM de Conversion Leads). Prompt siguiente: build/prompts/chrome_capi_lead_events_dic2026.md.
   - Nota: la verificación disparó 1 Schedule falso en el píxel (visita a thanks).
+
+## 2026-12-03 · Leads v1 pausado
+- Conjunto Broad pausado (aprobado por el dueño). En ~18 h: $36.24, 573 impresiones, 5 leads en GHL, los 5 "I'm looking for a job.". Plan v2 para aprobar: build/plan_leads_v2_dic2026.md (formulario anti buscadores de empleo, copy "not a job post", segmentación por dueños y cargos con alcance de 11–13 M).
