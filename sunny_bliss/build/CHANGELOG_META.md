@@ -114,3 +114,8 @@ No old form or trigger was deleted or changed.
 - Lost leads Dec 1-2 (2 real ones): imported by CSV instead of GHL "Sync Leads" (which would fire SMS/email/Slack for old leads).
 - Rule: whenever Facebook is reconnected from another GHL sub-account, keep every client's page selected.
 - Out of scope, still open: Social Planner expired connection, Instagram permissions for Sunny Bliss, OzziOS and Zapier (234230510040096) webhooks failing on the page.
+
+## 2026-12-03 · Services ad set trimmed to 8 ads (approved by the user)
+- Reason: ~18 active ads for $59/day; Meta put almost all spend on IAQ ES and the new Guest-Ready ads got $4 in their first day.
+- Paused: IAQ EN, SI EN, SI ES (back in January with the New Year Silver promo), IG FL EN, IG FL ES, EV EN, EV ES, IG EV ES.
+- Active: GR EN/ES, IG EV EN, FL EN/ES, IAQ ES, TU EN/ES. Pausing ads does not reset the ad set learning.
