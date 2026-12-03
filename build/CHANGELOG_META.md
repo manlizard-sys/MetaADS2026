@@ -210,3 +210,8 @@ Las horas están en hora de Nueva York (zona horaria de la cuenta).
   - Mismo ad id; los likes previos quedan en las publicaciones viejas.
 - Facebook volvió a leer book-a-call; su título ahora es "Book a Free Call | Orchid".
 - Pendiente para la revisión del 4 dic: añadir "✓ About 60% less than a U.S. hire" a los 4 anuncios de la v2 con imágenes de $40k. Claim "Verified U.S. experience" (40k_less) confirmado por Manuel (3 dic).
+
+## 2026-12-03 · v2: copy alineado con las imágenes de $40k (hecho hoy, no mañana)
+- Healthcare y Realtors (40k_less): se añadieron "✓ Verified U.S. experience" y "✓ About 60% less than a U.S. hire".
+- Finance y Accounting (save_40k): se añadió "✓ About 60% less than a U.S. hire".
+- Creativos nuevos en los mismos ads (ids viejos en old_creative_id). Vistas previas de feed y stories revisadas.

@@ -180,29 +180,33 @@
         "name": "Realtors",
         "image": "40k_less",
         "ad_id": "120258106838520196",
-        "creative_id": "1185517057309102",
-        "status": "ACTIVE"
+        "creative_id": "1522311486414473",
+        "status": "ACTIVE",
+        "old_creative_id": "1185517057309102"
       },
       {
         "name": "Healthcare",
         "image": "40k_less",
         "ad_id": "120258106838830196",
-        "creative_id": "1102423452842955",
-        "status": "ACTIVE"
+        "creative_id": "1722399946154694",
+        "status": "ACTIVE",
+        "old_creative_id": "1102423452842955"
       },
       {
         "name": "Finance",
         "image": "save_40k",
         "ad_id": "120258106839450196",
-        "creative_id": "1536293595074230",
-        "status": "ACTIVE"
+        "creative_id": "1832155367996605",
+        "status": "ACTIVE",
+        "old_creative_id": "1536293595074230"
       },
       {
         "name": "Accounting",
         "image": "save_40k",
         "ad_id": "120258106839740196",
-        "creative_id": "1093716323712909",
-        "status": "ACTIVE"
+        "creative_id": "1970086434374294",
+        "status": "ACTIVE",
+        "old_creative_id": "1093716323712909"
       }
     ]
   },
