@@ -183,3 +183,9 @@ Las horas están en hora de Nueva York (zona horaria de la cuenta).
 
 ## 2026-12-03 · Leads v1 pausado
 - Conjunto Broad pausado (aprobado por el dueño). En ~18 h: $36.24, 573 impresiones, 5 leads en GHL, los 5 "I'm looking for a job.". Plan v2 para aprobar: build/plan_leads_v2_dic2026.md (formulario anti buscadores de empleo, copy "not a job post", segmentación por dueños y cargos con alcance de 11–13 M).
+- **Leads v2 activo (aprobado por el dueño):**
+  - Conjunto 120258106837030196 "v2 · Dueños + cargos", $55/día hasta el 21 dic, en la misma campaña.
+  - Segmentación: comportamientos Small business owners y Business page admins, o 13 cargos (Owner, CEO, Founder, Practice Manager, Realtor, Broker, CPA, Financial adviser, Dentist…). Alcance de 11–13 M.
+  - Formulario v2 1821060702339467: intro "This is not a job application", P1 con las mismas opciones de GHL, P4 obligatoria "Business name or website".
+  - 5 anuncios con copy "(not a job post)" y cierre "This ad is for employers".
+  - El conjunto v1 sigue pausado. Vista previa: build/creatives/dec2026/preview_meta_leads_v2.png.

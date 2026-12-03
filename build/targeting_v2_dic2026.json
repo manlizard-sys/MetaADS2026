@@ -1,0 +1,66 @@
+{
+  "behaviors": [
+    {
+      "id": "6002714898572",
+      "name": "Small business owners"
+    },
+    {
+      "id": "6020530281783",
+      "name": "Business page admins"
+    }
+  ],
+  "work_positions": [
+    {
+      "id": "110722838955052",
+      "name": "Owner"
+    },
+    {
+      "id": "109288035760640",
+      "name": "Business Owner"
+    },
+    {
+      "id": "138050029568986",
+      "name": "Owner and Founder"
+    },
+    {
+      "id": "103113219728224",
+      "name": "Chief executive officer"
+    },
+    {
+      "id": "221853711359062",
+      "name": "CEO & Founder"
+    },
+    {
+      "id": "911356208895948",
+      "name": "Practice Manager"
+    },
+    {
+      "id": "1569299249954237",
+      "name": "Medical Practice Manager"
+    },
+    {
+      "id": "103251056398416",
+      "name": "Owner/Office Manager"
+    },
+    {
+      "id": "997711030247472",
+      "name": "Realtor"
+    },
+    {
+      "id": "111867022164671",
+      "name": "Real estate broker"
+    },
+    {
+      "id": "107452832618122",
+      "name": "Certified Public Accountant"
+    },
+    {
+      "id": "108173379210853",
+      "name": "Financial adviser"
+    },
+    {
+      "id": "108768179146852",
+      "name": "Dentist"
+    }
+  ]
+}
