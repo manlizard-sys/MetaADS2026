@@ -119,3 +119,6 @@ No old form or trigger was deleted or changed.
 - Reason: ~18 active ads for $59/day; Meta put almost all spend on IAQ ES and the new Guest-Ready ads got $4 in their first day.
 - Paused: IAQ EN, SI EN, SI ES (back in January with the New Year Silver promo), IG FL EN, IG FL ES, EV EN, EV ES, IG EV ES.
 - Active: GR EN/ES, IG EV EN, FL EN/ES, IAQ ES, TU EN/ES. Pausing ads does not reset the ad set learning.
+
+## 2026-12-03 · Budget ramp, week 3 (approved by the user)
+- Leads ad set: $59 to $62/day. Awareness: $15 to $16/day. Services total $74 to $78/day (80/20). With the ZIP test ($10/day, ends Dec 9): $88/day, ~$2,680/month. Week Nov 26-Dec 2: services $456, 17 leads, CPL $27.
