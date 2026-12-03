@@ -189,3 +189,9 @@ Las horas están en hora de Nueva York (zona horaria de la cuenta).
   - Formulario v2 1821060702339467: intro "This is not a job application", P1 con las mismas opciones de GHL, P4 obligatoria "Business name or website".
   - 5 anuncios con copy "(not a job post)" y cierre "This ad is for employers".
   - El conjunto v1 sigue pausado. Vista previa: build/creatives/dec2026/preview_meta_leads_v2.png.
+- **CAPI de etapas CRM (3 dic):** workflow GHL "Meta CAPI · Etapas CRM (Lead Event)" (b4b6ebef-9801-4b6a-a3a0-90a1698a785c) PUBLICADO.
+  - Disparadores: 4 etapas de VENTAS - ORCHID (Llamada Agendada, Asistida, Calificado (llamada), Cliente Ganado), solo leads con la etiqueta fb-instant-form.
+  - Envía un Lead Event al dataset 2271987886986577 con Stage Name {{opportunity.stage_name}} y Lead ID {{contact.facebookLeadId}}.
+  - El token lo pegó el dueño a mano.
+  - La integración "Meta Ads Data Advisor" (LeadConnector) NO se aceptó, para evitar duplicados.
+  - Falta verificarlo con el primer lead real. Duda abierta: si el workflow 02, que CREA la oportunidad en Llamada Agendada, dispara "stage changed".
