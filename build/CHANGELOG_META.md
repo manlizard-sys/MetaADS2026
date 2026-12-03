@@ -201,4 +201,4 @@ Las horas están en hora de Nueva York (zona horaria de la cuenta).
 - Segmentación: 53 códigos postales/FSA (build/geo_hanukkah2026.json: Brooklyn, Five Towns, Monsey, Lakewood, Teaneck/Passaic, Boca, Aventura, LA, Chicago, Baltimore, Toronto/Thornhill, Vaughan) + dueños/cargos de la v2, 30-65, excluye leads 180D. Alcance estimado 137-161 mil. Sin segmentación por religión (política de Meta).
 - Formulario v2 (filtra a quien busca empleo). UTM utm_campaign=leads_dic26_hanukkah.
 - Anuncios: A · 8 tasks (8nights_1), B · Take all eight (8nights_2), C · Carrusel (ambos). 4:5 en feed; 9:16 hechos con Higgsfield (gpt_image_2_6) en stories y reels. Vistas previas revisadas.
-- Pendiente de confirmar: el claim "Verified + NDA" del creativo 2.
+- Claim "Verified + NDA" confirmado por Manuel (3 dic).
