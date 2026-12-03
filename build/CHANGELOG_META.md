@@ -195,3 +195,10 @@ Las horas están en hora de Nueva York (zona horaria de la cuenta).
   - El token lo pegó el dueño a mano.
   - La integración "Meta Ads Data Advisor" (LeadConnector) NO se aceptó, para evitar duplicados.
   - Falta verificarlo con el primer lead real. Duda abierta: si el workflow 02, que CREA la oportunidad en Llamada Agendada, dispara "stage changed".
+
+## 2026-12-03 · Prueba Hanukkah (activa)
+- Conjunto 120258123342200196 "Hanukkah · Zonas + dueños/cargos · US + CA · Form v2" en la campaña Leads Dic 2026. $15/día, hasta el 13 dic 00:00 ET.
+- Segmentación: 53 códigos postales/FSA (build/geo_hanukkah2026.json: Brooklyn, Five Towns, Monsey, Lakewood, Teaneck/Passaic, Boca, Aventura, LA, Chicago, Baltimore, Toronto/Thornhill, Vaughan) + dueños/cargos de la v2, 30-65, excluye leads 180D. Alcance estimado 137-161 mil. Sin segmentación por religión (política de Meta).
+- Formulario v2 (filtra a quien busca empleo). UTM utm_campaign=leads_dic26_hanukkah.
+- Anuncios: A · 8 tasks (8nights_1), B · Take all eight (8nights_2), C · Carrusel (ambos). 4:5 en feed; 9:16 hechos con Higgsfield (gpt_image_2_6) en stories y reels. Vistas previas revisadas.
+- Pendiente de confirmar: el claim "Verified + NDA" del creativo 2.

@@ -185,5 +185,35 @@
         "status": "ACTIVE"
       }
     ]
+  },
+  "hanukkah": {
+    "form_id": "1821060702339467",
+    "adset_id": "120258123342200196",
+    "image_hashes": {
+      "8nights_1": "a543ffbcbc8290904f6138d23a6e1cf4",
+      "8nights_2": "0cac3f413a5fe5a5aa3700437fc37ee3",
+      "8nights_1_9x16": "f7e1f90d665774ae74564140bd735efe",
+      "8nights_2_9x16": "c27bef7d33489607a95fb14cbb3c8dfb"
+    },
+    "ads": [
+      {
+        "name": "A · 8 tasks",
+        "ad_id": "120258123344230196",
+        "creative_id": "41448607948059754",
+        "status": "ACTIVE"
+      },
+      {
+        "name": "B · Take all eight",
+        "ad_id": "120258123345050196",
+        "creative_id": "2376662616206114",
+        "status": "ACTIVE"
+      },
+      {
+        "name": "C · Carrusel",
+        "ad_id": "120258123345730196",
+        "creative_id": "1800863394550161",
+        "status": "ACTIVE"
+      }
+    ]
   }
 }
