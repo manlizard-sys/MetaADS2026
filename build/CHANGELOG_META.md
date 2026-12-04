@@ -223,4 +223,4 @@ Las horas están en hora de Nueva York (zona horaria de la cuenta).
 - Hallazgos de la prueba:
   - Las UTM del botón "Pick a time" las reemplaza Meta por las url_tags del anuncio (utm_campaign = la del anuncio, no leads_dic26_if_v3).
   - Si el lead usa otro email en el calendario, GHL crea un contacto duplicado sin etiquetas.
-- Pendiente (limpieza manual en GHL): cancelar la cita del 9 dic 12:00 PM Bogotá "Test 58" y borrar los 2 contactos Test 58, su oportunidad y sus tareas.
+- Limpieza en GHL hecha y verificada por API: cita del 9 dic cancelada; 2 contactos Test 58 borrados, con su oportunidad y sus tareas.
