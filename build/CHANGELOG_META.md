@@ -215,3 +215,12 @@ Las horas están en hora de Nueva York (zona horaria de la cuenta).
 - Healthcare y Realtors (40k_less): se añadieron "✓ Verified U.S. experience" y "✓ About 60% less than a U.S. hire".
 - Finance y Accounting (save_40k): se añadió "✓ About 60% less than a U.S. hire".
 - Creativos nuevos en los mismos ads (ids viejos en old_creative_id). Vistas previas de feed y stories revisadas.
+
+## 2026-12-04 · Formulario v3 con lógica en los 8 anuncios
+- Formulario v3 2199090954333696: si la persona elige "I'm looking for a job.", el formulario se cierra en un final de no lead → orchidpros.com/work-with-us (Meta no envía sus datos).
+- Probado por Manuel en Instagram (video). El camino de empleo salta directo, sin pedir datos. El camino de contratar llega a GHL con los campos y etiquetas correctos (contacto Test 58).
+- Los 8 anuncios (5 v2 + 3 Hanukkah) pasaron al v3 por API: mismo copy, mismas imágenes 4:5/9:16, mismas etiquetas de URL. Vistas previas revisadas: build/creatives/preview_form_v3_{1,2}.png.
+- Hallazgos de la prueba:
+  - Las UTM del botón "Pick a time" las reemplaza Meta por las url_tags del anuncio (utm_campaign = la del anuncio, no leads_dic26_if_v3).
+  - Si el lead usa otro email en el calendario, GHL crea un contacto duplicado sin etiquetas.
+- Pendiente (limpieza manual en GHL): cancelar la cita del 9 dic 12:00 PM Bogotá "Test 58" y borrar los 2 contactos Test 58, su oportunidad y sus tareas.
