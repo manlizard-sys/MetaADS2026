@@ -4,6 +4,18 @@ Fecha del rastreo: 27 nov 2026. Solo lectura: no se cambió nada en WordPress, G
 
 > **Corregido el 30 nov 2026.** La versión del 27 nov tenía errores: decía que no había GA4 (sí hay), que dos landings eran copias exactas (son las dos variantes de la prueba A/B) y que el "setup fee" solo salía en el FAQ (está en 5 páginas, incluidos los términos legales). Tampoco decía que el sitio agenda por Calendly.
 
+> **Arreglos aplicados el 3 dic 2026** (con autorización, desde wp-admin). Se verificaron después con `node scripts/seo/crawl.mjs`.
+> - **C1:** cambié el título, la descripción y la frase clave de Yoast en `/solutions/healthcare/` y `/solutions/marketing-creative/`.
+> - **C2:** quité de la home las tarjetas a `/operations-administration/` y `/technology-data/`, y corregí los dos enlaces a contacto en `/real-estate/`. Quedan 0 enlaces a 404.
+> - **C3:** agregué "Healthcare" como primer elemento de Industries en el menú. Los enlaces de la home ahora van a `/solutions/...`.
+> - **C4:** cambié el nombre del sitio a "Orchid" y el tagline a "Bilingual remote staff from Colombia for US and Canadian businesses". En Yoast, el separador de título ahora es `|` y el nombre alterno es "Orchid Pros".
+> - **Home:** título `Bilingual Remote Staff from Colombia | Orchid` y descripción nueva. Esto resuelve también M2 (el error "oursourcing").
+> - **I6:** quité "Elementor Header & Footer" de los resultados de búsqueda y del sitemap.
+> - **I7:** llms.txt ahora tiene 11 páginas elegidas a mano. Para que Yoast lo regenerara, apagué "Create LLMs.txt file" en Hostinger → Tools, porque ese plugin había puesto su propio archivo con ofertas vencidas.
+> - **Instagram:** en Yoast cambié el perfil a `orchidpros.staffing`.
+>
+> Siguen pendientes: C5 (contenido de salud), C6 (setup fee, en revisión legal), el título de `/law-firm/` (63 caracteres) y el resto de los puntos I y M.
+
 **Cómo se hizo**
 - `scripts/seo/crawl.mjs`: rastrea las 21 URLs del sitemap de Yoast y las 20 páginas publicadas de la API de WordPress (no hay entradas de blog), más los enlaces internos que apuntan fuera de ese grupo.
 - `scripts/seo/ghl_pages.mjs`: revisa las páginas de go.orchidpros.com citadas en este repo.
