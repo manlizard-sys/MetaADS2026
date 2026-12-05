@@ -224,3 +224,8 @@ Las horas están en hora de Nueva York (zona horaria de la cuenta).
   - Las UTM del botón "Pick a time" las reemplaza Meta por las url_tags del anuncio (utm_campaign = la del anuncio, no leads_dic26_if_v3).
   - Si el lead usa otro email en el calendario, GHL crea un contacto duplicado sin etiquetas.
 - Limpieza en GHL hecha y verificada por API: cita del 9 dic cancelada; 2 contactos Test 58 borrados, con su oportunidad y sus tareas.
+
+## 2026-12-05 · Ajuste de presupuesto
+- v2: anuncio Healthcare PAUSADO. Gastó $100.73 de los $125.86 del conjunto y solo trajo un lead que busca empleo.
+- v2: presupuesto de $55 a $35/día. Hanukkah: de $15 a $35/día, hasta el 12 dic.
+- Calificación de Andrea por llamada: Alex (Fathers Families In Transition, Hanukkah B) es BUENO; Dick (negocio "H", v2 Entrepreneurs, form v3) es FALSO.
