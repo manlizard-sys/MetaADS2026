@@ -122,3 +122,8 @@ No old form or trigger was deleted or changed.
 
 ## 2026-12-03 · Budget ramp, week 3 (approved by the user)
 - Leads ad set: $59 to $62/day. Awareness: $15 to $16/day. Services total $74 to $78/day (80/20). With the ZIP test ($10/day, ends Dec 9): $88/day, ~$2,680/month. Week Nov 26-Dec 2: services $456, 17 leads, CPL $27.
+
+## 2026-12-07 · Facebook → GHL connection lost again (Dec 5) and reconnected (user with Claude in Chrome)
+- Same cause as Dec 2: LeadConnector page access on Manuel's Facebook account was "current Pages only" with 3 other clients' pages; Sunny Bliss unselected. 7 real leads (Dec 2-7) did not reach GHL; import CSV given to the user (scratchpad only).
+- Fix: GHL → Integrations → Facebook → Reconnect with "Opt in to all current and future Pages" (future reconnects start from all pages). "Sync Leads" not run.
+- Pending: confirm Sunny Bliss linked for lead sync, test lead, find which other GHL sub-account reconnects with "current Pages only" (likely Hard Shell Exteriors or Home Service Hero).
