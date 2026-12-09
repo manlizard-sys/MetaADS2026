@@ -106,19 +106,19 @@ s.addText([
 // ---------- 2. Summary ----------
 s = slide("CONTENT", "Resumen");
 s.addText("Resumen", { placeholder: "title" });
-[["$402.59", "Inversión", "Diciembre: $361.65 de $1,800"], ["9", "Leads en Meta", "7 buscaban empleo"], ["1", "Lead calificado", "Alex · confirmado por llamada"]]
+[["$402.59", "Inversión", "Diciembre: $361.65 de $1,800"], ["9", "Leads en Meta", "7 buscaban empleo"], ["1", "Lead por confirmar", "Alex · pendiente"]]
   .forEach(([big, label, sub], i) => {
     const x = 0.5 + i * 3.07;
     card(s, x, 1.25, 2.86, 2.15, `Stat card ${i + 1}`);
-    T(s, big, { x: x + 0.25, y: 1.45, w: 2.4, h: 0.95, fontSize: 44, bold: true, color: i === 2 ? C.accent4 : C.text2, fontFace: THEME.headFontFace, objectName: `Stat ${i + 1}` });
+    T(s, big, { x: x + 0.25, y: 1.45, w: 2.4, h: 0.95, fontSize: 44, bold: true, color: C.text2, fontFace: THEME.headFontFace, objectName: `Stat ${i + 1}` });
     T(s, label, { x: x + 0.25, y: 2.45, w: 2.4, h: 0.35, fontSize: 15, bold: true, color: C.text1, objectName: `Stat label ${i + 1}` });
     T(s, sub, { x: x + 0.25, y: 2.8, w: 2.4, h: 0.45, fontSize: 11, color: C.accent6, objectName: `Stat note ${i + 1}` });
   });
 T(s, [
   { text: "Volvieron los leads (0 la semana anterior), pero casi todos buscaban empleo. ", options: { bold: true } },
-  { text: "Ajustamos el formulario dos veces; desde el 4 dic quien busca empleo ya no puede dejar sus datos. El único lead bueno vino de la prueba de Hanukkah, que costó $100 en la semana. Costo por lead calificado: $402.59." },
+  { text: "Ajustamos el formulario dos veces; desde el 4 dic quien busca empleo ya no puede dejar sus datos. El único lead prometedor (Alex) vino de la prueba de Hanukkah, que costó $100 en la semana; todavía no está confirmado como cliente potencial." },
 ], { x: 0.5, y: 3.7, w: 9, h: 1.1, fontSize: 13, color: C.text1, valign: "top", objectName: "Summary" });
-s.addNotes("Lead calificado = respondió 'I want to hire.' y ventas lo confirmó por llamada. Dick también respondió 'I want to hire.' pero Andrea confirmó que era falso.");
+s.addNotes("Lead calificado = respondió 'I want to hire.' y ventas lo confirmó. Alex sigue pendiente (reunión 8 dic). Dick también respondió 'I want to hire.' pero Andrea confirmó que era falso.");
 
 // ---------- 3. Numbers ----------
 pres.addSection({ title: "Resultados" });
@@ -132,10 +132,10 @@ s.addTable(tb([
   ["Leads en Meta", "0", "9"],
   ["Buscaban empleo", "0", "7"],
   ["Querían contratar", "0", "2"],
-  ["Calificados (por llamada)", "0", "1"],
+  ["Calificados", "0", "0 (1 pendiente)"],
   ["Llamadas agendadas", "0", "0"],
-  ["Costo por lead calificado", "–", "$402.59"],
-], { "4,2": HEX.accent4, "5,2": HEX.accent5, "7,2": HEX.accent4, "8,2": HEX.accent5 }),
+  ["Costo por lead (Meta)", "–", "$44.73"],
+], { "4,2": HEX.accent4, "5,2": HEX.accent5, "8,2": HEX.accent5 }),
 { x: 0.5, y: 1.1, w: 5.4, colW: [2.6, 1.3, 1.5], rowH: 0.36, fontSize: 12, ...TBL, objectName: "Numbers table" });
 card(s, 6.2, 1.1, 3.3, 3.65, "Numbers card");
 T(s, [
@@ -156,10 +156,10 @@ s.addTable(left(tb([
   ["Inversión", "$39.73", "$190.35", "$100.01", "$26.68", "$45.82"],
   ["Personas alcanzadas", "553", "1,522", "552", "1,695", "–"],
   ["Leads en Meta", "6", "2", "1", "–", "0"],
-  ["Calificados", "0", "0", "1", "–", "0"],
+  ["Calificados", "0", "0", "1 pendiente", "–", "0"],
   ["Otro resultado", "6 buscaban empleo", "1 empleo · 1 falso", "+1 consulta por Messenger", "455 reacciones · 8 comentarios", "Black Friday terminó"],
   ["Estado", "Pausada", "Activa · $35/día", "Activa · $35/día", "Activa · $6/día", "Terminada"],
-], { "5,3": HEX.accent4, "4,1": HEX.accent5 }), [1, 2, 3, 4, 5]),
+], { "4,1": HEX.accent5 }), [1, 2, 3, 4, 5]),
 { x: 0.5, y: 1.15, w: 9, colW: [1.6, 1.35, 1.45, 1.55, 1.65, 1.4], rowH: 0.42, fontSize: 10.5, ...TBL, objectName: "Campaign table" });
 T(s, "v1, v2 y Hanukkah son conjuntos de la misma campaña de leads (formulario dentro de Meta). Cierre nov. = campañas de Black Friday, salud, emprendedores, Instagram, video y retargeting que terminaron el 1 dic.",
   { x: 0.5, y: 4.65, w: 9, h: 0.5, fontSize: 9, italic: true, color: C.accent6, valign: "top", objectName: "Campaign note" });
@@ -171,15 +171,15 @@ s.addTable(left(tb([
   ["Día", "Lead", "Anuncio", "Respuesta", "Resultado"],
   ["2 dic", "6 personas", "v1 · Salud y Realtors", "Busco empleo", "Descartados"],
   ["4 dic", "Leticia", "v2 · Salud", "Busco empleo", "Descartada (agendó y canceló 3 veces)"],
-  ["4 dic", "Alex · Chicago", "Hanukkah · B", "Quiero contratar", "Bueno: ONG, empezar en 1 – 3 meses"],
+  ["4 dic", "Alex · Chicago", "Hanukkah · B", "Quiero contratar", "Pendiente: ONG, empezar en 1 – 3 meses"],
   ["4 dic", "Dick", "v2 · Emprendedores", "Quiero contratar", "Falso (negocio: \"H\")"],
   ["6 dic", "Ignacio", "Hanukkah (Messenger)", "\"What are your prices?\"", "Respondido; falta su email o teléfono"],
-], { "3,4": HEX.accent4, "4,4": HEX.accent5 }), [1, 2, 3, 4]),
+], { "4,4": HEX.accent5 }), [1, 2, 3, 4]),
 { x: 0.5, y: 1.15, w: 9, colW: [0.7, 1.45, 1.9, 1.75, 3.2], rowH: 0.45, fontSize: 11, ...TBL, objectName: "Leads table" });
 card(s, 0.5, 4.0, 9, 0.85, "Leads card");
 T(s, [
   { text: "Seguimiento: ", options: { bold: true, color: HEX.dk2 } },
-  { text: "Andrea llamó a Alex y a Dick, pero sus oportunidades siguen en \"Nuevo Lead\" en GHL. Mientras no se actualicen, Meta no sabe cuál lead fue bueno. Además, los SMS no llegan: el número de GHL no tiene el registro A2P." },
+  { text: "Dick resultó falso y Alex sigue pendiente; ambos siguen en \"Nuevo Lead\" en GHL. Mientras no se actualicen, Meta no sabe cuál lead fue bueno. Además, los SMS no llegan: el número de GHL no tiene el registro A2P." },
 ], { x: 0.7, y: 4.05, w: 8.6, h: 0.75, fontSize: 11, color: C.text1, valign: "middle", objectName: "Leads followup" });
 s.addNotes("Fuente: GHL, contactos del 30 nov al 6 dic (hora de Nueva York), sin pruebas. El 8 dic entró Sabita (v2 · Finance): dice tener una consulta de salud pero no aparece en el registro NPI; va en el informe de la próxima semana.");
 
@@ -223,7 +223,7 @@ T(s, "Meta le dio a Salud el 54% del gasto sin traer un lead bueno; lo pausamos 
 s = slide("CONTENT", "Anuncios");
 s.addText("Hanukkah", { placeholder: "title" });
 [["Hanukkah-A-8-tasks", "A · 8 tasks", "$15.54 · 0 leads"],
- ["Hanukkah-B-Take-all-eight", "B · Take all eight", "$72.02 · 1 lead bueno"],
+ ["Hanukkah-B-Take-all-eight", "B · Take all eight", "$72.02 · 1 lead (pendiente)"],
  ["Hanukkah-C-Carrusel", "C · Carrusel", "$12.45 · 0 leads"]]
   .forEach(([file, name, sub], i) => {
     const x = 0.4 + i * 1.95, h = 3.0, [pw, ph] = SIZE[file], w = h * pw / ph;
@@ -237,7 +237,7 @@ T(s, [
   { text: "Creativos de Orchid por Hanukkah (4 – 12 dic). Se muestran por zona: 53 códigos postales de barrios con mucha comunidad judía en EE. UU. y Toronto, solo a dueños y cargos. Meta no permite segmentar por religión.", options: { breakLine: true } },
   { text: " ", options: { breakLine: true, fontSize: 6 } },
   { text: "Resultado", options: { bold: true, color: HEX.dk2, fontSize: 15, breakLine: true } },
-  { text: "$100 en la semana: 1 lead bueno (Alex, Chicago) y 1 consulta de precios por Messenger. Desde el 5 dic subió de $15 a $35 al día.", options: {} },
+  { text: "$100 en la semana: 1 lead prometedor (Alex, Chicago, pendiente) y 1 consulta de precios por Messenger. Desde el 5 dic subió de $15 a $35 al día.", options: {} },
 ], { x: 6.6, y: 1.15, w: 2.75, h: 3.5, fontSize: 10.5, color: C.text1, valign: "top", objectName: "Hanukkah body" });
 
 // ---------- 9. Engagement ----------
@@ -299,7 +299,7 @@ s.addNotes("Detalle de cada cambio en build/CHANGELOG_META.md.");
 s = slide("CONTENT", "Qué hicimos");
 s.addText("Aprendizajes", { placeholder: "title" });
 [["El formulario atrae buscadores de empleo", "Un anuncio que dice \"bilingual professionals\" lo leen como oferta de trabajo. Sin filtro, el 100% de los leads buscaba empleo."],
- ["La zona funciona mejor que el cargo", "Hanukkah, con zonas + dueños, trajo el único lead bueno con la mitad del gasto de la v2."],
+ ["La zona funciona mejor que el cargo", "Hanukkah, con zonas + dueños, trajo el único lead prometedor con la mitad del gasto de la v2."],
  ["Hay que pedir algo difícil de inventar", "3 de 4 leads que \"querían contratar\" pusieron un nombre o una letra como negocio. Un sitio web filtra mejor."],
  ["Sin registro en GHL, Meta no aprende", "Si las llamadas no se anotan en el pipeline, Meta sigue buscando a cualquiera que llene el formulario."]]
   .forEach(([head, body], i) => {
