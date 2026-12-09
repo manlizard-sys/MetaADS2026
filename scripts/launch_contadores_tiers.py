@@ -6,7 +6,7 @@ total cost = wage / 0.685 (BLS ECEC June 2026, full-time private industry). Orch
 and that $1,100/month still applies to a general assistant (Dec 10).
 Every ad has its own copy and opens with "Not a job post".
 
---mark   : adds 🟣 to the Contadores and Six figure ad sets and ads (already created ones).
+--mark   : adds 🟣 to the Contadores ad set and its existing ads (only Contadores).
 --create : 3 photo ads (one per tier), 1 carousel (3 tiers, Orchid style) and "Save $30,000+"; pauses
            "Under $7/hr" and the old "Save $40,000" ad; ad set budget to $25/day. Ad set stays PAUSED.
 Activation (ad sets on, v2 age 35-64, v2 Accounting paused): scripts/launch_contadores_sixfigure.py --activate
@@ -91,8 +91,8 @@ Book a free 30-minute call and have help in place before tax season.
 {CLOSE}"""
 
 if "--mark" in sys.argv:
-    # Purple circle on the Contadores and Six figure ad sets and all their ads, to spot them in Ads Manager.
-    for key in ("contadores", "six_figure"):
+    # Purple circle only on the Contadores ad set and its ads (Héctor, Dec 10), to spot it in Ads Manager.
+    for key in ("contadores",):
         ids = [o[key]["adset_id"]] + [a["ad_id"] for a in o[key]["ads"]]
         for i in ids:
             name = get(i, fields="name")["name"]

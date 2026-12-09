@@ -5,7 +5,7 @@ Héctor ya actualizó META_ACCESS_TOKEN en el entorno "Orchid Meta"; una sesión
 
 ## Pasos en la sesión nueva
 1. Probar la clave con una lectura: `get('act_1806647434085082', fields='name')`.
-2. `cd scripts && python3 launch_contadores_tiers.py --mark` (🟣 en los conjuntos Contadores y Six figure y sus anuncios, pedido de Héctor)
+2. `cd scripts && python3 launch_contadores_tiers.py --mark` (🟣 solo en el conjunto Contadores y sus anuncios; Six figure sin marca, pedido de Héctor)
 3. `python3 launch_contadores_tiers.py --create` (los anuncios nuevos ya salen con 🟣)
    - 3 anuncios con foto (Entry, Intermedio, Avanzado), 1 carrusel con los 3 niveles (estilo Orchid, 1:1) y "Save $30,000+". Copies: build/creatives/tiers/COPIES.md
    - Pausa "Under $7/hr" (tarifa incorrecta) y "Only accountants" (Save $40,000).
