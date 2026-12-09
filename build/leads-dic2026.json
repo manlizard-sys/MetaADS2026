@@ -210,7 +210,7 @@
         "image": "save_40k",
         "ad_id": "120258106839740196",
         "creative_id": "1616302083595347",
-        "status": "ACTIVE",
+        "status": "PAUSED",
         "old_creative_id": "1970086434374294",
         "form": "v3"
       }
@@ -259,13 +259,50 @@
         "name": "Contadores · Only accountants",
         "ad_id": "120258209067320196",
         "creative_id": "1158830860368332",
-        "form": "v3"
+        "form": "v3",
+        "status": "PAUSED"
       },
       {
         "name": "Contadores · Under $7/hr",
         "ad_id": "120258213242110196",
         "creative_id": "1448931577323041",
-        "form": "v3"
+        "form": "v3",
+        "status": "PAUSED"
+      },
+      {
+        "name": "🟣 Contadores · Entry · Foto",
+        "ad_id": "120258233455600196",
+        "creative_id": "1830591928206594",
+        "form": "v3",
+        "status": "ACTIVE"
+      },
+      {
+        "name": "🟣 Contadores · Intermedio · Foto",
+        "ad_id": "120258233455790196",
+        "creative_id": "1882605586083756",
+        "form": "v3",
+        "status": "ACTIVE"
+      },
+      {
+        "name": "🟣 Contadores · Avanzado · Foto",
+        "ad_id": "120258233456130196",
+        "creative_id": "1698169725430234",
+        "form": "v3",
+        "status": "ACTIVE"
+      },
+      {
+        "name": "🟣 Contadores · Save $30,000+",
+        "ad_id": "120258233456520196",
+        "creative_id": "2107300916630186",
+        "form": "v3",
+        "status": "ACTIVE"
+      },
+      {
+        "name": "🟣 Contadores · Carrusel niveles",
+        "ad_id": "120258233457010196",
+        "creative_id": "1186300503738619",
+        "form": "v3",
+        "status": "ACTIVE"
       }
     ],
     "form_id": "2199090954333696",
@@ -277,7 +314,18 @@
       "sf_texto": "4891e091cdc2a80e19536a5d38bab18e",
       "sf_texto_v": "99d82f948dd63c2c72a499de0f4880f6",
       "hora_4x5": "7f713e8f508f34296f24ad350d94cc69",
-      "hora_9x16": "e4bf2ff41593f952b93fc5249a81a0f1"
+      "hora_9x16": "e4bf2ff41593f952b93fc5249a81a0f1",
+      "photo_entry_4x5": "8c9a5dab5b3fa50c374b01d471d64a60",
+      "photo_entry_9x16": "386702a609233061e720ba528843aeca",
+      "brand_entry_1x1": "bc694dcf4c757fe5f18b3ecc00f576ec",
+      "photo_inter_4x5": "6dc1b40d328da38e9d037fb3bb453dbd",
+      "photo_inter_9x16": "fe4b8c08a83ed2a3d497e41a5634b25e",
+      "brand_inter_1x1": "4f34b4ffb52cb4f338099cb33c2fd392",
+      "photo_adv_4x5": "21e48c8059b3ec5bf9cf5903e37990d0",
+      "photo_adv_9x16": "fb738d16a73dc0569ca965f83401ad12",
+      "brand_adv_1x1": "f301ed0f01d2980b0f362553dcf4cb42",
+      "save_4x5": "0e722121e7c00711c36af4fa60080268",
+      "save_9x16": "b5309f07d1879e141557e33dbdd2d814"
     }
   },
   "six_figure": {
