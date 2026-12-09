@@ -1,5 +1,7 @@
 # Pendiente: estructura de anuncios (aprobada por Héctor, 10 dic 2026)
 
+**Estado (10 dic):** pasos 1–4 HECHOS (clave nueva como secreto de red para graph.facebook.com; mark, create y vistas previas en `build/creatives/previews_10dic/`). **Falta solo el paso 5 (activar)**, con el OK de Héctor sobre las vistas previas. Ver CHANGELOG_META.md.
+
 Bloqueo: la sesión del 10 dic no podía usar la clave de Meta (la clave cargada no tiene ads_management).
 Héctor ya actualizó META_ACCESS_TOKEN en el entorno "Orchid Meta"; una sesión nueva la toma.
 
