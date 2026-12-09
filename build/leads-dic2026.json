@@ -251,5 +251,51 @@
         "form": "v3"
       }
     ]
+  },
+  "contadores": {
+    "adset_id": "120258209063660196",
+    "ads": [
+      {
+        "name": "Contadores · Only accountants",
+        "ad_id": "120258209067320196",
+        "creative_id": "1158830860368332",
+        "form": "v3"
+      }
+    ],
+    "form_id": "2199090954333696",
+    "image_hashes": {
+      "acc": "450f5fb279a6a79265dc9e2fb42b8026",
+      "acc_v": "4467ded473d130fa7050f38fc363ff27",
+      "sf_foto": "49f1e724eea2d03fa4454b653e7445d8",
+      "sf_foto_v": "b8ecd06a52e6cd8d22654d2d947c7e48",
+      "sf_texto": "4891e091cdc2a80e19536a5d38bab18e",
+      "sf_texto_v": "99d82f948dd63c2c72a499de0f4880f6"
+    }
+  },
+  "six_figure": {
+    "adset_id": "120258209064050196",
+    "ads": [
+      {
+        "name": "Six figure · Foto",
+        "ad_id": "120258209067540196",
+        "creative_id": "1554439163229361",
+        "form": "v3"
+      },
+      {
+        "name": "Six figure · Texto",
+        "ad_id": "120258209067900196",
+        "creative_id": "2091191271588576",
+        "form": "v3"
+      }
+    ],
+    "form_id": "2199090954333696",
+    "image_hashes": {
+      "acc": "450f5fb279a6a79265dc9e2fb42b8026",
+      "acc_v": "4467ded473d130fa7050f38fc363ff27",
+      "sf_foto": "49f1e724eea2d03fa4454b653e7445d8",
+      "sf_foto_v": "b8ecd06a52e6cd8d22654d2d947c7e48",
+      "sf_texto": "4891e091cdc2a80e19536a5d38bab18e",
+      "sf_texto_v": "99d82f948dd63c2c72a499de0f4880f6"
+    }
   }
 }
