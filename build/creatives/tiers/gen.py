@@ -28,6 +28,6 @@ def page(k, style, H):
 jobs = []
 for k in T:
     for style in ("brand", "photo"):
-        for H, tag in ((1350, "4x5"), (1920, "9x16")):
+        for H, tag in ((1350, "4x5"), (1920, "9x16")) + (((1080, "1x1"),) if style == "brand" else ()):
             f = f"{style}_{k}_{tag}.html"; open(f, "w").write(page(k, style, H)); jobs.append([f, H])
 json.dump(jobs, open("jobs.json", "w"))
