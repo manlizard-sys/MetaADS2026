@@ -6,7 +6,7 @@ Héctor ya actualizó META_ACCESS_TOKEN en el entorno "Orchid Meta"; una sesión
 ## Pasos en la sesión nueva
 1. Probar la clave con una lectura: `get('act_1806647434085082', fields='name')`.
 2. `cd scripts && python3 launch_contadores_tiers.py --create`
-   - 3 anuncios con foto (Entry, Intermedio, Avanzado) y 1 carrusel con los 3 niveles (estilo Orchid, 1:1).
+   - 3 anuncios con foto (Entry, Intermedio, Avanzado), 1 carrusel con los 3 niveles (estilo Orchid, 1:1) y "Save $30,000+". Copies: build/creatives/tiers/COPIES.md
    - Pausa "Under $7/hr" (tarifa incorrecta) y "Only accountants" (Save $40,000).
    - Contadores a $25/día.
 3. Sacar vistas previas (Feed y Stories) y mostrárselas a Héctor ANTES de activar.
@@ -20,9 +20,9 @@ Héctor ya actualizó META_ACCESS_TOKEN en el entorno "Orchid Meta"; una sesión
 | v2 Dueños + cargos | 35 | Entrepreneurs, Realtors, Finance (35–64) |
 | Hanukkah (hasta 12 dic) | 35 | A, B, C |
 | Six figure (13–20 dic) | 35 | Foto, Texto |
-| Contadores (hasta 20 dic) | 25 | 3 con foto + carrusel (+ "Save $30,000+" si se confirma) |
+| Contadores (hasta 20 dic) | 25 | 3 con foto + carrusel + "Save $30,000+" |
 
-## Por confirmar con Josue
-- ¿Las tarifas de bookkeeper ($13.70 / $20 / $25.60) son todo incluido? Si sí: se puede agregar "Save ~40–55%" y el anuncio "Save $30,000+". Si no: no se usa ningún monto de ahorro anual.
-- ¿$1,100/mes sigue valiendo para un asistente general (copy de Six figure)?
-- Las fotos son mujeres generadas con IA (Higgsfield): sin nombre ni testimonio.
+## Confirmado (10 dic)
+- Tarifas de bookkeeper ($13.70 / $20 / $25.60) son todo incluido → se usan % de ahorro y "Save $30,000+".
+- $1,100/mes sigue valiendo para asistente general (Six figure).
+- Fotos: mujeres generadas con IA (Higgsfield), sin nombre ni testimonio.

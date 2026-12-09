@@ -9,14 +9,14 @@ T = {
              us="$29.55", us_lbl="U.S. senior bookkeeper", pct="75th percentile", photo="photo_adv.png"),
 }
 FINE = ("U.S.: BLS OEWS May 2025 hourly wage, bookkeeping, accounting &amp; auditing clerks (SOC 43-3031), {pct}, "
-        "before payroll taxes and benefits. Orchid: {tier} bookkeeper rate, full time. Rates vary by experience.")
+        "before payroll taxes and benefits. Orchid: {tier} bookkeeper rate, full time, all in. Rates vary by experience.")
 CSS = open("style.css").read()
 def page(k, style, H):
     t = T[k]; fine = FINE.format(pct=t["pct"], tier=t["tier"].split(" ·")[0].lower())
     cards = f'''<div class="cols"><div class="c us"><h2>{t["us_lbl"]}</h2><div class="price">{t["us"]}<small>/hr</small></div>
 <div class="per">wage only ({t["pct"]}),<br>plus taxes &amp; benefits</div></div>
 <div class="c or"><h2>Orchid · {t["tier"]}</h2><div class="price"><span class="pre">{t["pre"]}</span>{t["price"]}<small>/hr</small></div>
-<div class="per">bilingual,<br>your U.S. hours</div></div></div>'''
+<div class="per">all in, bilingual,<br>your U.S. hours</div></div></div>'''
     chips = '<div class="chips"><span class="chip">VETTED BY PEOPLE</span><span class="chip">HR SUPPORT</span><span class="chip">FREE REPLACEMENT</span></div>'
     body = f'''<div class="pill">ONLY FOR ACCOUNTANTS &amp; TAX PREPARERS</div><h1>{t["head"]}</h1>{cards}{chips}
 <div class="cta">Book a free call →</div><div class="fine">{fine}</div>'''
