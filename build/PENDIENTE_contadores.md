@@ -27,3 +27,8 @@ Héctor ya actualizó META_ACCESS_TOKEN en el entorno "Orchid Meta"; una sesión
 - Tarifas de bookkeeper ($13.70 / $20 / $25.60) son todo incluido → se usan % de ahorro y "Save $30,000+".
 - $1,100/mes sigue valiendo para asistente general (Six figure).
 - Fotos: mujeres generadas con IA (Higgsfield), sin nombre ni testimonio.
+
+## UTM (decidido 9 dic)
+- Estándar desde ahora: `utm_source=facebook&utm_medium=paid_social` en todo anuncio nuevo (script de leads dic26 ya corregido).
+- Anuncios v2 activos (meta / paid): NO se les cambia el creativo — en Meta los url_tags viven en el creativo y cambiarlo reinicia aprendizaje y borra likes/comentarios. En el reporte se trata `meta/paid` = `facebook/paid_social`.
+- Si un anuncio v2 se rehace por otra razón (copy, imagen), sale con el UTM nuevo.

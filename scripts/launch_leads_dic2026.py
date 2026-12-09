@@ -15,7 +15,7 @@ CR = BUILD / "creatives/dec2026/fixed"
 CR0 = BUILD / "creatives/dec2026"
 BOOK = ("https://go.orchidpros.com/book-a-call?utm_source=facebook&utm_medium=paid_social"
         "&utm_campaign=leads_dic26_if&utm_content=instant_form_thanks")
-URL_TAGS = "utm_source=meta&utm_medium=paid&utm_campaign={campaign}&utm_term={{{{adset.name}}}}&utm_content={{{{ad.name}}}}"
+URL_TAGS = "utm_source=facebook&utm_medium=paid_social&utm_campaign={campaign}&utm_term={{{{adset.name}}}}&utm_content={{{{ad.name}}}}"
 
 GEO = {"geo_locations": {"countries": ["US", "CA"], "location_types": ["home", "recent"]},
        "excluded_geo_locations": {"regions": [{"key": "535"}]},  # Quebec
