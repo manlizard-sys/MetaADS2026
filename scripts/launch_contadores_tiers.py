@@ -6,6 +6,7 @@ total cost = wage / 0.685 (BLS ECEC June 2026, full-time private industry). Orch
 and that $1,100/month still applies to a general assistant (Dec 10).
 Every ad has its own copy and opens with "Not a job post".
 
+--mark   : adds 🟣 to the Contadores and Six figure ad sets and ads (already created ones).
 --create : 3 photo ads (one per tier), 1 carousel (3 tiers, Orchid style) and "Save $30,000+"; pauses
            "Under $7/hr" and the old "Save $40,000" ad; ad set budget to $25/day. Ad set stays PAUSED.
 Activation (ad sets on, v2 age 35-64, v2 Accounting paused): scripts/launch_contadores_sixfigure.py --activate
@@ -89,6 +90,16 @@ Book a free 30-minute call and have help in place before tax season.
 
 {CLOSE}"""
 
+if "--mark" in sys.argv:
+    # Purple circle on the Contadores and Six figure ad sets and all their ads, to spot them in Ads Manager.
+    for key in ("contadores", "six_figure"):
+        ids = [o[key]["adset_id"]] + [a["ad_id"] for a in o[key]["ads"]]
+        for i in ids:
+            name = get(i, fields="name")["name"]
+            if not name.startswith("🟣"):
+                post(i, name=f"🟣 {name}"); print("🟣", name)
+    sys.exit()
+
 if "--create" not in sys.argv:
     for k, (_, title, desc, b) in COPY.items():
         print(f"## {title} | {desc}\n{b}\n-----")
@@ -123,20 +134,20 @@ def pac(name, feed, vert, b, title, desc):
 
 
 for k, (label, title, desc, b) in COPY.items():
-    pac(f"Contadores · {label} · Foto", f"photo_{k}_4x5", f"photo_{k}_9x16", b, title, desc)
-pac("Contadores · Save $30,000+", "save_4x5", "save_9x16", SAVE_BODY,
+    pac(f"🟣 Contadores · {label} · Foto", f"photo_{k}_4x5", f"photo_{k}_9x16", b, title, desc)
+pac("🟣 Contadores · Save $30,000+", "save_4x5", "save_9x16", SAVE_BODY,
     "Save $30,000+ a year on a bookkeeper", "Entry to 5+ years · All in")
 
 cards = [("entry", "Entry level · from $13.70/hr", "All in · ~55% less than U.S. cost"),
          ("inter", "Intermediate · $20/hr", "All in · ~44% less than U.S. cost"),
          ("adv", "Advanced, 5+ years · $25.60/hr", "All in · ~41% less than U.S. cost")]
-car = post(f"{ACT}/adcreatives", name="Contadores · Carrusel niveles", url_tags=TAGS, object_story_spec={
+car = post(f"{ACT}/adcreatives", name="🟣 Contadores · Carrusel niveles", url_tags=TAGS, object_story_spec={
     "page_id": PAGE, "instagram_user_id": IG,
     "link_data": {"link": "http://fb.me/", "message": CAR_BODY, "call_to_action": cta, "multi_share_end_card": False,
                   "multi_share_optimized": False, "child_attachments": [
                       {"link": "http://fb.me/", "image_hash": h[f"brand_{k}_1x1"], "name": n, "description": d,
                        "call_to_action": cta} for k, n, d in cards]}})
-new.append(("Contadores · Carrusel niveles", car["id"]))
+new.append(("🟣 Contadores · Carrusel niveles", car["id"]))
 
 for name, cid in new:
     ad = post(f"{ACT}/ads", name=name, adset_id=c["adset_id"], creative={"creative_id": cid}, status="ACTIVE")
