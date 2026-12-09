@@ -127,3 +127,7 @@ No old form or trigger was deleted or changed.
 - Same cause as Dec 2: LeadConnector page access on Manuel's Facebook account was "current Pages only" with 3 other clients' pages; Sunny Bliss unselected. 7 real leads (Dec 2-7) did not reach GHL; import CSV given to the user (scratchpad only).
 - Fix: GHL → Integrations → Facebook → Reconnect with "Opt in to all current and future Pages" (future reconnects start from all pages). "Sync Leads" not run.
 - Pending: confirm Sunny Bliss linked for lead sync, test lead, find which other GHL sub-account reconnects with "current Pages only" (likely Hard Shell Exteriors or Home Service Hero).
+
+## 2026-12-09 · Facebook → GHL connection working again
+- Test lead (TU EN v5) reached GHL in ~20 s at 9:35 am ET after the reconnect done in GHL (Facebook integration, page selection/permissions). Test lead deleted in Meta.
+- 11 real leads from Dec 1-9 never reached GHL (Meta does not resend them): import CSV given to the user (scratchpad only). Supersedes the Dec 2 and Dec 7 CSVs.
