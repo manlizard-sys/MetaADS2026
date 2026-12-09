@@ -260,6 +260,12 @@
         "ad_id": "120258209067320196",
         "creative_id": "1158830860368332",
         "form": "v3"
+      },
+      {
+        "name": "Contadores · Under $7/hr",
+        "ad_id": "120258213242110196",
+        "creative_id": "1448931577323041",
+        "form": "v3"
       }
     ],
     "form_id": "2199090954333696",
@@ -269,7 +275,9 @@
       "sf_foto": "49f1e724eea2d03fa4454b653e7445d8",
       "sf_foto_v": "b8ecd06a52e6cd8d22654d2d947c7e48",
       "sf_texto": "4891e091cdc2a80e19536a5d38bab18e",
-      "sf_texto_v": "99d82f948dd63c2c72a499de0f4880f6"
+      "sf_texto_v": "99d82f948dd63c2c72a499de0f4880f6",
+      "hora_4x5": "7f713e8f508f34296f24ad350d94cc69",
+      "hora_9x16": "e4bf2ff41593f952b93fc5249a81a0f1"
     }
   },
   "six_figure": {

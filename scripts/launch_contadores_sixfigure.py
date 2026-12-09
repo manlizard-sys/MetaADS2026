@@ -51,6 +51,42 @@ ACC_POSITIONS = [
     ("105525432814378", "Chartered accountant"),
 ]
 
+HORA_BODY = f"""Only for accountants and tax preparers hiring help (not a job post).
+
+A U.S. bookkeeping clerk costs about $24/hr before taxes and benefits. An Orchid entry-level assistant costs under $7/hr, all in: bilingual, working your U.S. hours from Colombia, managed by Orchid.
+
+Hand off document collection, client reminders, data entry, scheduling and inbox triage before tax season 2027.
+
+{CHECKS}
+
+Book a free 30-minute call.
+
+{CLOSE}"""
+
+if "--add-hora" in sys.argv:
+    # 2nd ad for Contadores (Dec 9): hourly comparison, entry-level plan $1,100/month (~$6.55/hr).
+    h = {}
+    for n in ("hora_4x5", "hora_9x16"):
+        with open(BUILD / "creatives" / "contadores" / f"{n}.png", "rb") as f:
+            r = post(f"{ACT}/adimages", files={"filename": (f"contadores_{n}.png", f, "image/png")})
+        h[n] = next(iter(r["images"].values()))["hash"]
+    tmpl = get(o["leads_v2"]["ads"][0]["creative_id"], fields="asset_feed_spec,degrees_of_freedom_spec")
+    afs = copy.deepcopy(tmpl["asset_feed_spec"])
+    feed_lab, vert_lab = afs["images"][0]["adlabels"], afs["images"][1]["adlabels"]
+    afs["images"] = [{"hash": h["hora_4x5"], "adlabels": feed_lab}, {"hash": h["hora_9x16"], "adlabels": vert_lab}]
+    afs["bodies"], afs["titles"] = [{"text": HORA_BODY}], [{"text": "Admin help for your firm under $7/hr"}]
+    afs["descriptions"] = [{"text": "Entry-level plan · $1,100/month"}]
+    afs["call_to_actions"] = [{"type": "SIGN_UP", "value": {"lead_gen_form_id": FORM}}]
+    c = post(f"{ACT}/adcreatives", name="Contadores · Under $7/hr", object_story_spec={"page_id": PAGE, "instagram_user_id": IG},
+             asset_feed_spec=afs, degrees_of_freedom_spec=tmpl["degrees_of_freedom_spec"],
+             url_tags="utm_source=facebook&utm_medium=paid_social&utm_campaign=leads_dic26_contadores&utm_content={{ad.name}}")
+    ad = post(f"{ACT}/ads", name="Contadores · Under $7/hr", adset_id=o["contadores"]["adset_id"], creative={"creative_id": c["id"]}, status="ACTIVE")
+    o["contadores"]["ads"].append({"name": "Contadores · Under $7/hr", "ad_id": ad["id"], "creative_id": c["id"], "form": "v3"})
+    o["contadores"]["image_hashes"].update(h)
+    json.dump(o, open(P, "w"), indent=2, ensure_ascii=False)
+    print("Anuncio", ad["id"])
+    sys.exit()
+
 if "--create" in sys.argv:
     h = {}
     for n, path in [("acc", "contadores/contadores_4x5"), ("acc_v", "contadores/contadores_9x16"),
