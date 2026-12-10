@@ -107,3 +107,7 @@ Names: "SB · <OFFER> · <LANG> · Nov 2026 v5 · 239". GHL triggers "FB · <OFF
 - Guest-Ready (1-24 dic): flush de calentador DE TANQUE + limpieza de drenaje por registro, $229 (regular $596: $298 cada uno). Sin tanque: +$100 ($329).
 - Limpieza de drenajes (26 dic-2 ene): $149, con letra pequeña "*Main line cleaning through an accessible clean-out. Extra charges may apply."
 - Silver de Año Nuevo (enero): $150/año.
+
+## Zonas (2026-12-10)
+- Campaña principal: los 21 ZIPs de Mehdi.
+- ZIPs vecinos (aprobados por Mehdi tras la prueba): 33154, 33137, 33129, 33165, 33175, 33183, 33177, 33161, en su propia campaña a $10/día hasta el 31 ene 2027.

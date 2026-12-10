@@ -131,3 +131,9 @@ No old form or trigger was deleted or changed.
 ## 2026-12-09 · Facebook → GHL connection working again
 - Test lead (TU EN v5) reached GHL in ~20 s at 9:35 am ET after the reconnect done in GHL (Facebook integration, page selection/permissions). Test lead deleted in Meta.
 - 11 real leads from Dec 1-9 never reached GHL (Meta does not resend them): import CSV given to the user (scratchpad only). Supersedes the Dec 2 and Dec 7 CSVs.
+
+## 2026-12-10 · Budget ramp week 4 + nearby ZIPs kept (approved by the user; ZIPs approved by Mehdi)
+- Leads ad set: $62 to $66/day. Awareness stays $16/day. Services total $78 to $82/day. Week Dec 3-9: services $433, 12 leads, CPL $36.
+- ZIP test result (Nov 25-Dec 9): $147, 5 leads, CPL $29 (main campaign $958, 33 leads, CPL $29); CPM $69 vs $82; 3 of 5 homeowners.
+- ZIP test ad set extended to 2027-01-31 at $10/day (main campaign untouched, no learning reset).
+- Total spend $92/day (~$2,800/month), under the $3,000 cap.
