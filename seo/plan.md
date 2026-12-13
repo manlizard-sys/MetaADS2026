@@ -266,7 +266,12 @@ Hoy los botones de orchidpros.com van a Calendly (`calendly.com/orchid-pros/disc
 **Estado al 9 dic 2026:**
 - **Hecho:** las dos páginas de GHL ya no tienen Black Friday, tienen título nuevo, noindex en el head y la etiqueta `G-YN9ZXD0YBK`. En Chrome se comprobó que GA4 recibe datos y que las UTM de la URL llegan al calendario.
 - **Pendiente:** configurar los dominios y el evento en GA4. La propiedad la creó otro administrador del sitio, que conectó Site Kit con otra cuenta de Google. Ninguna de las cuentas de Hector tiene acceso: hay que pedir que den acceso de Editor a hector@orchidpros.com.
-- **Pendiente:** la cita de prueba y cambiar los botones del sitio.
+- **Cita de prueba (12 dic 2026):** "TEST SEO 1", para el 16 dic a las 12:00 (Bogotá), desde `book-a-call?utm_source=google&utm_medium=organic&utm_campaign=seo&utm_content=prueba-seo`.
+  - En la actividad del contacto, GHL guarda la **URL completa con las UTM** y marca **Campaign: Seo**.
+  - Pero clasifica la fuente como **"Direct traffic"**: se guía por el referrer, no por `utm_medium`.
+  - **Cómo contar los leads orgánicos en GHL:** filtrar por campaña `seo` o por la URL con `utm_campaign=seo`. No usar el campo "Source".
+  - **Teléfono:** el calendario puso **+57** sin mostrarlo, aunque el campo dice +1. Se corrigió a mano a +1. Revisar el país por defecto del campo de teléfono del calendario, porque los leads de EE. UU. podrían quedar con un número mal guardado.
+- **Pendiente:** cambiar los botones del sitio.
 
 Orden: primero limpiar y etiquetar la página de GHL; después cambiar los botones del sitio; después instalar el script. Mientras tanto, Calendly sigue funcionando.
 
