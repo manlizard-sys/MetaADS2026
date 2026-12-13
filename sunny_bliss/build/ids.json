@@ -351,6 +351,22 @@
     "grimg_es_45": "ac9426b33dff4778955219bb366f943e",
     "grimg_es_916": "5b24bc6d03136b3bd6e8f0309fb32823",
     "grcr_es": "1110387708700326",
-    "grad_es": "120255311694300640"
+    "grad_es": "120255311694300640",
+    "v6img_iaq6_en_45": "b51b66a7a326a58ea3dcda22552b8cb9",
+    "v6img_iaq6_en_916": "62ee82d019934328116318c0699a7ea2",
+    "v6cr_iaq6_en": "1602736205207894",
+    "v6ad_iaq6_en": "120255519280740640",
+    "v6img_iaq6_es_45": "e5bb287ceda56836ddad404321b74269",
+    "v6img_iaq6_es_916": "d32f9595e83e74a52578c84accb379d5",
+    "v6cr_iaq6_es": "1038204512673660",
+    "v6ad_iaq6_es": "120255519282940640",
+    "v6img_gr6_en_45": "afeb6d7f97792d8c5c950f527453e79a",
+    "v6img_gr6_en_916": "a7eb33d20db93e2c3123c80862b8d467",
+    "v6cr_gr6_en": "2148474036037732",
+    "v6ad_gr6_en": "120255519284410640",
+    "v6img_gr6_es_45": "f6e4100fbd6f1efcce4a6a0a74ad3e0a",
+    "v6img_gr6_es_916": "e66b9f958defe55cd5cae19aaf003e96",
+    "v6cr_gr6_es": "2587452748415302",
+    "v6ad_gr6_es": "120255519292010640"
   }
 }

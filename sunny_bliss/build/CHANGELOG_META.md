@@ -137,3 +137,7 @@ No old form or trigger was deleted or changed.
 - ZIP test result (Nov 25-Dec 9): $147, 5 leads, CPL $29 (main campaign $958, 33 leads, CPL $29); CPM $69 vs $82; 3 of 5 homeowners.
 - ZIP test ad set extended to 2027-01-31 at $10/day (main campaign untouched, no learning reset).
 - Total spend $92/day (~$2,800/month), under the $3,000 cap.
+
+## 2026-12-13 · Refresh v6 published (approved by the user)
+- Services ad set, 4 new ads next to the current ones (frequency 2.9 MTD): IAQ6 EN (120255519280740640), IAQ6 ES (120255519282940640), GR6 EN (120255519284410640), GR6 ES (120255519292010640). All say "Homeowners only / Solo dueños de casa" in image and copy. v5 forms (IAQ, water heater flush). Placement customization 4:5 / 9:16. Script: scripts/v6_publish.py. Images also in Drive folder "Sunny Bliss · New ads Dec 2026 (refresh v6)".
+- Review in 5-7 days: pause whichever version (old vs v6) performs worse. GR6 to be paused with GR on Dec 24.
