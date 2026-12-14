@@ -1,0 +1,104 @@
+{
+ "age_max": 64,
+ "age_min": 35,
+ "excluded_custom_audiences": [
+  {
+   "id": "120257005715340196",
+   "name": "WEB - Leads 180D"
+  }
+ ],
+ "excluded_geo_locations": {
+  "regions": [
+   {
+    "key": "535",
+    "name": "Quebec",
+    "country": "CA"
+   }
+  ],
+  "location_types": [
+   "home",
+   "recent"
+  ]
+ },
+ "flexible_spec": [
+  {
+   "interests": [
+    {
+     "id": "6003122830124",
+     "name": "Tax preparation"
+    }
+   ],
+   "work_positions": [
+    {
+     "id": "105525432814378",
+     "name": "Chartered accountant"
+    },
+    {
+     "id": "107452832618122",
+     "name": "Certified Public Accountant"
+    },
+    {
+     "id": "110370332347222",
+     "name": "Accounting & Tax Manager"
+    },
+    {
+     "id": "112926212054966",
+     "name": "Accountant"
+    },
+    {
+     "id": "1404925849813511",
+     "name": "Tax Preparer"
+    },
+    {
+     "id": "146778582007205",
+     "name": "Tax Manager, CPA"
+    },
+    {
+     "id": "346943985512525",
+     "name": "Tax Accountant"
+    },
+    {
+     "id": "347436648798594",
+     "name": "Certified Public Accountant (CPA)"
+    },
+    {
+     "id": "799150493499562",
+     "name": "Income Tax Preparer"
+    }
+   ]
+  }
+ ],
+ "geo_locations": {
+  "countries": [
+   "US",
+   "CA"
+  ],
+  "location_types": [
+   "home",
+   "recent"
+  ]
+ },
+ "targeting_automation": {
+  "advantage_audience": 0
+ },
+ "publisher_platforms": [
+  "facebook",
+  "instagram"
+ ],
+ "facebook_positions": [
+  "feed",
+  "story",
+  "facebook_reels",
+  "profile_feed"
+ ],
+ "instagram_positions": [
+  "stream",
+  "story",
+  "reels",
+  "profile_feed"
+ ],
+ "device_platforms": [
+  "mobile",
+  "desktop"
+ ]
+}
