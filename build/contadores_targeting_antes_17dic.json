@@ -1,0 +1,66 @@
+{
+ "age_max": 64,
+ "age_min": 35,
+ "excluded_custom_audiences": [
+  {
+   "id": "120257005715340196",
+   "name": "WEB - Leads 180D"
+  }
+ ],
+ "excluded_geo_locations": {
+  "regions": [
+   {
+    "key": "535",
+    "name": "Quebec",
+    "country": "CA"
+   }
+  ],
+  "location_types": [
+   "home",
+   "recent"
+  ]
+ },
+ "flexible_spec": [
+  {
+   "interests": [
+    {
+     "id": "6003138589139",
+     "name": "Accounting"
+    }
+   ]
+  }
+ ],
+ "geo_locations": {
+  "countries": [
+   "US",
+   "CA"
+  ],
+  "location_types": [
+   "home",
+   "recent"
+  ]
+ },
+ "targeting_automation": {
+  "advantage_audience": 0
+ },
+ "publisher_platforms": [
+  "facebook",
+  "instagram"
+ ],
+ "facebook_positions": [
+  "feed",
+  "story",
+  "facebook_reels",
+  "profile_feed"
+ ],
+ "instagram_positions": [
+  "stream",
+  "story",
+  "reels",
+  "profile_feed"
+ ],
+ "device_platforms": [
+  "mobile",
+  "desktop"
+ ]
+}
