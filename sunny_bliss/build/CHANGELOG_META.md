@@ -145,3 +145,6 @@ No old form or trigger was deleted or changed.
 ## 2026-12-17 · Budget ramp week 5, final (approved by the user)
 - Leads ad set: $66 to $69/day. Awareness: $16 to $17/day. ZIP test stays $10/day. Total $96/day (~$2,920/month): the $3,000 cap is reached, the weekly ramp ends. Week Dec 10-16: services $492, 27 leads, CPL $18; ZIP test $84, 1 lead.
 - 2026-12-18: weekly budget routine (trig_01XN6EM9t9hZCh5NMWFbVFuh) deleted at the user's request; cap reached.
+
+## 2026-12-19 · Old versions paused after v6 test (approved by the user)
+- Paused GR ES (120255311694300640), GR EN (120255311692810640), IAQ ES old (120254991063870640). Dec 13-19: GR6 ES $366, 23 leads, CPL $16 (11 owners); IAQ6 ES $34, 4 leads; old versions got almost no delivery. v6 EN ads stay active (EN + ES rule).
