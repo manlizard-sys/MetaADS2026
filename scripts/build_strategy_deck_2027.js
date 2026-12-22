@@ -139,15 +139,17 @@ pres.addSection({ title: "2026" });
 s = slide("CONTENT", "2026");
 s.addText("Lo que aprendimos", { placeholder: "title" });
 s.addTable(left(tb([
-  ["Lead", "Anuncio", "Negocio", "Señales", "Resultado"],
-  ["Annette", "v2 · Realtors · 40k_less", "Agencia de demos en tienda, Brooklyn", "Web real, \"próximos 30 días\", agendó sola", "Propuesta enviada el 15 dic"],
-  ["GameOn! Fitness", "Six figure · Foto", "Gimnasio, Baltimore", "Correo de empresa, \"próximos 30 días\"", "Calificado, pidió precios por nivel"],
-  ["Steve", "v2 · Realtors", "Contabilidad, Carolina del Sur", "Agendó solo, \"1–3 meses\", Gmail", "No se presentó"],
-  ["Sabita, Garry, Paul", "v2 Finance / Entrepreneurs", "Nombre propio, pizzería, troll", "Teléfono inválido, sin web", "Descartados"],
+  ["Lead", "Anuncio", "Negocio", "Señales", "Estado al 22 dic"],
+  ["Annette", "v2 · Realtors · 40k_less", "Agencia de demos en tienda, Brooklyn", "Web real, \"próximos 30 días\", agendó sola", "Propuesta enviada; faltan firma y SOPs"],
+  ["Mario", "Contadores · Entry · Foto", "Preparador de impuestos, Atlanta", "Registrado ante el IRS, \"próximos 30 días\", agendó solo", "Canceló el 21 dic; reagendar en enero"],
+  ["GameOn! Fitness", "Six figure · Foto", "Gimnasio, Baltimore", "Correo de empresa, \"próximos 30 días\"", "Se le ofreció Orchid Hunt; en GHL, no calificado"],
+  ["Eric", "v2 · Finance · save_40k", "Salud, Florida", "Sin nombre de negocio, Yahoo", "Habló con Andrea; en espera"],
+  ["Steve", "v2 · Realtors", "Contabilidad, Carolina del Sur", "Agendó solo, \"1–3 meses\", Gmail", "No se presentó; descartado"],
+  ["Sabita, Garry, Paul, Imran, Ashley", "v2 Finance / Entrepreneurs", "Nombre propio, chiste o insulto", "Sin web; 4 de 5 de Canadá", "Descartados"],
   ["Charlene", "Hanukkah A", "Ministerio de danza", "Sin web, no contesta", "Descartada"],
-], { "1,4": HEX.accent4, "2,4": HEX.accent4, "4,4": HEX.accent5, "5,4": HEX.accent5 }), [1, 2, 3, 4]),
-{ x: 0.5, y: 1.15, w: 9, colW: [1.35, 1.85, 2.1, 2.1, 1.6], rowH: 0.5, fontSize: 10.5, ...TBL, objectName: "Leads 2026 table" });
-note(s, "Los leads que sirvieron dejaron señales claras en el formulario: web o correo de empresa y \"en los próximos 30 días\". Los malos también: sin web, nombre propio o teléfono inválido.", 4.35, 0.6);
+], { "1,4": HEX.accent4, "2,4": HEX.accent4, "6,4": HEX.accent5, "7,4": HEX.accent5, "5,4": HEX.accent5 }), [1, 2, 3, 4]),
+{ x: 0.5, y: 1.05, w: 9, colW: [1.45, 1.75, 1.95, 2.1, 1.75], rowH: 0.42, fontSize: 9.5, ...TBL, objectName: "Leads 2026 table" });
+note(s, "Los que avanzaron tienen un negocio real y verificable y querían empezar en los próximos 30 días. Los descartados no dieron web ni un negocio real, y casi todos venían de Canadá.", 4.6, 0.5);
 
 s = slide("CONTENT", "2026");
 s.addText("Qué no funcionó", { placeholder: "title" });
