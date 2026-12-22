@@ -239,3 +239,8 @@ Las horas están en hora de Nueva York (zona horaria de la cuenta).
 - Conjunto 🟣 Contadores (120258209063660196): países US+CA (sin QC) → solo US. Motivo: 61% del gasto 14–17 dic se fue a Canadá ($40.81 de $66.86), 24 clics y 0 leads.
 - Interés "Accounting", edad 35–64, presupuesto $25/día y exclusiones sin cambios. Aprobado por Manuel.
 - Respaldo de la segmentación anterior: build/contadores_targeting_antes_17dic.json
+
+## 2026-12-22 · Interacción en pausa hasta el 2 ene (aprobado por el dueño: "Pausar interacción")
+- Campaña 🟢 Orchid · Engagement · Holiday · Dic 2026 (120258101700770196): ACTIVE → PAUSED.
+- Motivo: el equipo está en pausa del 21 dic al 1 ene y la campaña de leads ya se apagó. Gastaba ~$6.5/día en reacciones (CTR 0.49%) sin aportar leads.
+- Para reactivar el 2 ene: poner status ACTIVE en la misma campaña (o decidir si se reemplaza en el plan 2027).
