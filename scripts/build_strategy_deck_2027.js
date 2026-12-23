@@ -121,7 +121,7 @@ s.addText([
 // ---------- 2. Resumen ----------
 s = slide("CONTENT", "Resumen");
 s.addText("Resumen", { placeholder: "title" });
-[["$1,500", "Meta al mes", "≈ $50/día · captación $42 y retargeting $7"], ["$300–500", "Google Ads al mes", "Aparte de Meta · prueba de 90 días"], ["4–6", "Calificados al mes", "≤ $300 por calificado · ≤ $500 por llamada"]]
+[["$2,200", "Meta al mes", "Desde febrero · $400 de awareness · enero $1,500"], ["$300–500", "Google Ads al mes", "Aparte de Meta · desde el 4 ene"], ["64", "Clientes en 2027", "~5 nuevos al mes · 4–6 calificados de Meta"]]
   .forEach(([big, label, sub], i) => {
     const x = 0.5 + i * 3.07;
     card(s, x, 1.15, 2.86, 2.05, `Stat card ${i + 1}`);
@@ -131,7 +131,7 @@ s.addText("Resumen", { placeholder: "title" });
   });
 T(s, [
   { text: "En 2027 Meta deja de optimizar por \"lead de formulario\" y pasa a optimizar por lead calificado: ", options: { bold: true } },
-  { text: "menos conjuntos, más presupuesto por conjunto y la etapa de GHL devuelta a Meta. Meta crea la demanda y Google la captura. El lead que sirve dio web o correo de empresa y quiere contratar en los próximos 30 días. Condición previa: registrar A2P y marcar las etapas en GHL; sin eso Meta no aprende qué lead es bueno." },
+  { text: "menos conjuntos, más presupuesto por conjunto y la etapa de GHL devuelta a Meta. Meta crea la demanda y Google la captura. La pauta sola no llega a 5 clientes al mes: el resto sale de llamadas, newsletter y referidos. Condición previa: registrar A2P y marcar las etapas en GHL." },
 ], { x: 0.5, y: 3.45, w: 9, h: 1.5, fontSize: 12.5, color: C.text1, valign: "top", objectName: "Summary" });
 
 // ---------- 3. 2026 ----------
@@ -187,23 +187,25 @@ s = slide("CONTENT", "Meta");
 s.addText("Estructura Meta", { placeholder: "title" });
 s.addTable(left(tb([
   ["Campaña", "Conjunto", "Audiencia", "$/día", "$/mes"],
-  ["Leads (v4)", "Dueños + cargos", "Owner, founder, CEO, office manager · EE. UU. · 30–64", "$25", "$760"],
-  ["Leads (v4)", "Rotativo por temporada", "Contadores (ene–abr), salud y bienes raíces (may–ago), comercio (sep–nov)", "$17", "$520"],
-  ["Retargeting", "Visitas y leads abiertos", "Web y video 30 días, formulario abierto sin enviar, IG/FB 60 días", "$7", "$220"],
-  ["Total", "", "", "$49", "$1,500"],
-], {}), [1, 2]).map((r, i) => i === 4 ? r.map(c => ({ ...c, options: { ...c.options, bold: true } })) : r),
-{ x: 0.5, y: 1.1, w: 5.9, colW: [1.05, 1.3, 2.35, 0.55, 0.65], rowH: 0.5, fontSize: 9.5, ...TBL, objectName: "Structure table" });
+  ["Leads (v4)", "Dueños + cargos", "Owner, founder, CEO, office manager · EE. UU. · 30–64", "$30", "$910"],
+  ["Leads (v4)", "Rotativo por temporada", "Contadores (ene–abr), salud y bienes raíces (may–ago), servicios (sep–nov)", "$22", "$670"],
+  ["Retargeting", "Visitas y leads abiertos", "Web, video, formulario sin enviar, IG/FB y lectores del newsletter", "$7", "$220"],
+  ["Awareness", "Testimonios y posts", "Lo deciden Katheryne y Majo", "$13", "$400"],
+  ["Total", "", "", "$72", "$2,200"],
+], {}), [1, 2]).map((r, i) => i === 5 ? r.map(c => ({ ...c, options: { ...c.options, bold: true } })) : r),
+{ x: 0.5, y: 1.1, w: 5.9, colW: [1.05, 1.3, 2.35, 0.55, 0.65], rowH: 0.45, fontSize: 9.5, ...TBL, objectName: "Structure table" });
 card(s, 6.6, 1.1, 2.9, 3.8, "Rules card");
 T(s, [
   ...P("Reglas", "", 13),
   { text: "Sin Advantage+.", options: { bullet: true, breakLine: true } },
-  { text: "Canadá fuera salvo que Héctor lo pida.", options: { bullet: true, breakLine: true } },
+  { text: "Canadá fuera en 2027 (22 dic).", options: { bullet: true, breakLine: true } },
+  { text: "Awareness sin el botón \"Promocionar\".", options: { bullet: true, breakLine: true } },
   { text: "Excluir clientes, leads de 180 días y buscadores de empleo.", options: { bullet: true, breakLine: true } },
   { text: "Un solo formulario por campaña.", options: { bullet: true, breakLine: true } },
   { text: "Optimizar por Leads en Q1; desde abril, por Cita.", options: { bullet: true, breakLine: true } },
   { text: "Pausa del 21 dic al 1 ene.", options: { bullet: true } },
 ], { x: 6.75, y: 1.2, w: 2.65, h: 3.6, fontSize: 10.5, color: C.text1, valign: "top", paraSpaceAfter: 3, objectName: "Rules text" });
-note(s, "Dos campañas y como máximo tres conjuntos a la vez, para que cada uno junte unos 50 eventos al mes y salga de aprendizaje.", 4.15, 0.5);
+note(s, "$2,200 desde febrero si se aprueba; en enero sigue en $1,500 sin awareness. Máximo tres conjuntos de leads a la vez, para salir de aprendizaje.", 4.3, 0.5);
 
 // ---------- 7. Contadores ----------
 s = slide("CONTENT", "Meta");
@@ -212,7 +214,7 @@ cards(s, [
   ["Solo EE. UU.", "Ya aplicado el 17 dic: el 61% del gasto se iba a Canadá."],
   ["Formulario propio", "¿Dueño o socio? ¿Cuántas declaraciones? ¿Qué software? Y un paso de confirmación antes de enviar."],
   ["Temporada de impuestos", "Más capacidad para la temporada sin contratar en EE. UU., en vez de la tarifa por hora."],
-  ["Google como canal principal", "\"outsourced tax preparer\", \"bookkeeping for CPA firms\"."],
+  ["Google para contadores", "Solo si se reparte o sube el presupuesto de Google: hoy arranca con asistente virtual."],
   ["Audiencia del IRS", "Prueba con el directorio público de preparadores. Meta empareja pocos; se prueba antes de contar con ella."],
   ["Regla de corte", "Si gasta $300 en enero sin un calificado, se apaga y los contadores quedan solo en Google."],
 ], { cols: 3, h: 1.6, numbered: true, hs: 12.5 });
@@ -255,16 +257,16 @@ s.addText("Meta y Google", { placeholder: "title" });
 s.addTable(left(tb([
   ["", "Meta", "Google Ads"],
   ["Rol", "Que nos conozcan y llenen el formulario", "Capturar a quien ya busca contratar"],
-  ["Destino", "Formulario instantáneo v4", "Landing book-a-call"],
+  ["Destino", "Formulario instantáneo v4", "book-a-call con promo $200; luego assessment"],
   ["Conversión", "Lead calificado (GHL)", "Cita agendada + calificado de GHL"],
-  ["Presupuesto", "$1,500/mes", "$300–500/mes, prueba de 90 días"],
+  ["Presupuesto", "$1,500 ene · $2,200 desde feb", "$300–500/mes, prueba de 90 días"],
 ]), [1, 2]),
 { x: 0.5, y: 1.1, w: 5.0, colW: [1.1, 1.95, 1.95], rowH: 0.55, fontSize: 10.5, ...TBL, objectName: "Meta Google table" });
 card(s, 5.75, 1.1, 3.75, 3.8, "Google campaigns card");
 T(s, [
   ...P("Solo Search, 3 campañas", "Una sin marca a la vez, más la de marca.", 13),
-  ...P("1 · Contadores y firmas (ene–mar)", "\"outsourced bookkeeping for CPA firms\", \"offshore tax preparer\"", 11.5),
-  ...P("2 · Asistente virtual (desde abril)", "\"virtual assistant for small business\", \"bilingual virtual assistant\"", 11.5),
+  ...P("1 · Asistente virtual (desde el 4 ene)", "\"virtual assistant for small business\", \"personal assistant\"", 11.5),
+  ...P("2 · Contadores (pendiente)", "Temporada ene–abr; no cabe junto con la 1", 11.5),
   ...P("3 · Marca", "\"orchid pros\" con unos $2/día (~$60/mes)", 11.5),
 ], { x: 5.95, y: 1.2, w: 3.4, h: 3.6, fontSize: 10.5, color: C.text1, valign: "top", objectName: "Google campaigns text" });
 note(s, "Meta presenta a Orchid y Google cierra la búsqueda que viene después.", 4.15, 0.4);
@@ -279,6 +281,19 @@ cards(s, [
   ["Volumen esperado", "Con un CPC de $5–12, unos 30–70 clics al mes. Alcanza para ver si salen citas."],
   ["Antes de lanzar", "Revisar los CPC estimados en Keyword Planner: aún no hay datos propios."],
 ], { cols: 3, h: 1.65 });
+
+// ---------- Embudo ----------
+s = slide("CONTENT", "Google Ads");
+s.addText("Embudo y ofertas", { placeholder: "title" });
+cards(s, [
+  ["Assessment por industria", "Diagnóstico, liderazgo, caos administrativo y roles. Dice si contratar ya y qué nivel. Katheryne pasa el cuestionario."],
+  ["Promo", "Aprobada: $200 off en la primera contratación. Se evalúa $500–1,000 y un pool mensual. Sin coaching."],
+  ["Find the right fit", "No tienes que escoger el nivel: te decimos cuál necesitas, sin pagar de más."],
+  ["Testimonios de mujeres", "La doctora y Diana. El contrato ya autoriza usar su imagen y video."],
+  ["Audiencia del newsletter", "Quienes abren los correos, a Meta como audiencia. Andrea llama a los que más abren."],
+  ["Industrias", "Attorneys baja. Suben construcción, salud, contadores, marketing y servicios."],
+], { cols: 3, h: 1.6, hs: 12.5 });
+note(s, "Acordado en la reunión del 22 dic. Los anuncios usan solo la promo aprobada.", 4.75, 0.4);
 
 // ---------- 12. Calendario ----------
 pres.addSection({ title: "Calendario" });
@@ -330,27 +345,29 @@ note(s, "La métrica principal es el costo por lead calificado; el costo por lea
 s = slide("CONTENT", "Reglas");
 s.addText("Responsables", { placeholder: "title" });
 cards(s, [
-  ["Katheryne", "Aprueba el presupuesto ($1,500 Meta + $300–500 Google) y las decisiones pendientes.\n\nDesde enero."],
-  ["Andrea", "Llama en menos de 1 hora a los leads con 5+ puntos y marca las etapas en GHL el mismo día.\n\nDesde el lanzamiento de enero."],
-  ["Josué", "Hace las llamadas de descubrimiento, envía precios y propuestas, y marca Cita, Propuesta y Cliente.\n\nDesde el lanzamiento de enero."],
-  ["Manuel", "Campañas de Meta y Google, formulario v4, pixel, UTMs e informe de cada lunes.\n\nDesde ya."],
-], { cols: 4, h: 3.3, hs: 15, bs: 11 });
+  ["Katheryne", "Aprueba presupuesto, decide awareness con Majo y pasa el cuestionario del assessment.\n\nEnero."],
+  ["Majo", "Elige con Katheryne los posts y testimonios de awareness ($400/mes).\n\nFebrero."],
+  ["Andrea", "Llama en 1 hora a leads de 5+ puntos, marca etapas, llama a lectores del newsletter y consigue testimonios.\n\nEnero."],
+  ["Josué", "Llamadas, precios, propuestas y etapas. Aprueba la promo con Andrea.\n\nEnero."],
+  ["Manuel", "Meta, Google (4 ene), formulario v4, landing, audiencia de Mailchimp, pixel e informe.\n\nDesde ya."],
+], { cols: 5, gap: 0.15, h: 3.3, hs: 14, bs: 10.5 });
 
 // ---------- 15. Decisiones ----------
 pres.addSection({ title: "Decisiones" });
 s = slide("CONTENT", "Decisiones");
 s.addText("Decisiones pendientes", { placeholder: "title" });
 const dec = [
-  ["✓", "Google Ads: $300–500/mes aparte de Meta (acordado el 16 dic)", true],
-  ["?", "¿Canadá queda fuera en 2027?"],
-  ["?", "¿Quién registra A2P y para cuándo? Es requisito para enero."],
+  ["✓", "Google Ads: $300–500/mes aparte de Meta, desde el 4 ene", true],
+  ["✓", "Canadá fuera en 2027", true],
+  ["✓", "Meta a $2,200/mes desde febrero, con $400 de awareness (falta aprobación final)", true],
+  ["?", "¿Cuánto es la promo? Hoy $200; ¿se sube a $500–1,000?"],
+  ["?", "¿Google para contadores en temporada de impuestos?"],
+  ["?", "¿Quién registra A2P y para cuándo?"],
   ["?", "¿Andrea puede llamar en menos de 1 hora y marcar etapas a diario?"],
-  ["?", "¿Cuál es el plazo real de arranque de un VA, para los anuncios?"],
-  ["?", "¿Qué clientes aceptan grabar testimonio en video?"],
-  ["?", "¿Cuánto vale un cliente cerrado? Con eso se fija el tope por calificado (hoy $300)."],
+  ["?", "¿Cuánto vale un cliente cerrado? Fija el tope por calificado (hoy $300)."],
 ];
 dec.forEach(([m, t, done], i) => {
-  const y = 1.1 + i * 0.52;
+  const y = 1.05 + i * 0.49;
   dot(s, 0.6, y + 0.04, m, `Decision dot ${i + 1}`, done ? C.accent4 : C.accent1, done ? C.background1 : C.text2, 0.38);
   T(s, t, { x: 1.15, y, w: 8.3, h: 0.46, fontSize: 13, color: done ? HEX.accent4 : HEX.dk1, bold: !!done, valign: "middle", objectName: `Decision ${i + 1}` });
 });
