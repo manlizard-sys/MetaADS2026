@@ -266,7 +266,7 @@ card(s, 5.75, 1.1, 3.75, 3.8, "Google campaigns card");
 T(s, [
   ...P("Solo Search, 3 campañas", "Una sin marca a la vez, más la de marca.", 13),
   ...P("1 · Asistente virtual (desde el 4 ene)", "\"virtual assistant for small business\", \"personal assistant\"", 11.5),
-  ...P("2 · Contadores (pendiente)", "Temporada ene–abr; no cabe junto con la 1", 11.5),
+  ...P("2 · Contadores", "Solo si sube el presupuesto; mientras, en Meta", 11.5),
   ...P("3 · Marca", "\"orchid pros\" con unos $2/día (~$60/mes)", 11.5),
 ], { x: 5.95, y: 1.2, w: 3.4, h: 3.6, fontSize: 10.5, color: C.text1, valign: "top", objectName: "Google campaigns text" });
 note(s, "Meta presenta a Orchid y Google cierra la búsqueda que viene después.", 4.15, 0.4);
@@ -358,10 +358,10 @@ s = slide("CONTENT", "Decisiones");
 s.addText("Decisiones pendientes", { placeholder: "title" });
 const dec = [
   ["✓", "Google Ads: $300–500/mes aparte de Meta, desde el 4 ene", true],
+  ["✓", "Primera campaña de Google: asistente virtual", true],
   ["✓", "Canadá fuera en 2027", true],
   ["✓", "Meta a $2,200/mes desde febrero, con $400 de awareness (falta aprobación final)", true],
   ["?", "¿Cuánto es la promo? Hoy $200; ¿se sube a $500–1,000?"],
-  ["?", "¿Google para contadores en temporada de impuestos?"],
   ["?", "¿Quién registra A2P y para cuándo?"],
   ["?", "¿Andrea puede llamar en menos de 1 hora y marcar etapas a diario?"],
   ["?", "¿Cuánto vale un cliente cerrado? Fija el tope por calificado (hoy $300)."],
