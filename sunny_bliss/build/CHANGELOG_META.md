@@ -148,3 +148,7 @@ No old form or trigger was deleted or changed.
 
 ## 2026-12-19 · Old versions paused after v6 test (approved by the user)
 - Paused GR ES (120255311694300640), GR EN (120255311692810640), IAQ ES old (120254991063870640). Dec 13-19: GR6 ES $366, 23 leads, CPL $16 (11 owners); IAQ6 ES $34, 4 leads; old versions got almost no delivery. v6 EN ads stay active (EN + ES rule).
+
+## 2026-12-24 (9:30 pm ET) · Guest-Ready ended
+- Paused GR6 EN (120255519284410640) and GR6 ES (120255519292010640), as approved when they were published on Dec 13. GR EN/ES (v1) were already paused on Dec 19. All 4 Guest-Ready ads verified PAUSED.
+- Lifetime results, all 4 ads: $835 spend, 38 leads, CPL $22. 19 homeowners, 19 renters (50%). GR6 ES carried it: $591, 29 leads, CPL $20.
