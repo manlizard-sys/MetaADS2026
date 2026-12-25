@@ -48,7 +48,7 @@ Extensiones: textos destacados (English & Spanish · Free Discovery Call · No C
 ## Cambios necesarios en la landing (GHL, antes del 4 ene)
 
 1. **Etiqueta de Google** (gtag con el ID AW- de la cuenta) en `/book-a-call` y `/book-a-call-thanks`; en la de gracias, el evento de conversión "Cita agendada".
-2. **No borrar el gclid.** Hoy el script de `/book-a-call` deja en la URL solo los `utm_*`. Hay que conservar también `gclid`, `gbraid` y `wbraid`, o cargar la etiqueta de Google antes de limpiar la URL. Sin eso Google no atribuye las citas.
+2. **gclid:** el script de `/book-a-call` solo borra los datos personales, así que el `gclid` se conserva; verificar que la versión publicada siga igual. La página de gracias lo lee de la cookie. Detalle y código en `LANDING_cambios_GHL.md`.
 3. **Filtro de empleo:** una línea bajo el título, "For business owners hiring help. Not a job posting." Google no tiene el filtro contratar / trabajar del formulario de Meta.
 4. **Promo (opcional):** si se usa en los anuncios, una línea "$200 off your first hire" en la página.
 
@@ -56,7 +56,7 @@ Extensiones: textos destacados (English & Spanish · Free Discovery Call · No C
 
 | # | Qué | Quién | Para cuándo |
 |---|---|---|---|
-| 1 | Crear o confirmar la cuenta de Google Ads, con tarjeta y zona horaria Nueva York | Manuel / Katheryne (pago) | 30 dic |
+| 1 | Revisar la cuenta existente: facturación activa, zona horaria y recomendaciones automáticas apagadas | Manuel | 30 dic |
 | 2 | Crear la conversión "Cita agendada" y copiar el ID AW- y la etiqueta | Manuel | 30 dic |
 | 3 | Cambios 1–3 de la landing en GHL y prueba con un TEST (siguiente número libre: 59) | Manuel | 2 ene |
 | 4 | Importar los 6 CSV con Google Ads Editor, revisar y publicar en pausa | Manuel | 2 ene |
