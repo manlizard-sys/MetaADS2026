@@ -26,16 +26,18 @@ const C = {
  en:{tag:'🎉 After-holiday special',hook:'Drains slow after the holidays?',sub:'All that cooking and extra guests take a toll. Get them flowing again before the new year.',offer:'Drain cleaning',price:'$149*',bullets:['Kitchen, bath or main line','Licensed plumbers'],pill:'Book by Jan 2',call:'Call 305-239-4987',fine:'*Main line cleaning through an accessible clean-out. Extra charges may apply. Lic. CFC1433145'},
  es:{tag:'🎉 Especial después de fiestas',hook:'¿Drenajes lentos después de las fiestas?',sub:'Tanta cocina y visitas pasan factura. Déjalos fluyendo antes del año nuevo.',offer:'Limpieza de drenaje',price:'$149*',bullets:['Cocina, baño o línea principal','Plomeros con licencia'],pill:'Reserva antes del 2 de enero',call:'Llama al 305-239-4987',fine:'*Limpieza de la línea principal por un registro accesible. Pueden aplicar cargos extra. Lic. CFC1433145'}
 };
-function dr(lang, r){
-  const t=C[lang], tall=r==='r916';
+const PH={a:{src:'../../assets/slack/trench_tech.jpg',pos:'center 38%'},b:{src:'../../assets/slack/clogged_flange.jpg',pos:'center 45%'}};
+const HOOKB={en:'This is what a clogged drain looks like.',es:'Así se ve un drenaje tapado.'};
+function dr(lang, r, v){
+  const t={...C[lang]}, tall=r==='r916', ph=PH[v]; if(v==='b') t.hook=HOOKB[lang];
   return `<div class="ad ${r}" style="background:var(--teal);color:#fff">
-    <div style="height:${tall?420:285}px;flex:none;background:url(../../assets/team.jpg) center ${tall?'45%':'12%'}/cover;position:relative">
+    <div style="height:${tall?470:300}px;flex:none;background:url(${ph.src}) ${ph.pos}/cover;position:relative">
       <img class="logo" src="../../assets/logo.png" alt="Sunny Bliss Plumbing &amp; Air"><span class="own">${OWN[lang]}</span>
       <span style="position:absolute;left:18px;bottom:14px;background:var(--orange);color:#fff;font:900 14px 'Nunito';letter-spacing:1px;text-transform:uppercase;padding:8px 12px;border-radius:12px">${t.tag}</span>
     </div>
     <div style="height:8px;flex:none;background:var(--orange)"></div>
     <div style="flex:1;padding:${tall?22:14}px 30px 16px;display:flex;flex-direction:column;gap:${tall?12:9}px">
-      <p class="disp" style="font-size:${tall?50:38}px;color:var(--yellow);text-wrap:balance">${t.hook}</p>
+      <p class="disp" style="font-size:${tall?46:38}px;color:var(--yellow);text-wrap:balance">${t.hook}</p>
       <p style="font:800 ${tall?20:16}px/1.25 'Nunito';color:#CFEDEA">${t.sub}</p>
       <div style="display:flex;align-items:baseline;gap:12px;white-space:nowrap"><p class="disp" style="font-size:${tall?36:30}px">${t.offer}</p><p class="disp" style="font-size:${tall?46:38}px;color:var(--yellow)">${t.price}</p></div>
       <p style="font:800 ${tall?17:16}px 'Nunito';white-space:nowrap">${t.bullets.map(b=>'✓ '+b).join('&nbsp;&nbsp;&nbsp;')}</p>
@@ -44,8 +46,8 @@ function dr(lang, r){
     </div></div>`;
 }
 const root=document.getElementById('root');
-for (const r of ['r45','r916']) for (const l of ['en','es']) {
-  const w=document.createElement('div'); w.innerHTML=dr(l,r); const el=w.firstElementChild; el.id=`dr_${l}_${r==='r45'?'4x5':'9x16'}`; root.appendChild(el);
+for (const v of ['a','b']) for (const r of ['r45','r916']) for (const l of ['en','es']) {
+  const w=document.createElement('div'); w.innerHTML=dr(l,r,v); const el=w.firstElementChild; el.id=`dr${v}_${l}_${r==='r45'?'4x5':'9x16'}`; root.appendChild(el);
 }
 </script>
 </body>
