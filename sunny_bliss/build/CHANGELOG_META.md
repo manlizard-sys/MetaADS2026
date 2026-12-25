@@ -152,3 +152,9 @@ No old form or trigger was deleted or changed.
 ## 2026-12-24 (9:30 pm ET) · Guest-Ready ended
 - Paused GR6 EN (120255519284410640) and GR6 ES (120255519292010640), as approved when they were published on Dec 13. GR EN/ES (v1) were already paused on Dec 19. All 4 Guest-Ready ads verified PAUSED.
 - Lifetime results, all 4 ads: $835 spend, 38 leads, CPL $22. 19 homeowners, 19 renters (50%). GR6 ES carried it: $591, 29 leads, CPL $20.
+
+## 2026-12-25 · Drain promo $149 published (approved by the user)
+- 4 new ads in the leads ad set (120254888157690640), v5 plumbing form (fl), homeowners only, placement customization 4:5 / 9:16. Script scripts/dr_publish.py, images build/ads/dr (real Slack photos).
+  - DR149A · trench · EN 120255718557730640 / ES 120255718558980640
+  - DR149B · clogged · EN 120255718560600640 / ES 120255718562340640
+- Budget unchanged ($69/day leads ad set). Offer runs Dec 26 to Jan 2; auto-pause reminder for Jan 2 23:59 ET (trig_01SifgapsKm8zTMAUTwQoKNV).
