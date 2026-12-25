@@ -1,0 +1,3 @@
+Campaign,Campaign Type,Networks,Budget,Budget type,Bid Strategy Type,Max CPC Bid Limit,Languages,Location,Ad Schedule,Final URL suffix,Campaign Status
+Orchid · Search · Asistente virtual · Ene 2027,Search,Google search,10,Daily,Maximize clicks,8.0,en;es,United States,(Monday-Friday) 8:00 AM - 7:00 PM,utm_source=google&utm_medium=cpc&utm_campaign=gads_va_ene27&utm_content={adgroupid}&utm_term={keyword},Paused
+Orchid · Search · Marca · Ene 2027,Search,Google search,2,Daily,Maximize clicks,2.0,en;es,United States,,utm_source=google&utm_medium=cpc&utm_campaign=gads_marca_ene27&utm_content={adgroupid}&utm_term={keyword},Paused

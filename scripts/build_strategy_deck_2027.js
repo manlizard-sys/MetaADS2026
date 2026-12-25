@@ -274,7 +274,7 @@ note(s, "Meta presenta a Orchid y Google cierra la búsqueda que viene después.
 s = slide("CONTENT", "Google Ads");
 s.addText("Reglas de Google", { placeholder: "title" });
 cards(s, [
-  ["Palabras negativas", "Desde el día 1: jobs, hiring, salary, work from home, free, course, Upwork, Fiverr."],
+  ["Palabras negativas", "Desde el día 1: jobs, salary, work from home, free, course, Upwork, Fiverr, alexa, siri. \"hiring\" no."],
   ["Solo EE. UU.", "Horario laboral, de lunes a viernes. Concordancia de frase y exacta."],
   ["Pujas", "Manuales, o Maximizar conversiones con tope de CPA tras 30 conversiones."],
   ["Retargeting en Meta", "Quien hizo clic en Google sigue viendo a Orchid en Meta, que es más barato."],
