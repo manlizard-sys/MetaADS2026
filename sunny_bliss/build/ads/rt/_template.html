@@ -30,7 +30,7 @@ const C = {
 function jk(lang,r){
   const t=C.jk[lang], tall=r==='r916';
   return `<div class="ad ${r}" style="background:var(--teal);color:#fff">
-    <div style="height:${tall?400:250}px;flex:none;background:url(../../assets/team.jpg) center ${tall?'45%':'12%'}/cover;position:relative">
+    <div style="height:${tall?420:280}px;flex:none;background:url(../../assets/slack/minisplit_ladder.jpg) center ${tall?'25%':'22%'}/cover;position:relative">
       <img class="logo" src="../../assets/logo.png" alt="Sunny Bliss Plumbing &amp; Air">
       <span style="position:absolute;left:18px;bottom:14px;background:var(--yellow);color:var(--teal);font:900 15px 'Nunito';padding:8px 12px;border-radius:12px;box-shadow:0 4px 12px rgba(0,0,0,.2)">${t.tag}</span>
     </div>
@@ -49,17 +49,18 @@ function jk(lang,r){
 }
 function sb(lang,r){
   const t=C.sb[lang], tall=r==='r916';
-  return `<div class="ad ${r}" style="background:linear-gradient(180deg,#00403F 0%,#005151 55%,#006A66 100%);color:#fff">
-    <img class="logo" src="../../assets/logo.png" alt="Sunny Bliss Plumbing &amp; Air"><span class="own" style="font-size:15px">${t.tag}</span>
-    <div style="padding:${tall?140:112}px 32px 0;display:flex;flex-direction:column;gap:8px;position:relative;z-index:2">
-      <p class="disp" style="font-size:${tall?62:50}px;color:var(--yellow)">${t.hook}</p>
-      <p style="font:800 ${tall?22:18}px/1.25 'Nunito';color:#CFEDEA;max-width:470px">${t.sub}</p>
+  return `<div class="ad ${r}" style="background:var(--teal);color:#fff">
+    <div style="height:${tall?530:330}px;flex:none;background:url(../../assets/slack/fleet_vans.jpg) 85% ${tall?'52%':'55%'}/cover;position:relative">
+      <img class="logo" src="../../assets/logo.png" alt="Sunny Bliss Plumbing &amp; Air">
+      <span style="position:absolute;left:18px;bottom:14px;background:var(--yellow);color:var(--teal);font:900 15px 'Nunito';padding:8px 12px;border-radius:12px;box-shadow:0 4px 12px rgba(0,0,0,.2)">${t.tag}</span>
     </div>
-    <div style="flex:1;min-height:0;display:flex;justify-content:flex-end;align-items:center;padding:0 0 0 30px;margin-right:-24px"><img src="../../assets/iguana_hi.png" alt="" style="max-height:100%;max-width:100%;object-fit:contain"></div>
-    <div style="padding:0 32px 22px;display:flex;flex-direction:column;gap:${tall?9:6}px">
+    <div style="height:8px;flex:none;background:var(--orange)"></div>
+    <div style="flex:1;padding:${tall?32:20}px 30px 18px;display:flex;flex-direction:column;gap:${tall?16:10}px">
+      <p class="disp" style="font-size:${tall?58:46}px;color:var(--yellow);text-wrap:balance">${t.hook}</p>
+      <p style="font:800 ${tall?21:17}px/1.25 'Nunito';color:#CFEDEA">${t.sub}</p>
       <p style="font:800 ${tall?17:16}px/1.35 'Nunito';white-space:nowrap">${t.bullets.map(b=>'✓ '+b).join('&nbsp;&nbsp;&nbsp;')}</p>
-      <span class="pill">${t.pill}</span>
-      <p class="call" style="color:var(--yellow)">${t.call}</p><p class="fine">${t.fine}</p>
+      <span class="pill" style="font-size:19px">${t.pill}</span>
+      <div style="margin-top:auto"><p class="call" style="color:var(--yellow)">${t.call}</p><p class="fine" style="margin-top:2px">${t.fine}</p></div>
     </div></div>`;
 }
 const root=document.getElementById('root');
