@@ -1,0 +1,249 @@
+Orchid · Google Ads · Asistente virtual · lanzamiento lun 4 ene 2027
+Bloques para copiar y pegar. Las letras coinciden con la guía.
+En P y Q reemplazar AW-XXXXXXXXXX y ETIQUETA por los datos de la conversión "Cita agendada".
+
+======================================================================
+A. Nombre de la campaña principal
+======================================================================
+Orchid · Search · Asistente virtual · Ene 2027
+
+======================================================================
+B. Nombre de la campaña de marca
+======================================================================
+Orchid · Search · Marca · Ene 2027
+
+======================================================================
+C. URL final (todas las campañas y anuncios)
+======================================================================
+https://go.orchidpros.com/book-a-call
+
+======================================================================
+D. Sufijo de URL final · campaña Asistente virtual
+======================================================================
+utm_source=google&utm_medium=cpc&utm_campaign=gads_va_ene27&utm_content={adgroupid}&utm_term={keyword}
+
+======================================================================
+E. Sufijo de URL final · campaña Marca
+======================================================================
+utm_source=google&utm_medium=cpc&utm_campaign=gads_marca_ene27&utm_content={adgroupid}&utm_term={keyword}
+
+======================================================================
+F1. Palabras clave · grupo "VA · Contratar"
+======================================================================
+"hire a virtual assistant"
+"virtual assistant for small business"
+"virtual assistant services"
+"virtual assistant for business owners"
+"outsource administrative tasks"
+"hire virtual admin assistant"
+[hire a virtual assistant]
+[virtual assistant for small business]
+[virtual assistant services]
+[virtual assistant for business owners]
+[outsource administrative tasks]
+[hire virtual admin assistant]
+
+======================================================================
+F2. Palabras clave · grupo "VA · Bilingüe"
+======================================================================
+"bilingual virtual assistant"
+"spanish speaking virtual assistant"
+"bilingual executive assistant"
+"english spanish virtual assistant"
+"bilingual admin assistant remote"
+[bilingual virtual assistant]
+[spanish speaking virtual assistant]
+[bilingual executive assistant]
+[english spanish virtual assistant]
+[bilingual admin assistant remote]
+
+======================================================================
+F3. Palabras clave · grupo "VA · Ejecutivo remoto"
+======================================================================
+"remote executive assistant"
+"virtual executive assistant"
+"remote personal assistant for business"
+"personal assistant for business owner"
+"remote administrative assistant services"
+[remote executive assistant]
+[virtual executive assistant]
+[remote personal assistant for business]
+[personal assistant for business owner]
+[remote administrative assistant services]
+
+======================================================================
+G. Palabras clave · grupo "Marca"
+======================================================================
+"orchid pros"
+"orchidpros"
+"orchid virtual assistant"
+"orchid staffing"
+[orchid pros]
+[orchidpros]
+[orchid virtual assistant]
+[orchid staffing]
+
+======================================================================
+H. Palabras negativas · campaña Asistente virtual (pegar en una sola lista)
+======================================================================
+"jobs"
+"job"
+"work from home"
+"remote jobs"
+"salary"
+"pay rate"
+"hourly rate jobs"
+"how to become"
+"become a virtual assistant"
+"course"
+"training"
+"certification"
+"upwork"
+"fiverr"
+"indeed"
+"glassdoor"
+"career"
+"resume"
+"apply"
+"no experience"
+"entry level jobs"
+"free"
+"alexa"
+"siri"
+"google assistant"
+"chatgpt"
+"ai assistant"
+"app"
+"software"
+"android"
+"iphone"
+"samsung"
+"bixby"
+"cortana"
+"chatbot"
+"reddit"
+"template"
+
+======================================================================
+I. Palabras negativas · campaña Marca
+======================================================================
+"jobs"
+"job"
+"salary"
+"flower"
+"orchid care"
+"orchids"
+"plant"
+
+======================================================================
+J. Títulos (15) · anuncios de los 3 grupos de Asistente virtual
+======================================================================
+Hire a Bilingual VA
+Virtual Assistant for Your Biz
+Bilingual Virtual Assistants
+Remote Executive Assistant
+English & Spanish Support
+Free 30-Minute Discovery Call
+For U.S. Business Owners
+We Match the Right Fit
+No Need to Pick the Level
+Save $40,000 on Your Next Hire
+Book Your Free Call Today
+Admin, Calls, Email & More
+Get Your Time Back
+Hiring Help, Not a Job Post
+Orchid Virtual Assistants
+
+======================================================================
+K. Descripciones (4) · todos los anuncios
+======================================================================
+Bilingual professionals handle admin, calls and email so you can focus on growth.
+Tell us what you need. We match the right person and level for your business.
+Free 30-minute call over Google Meet. No commitment. For U.S. business owners.
+A service for businesses hiring help, not a job posting. Book your free call today.
+
+======================================================================
+L. Rutas visibles (Display path) por grupo
+======================================================================
+VA · Contratar: virtual / assistant
+VA · Bilingüe: bilingual / assistant
+VA · Ejecutivo remoto: executive / assistant
+Marca: free / call
+
+======================================================================
+M. Títulos (6) · anuncio de Marca
+======================================================================
+Orchid · Official Site
+Bilingual Virtual Assistants
+Free 30-Minute Discovery Call
+For U.S. Business Owners
+Book Your Free Call Today
+We Match the Right Fit
+
+======================================================================
+N. Textos destacados (Callouts)
+======================================================================
+English & Spanish
+Free Discovery Call
+No Commitment
+Matched to Your Needs
+
+======================================================================
+O. Fragmento estructurado (Structured snippet) · encabezado Services
+======================================================================
+Admin support
+Customer service
+Scheduling
+Email management
+Bookkeeping
+
+======================================================================
+P. Código para /book-a-call (pegar al principio del Custom Code)
+======================================================================
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-XXXXXXXXXX"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'AW-XXXXXXXXXX');
+</script>
+
+======================================================================
+Q. Código para /book-a-call-thanks (pegar al principio del Custom Code; ya incluye la etiqueta de P)
+======================================================================
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-XXXXXXXXXX"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'AW-XXXXXXXXXX');
+</script>
+<script>
+  (function () {
+    var key = 'orx_gads_cita', sent = false;
+    try { sent = sessionStorage.getItem(key) === '1'; } catch (_) {}
+    if (!sent && typeof gtag === 'function') {
+      gtag('event', 'conversion', { send_to: 'AW-XXXXXXXXXX/ETIQUETA' });
+      try { sessionStorage.setItem(key, '1'); } catch (_) {}
+    }
+  })();
+</script>
+
+======================================================================
+R. Línea anti-empleo en /book-a-call (buscar y reemplazar en el Custom Code)
+======================================================================
+Buscar:
+No commitment. We never share your details.
+
+Reemplazar por:
+For business owners hiring help. Not a job posting. No commitment. We never share your details.
+
+======================================================================
+S. Prueba (ventana privada)
+======================================================================
+https://go.orchidpros.com/book-a-call?gclid=TEST59&utm_source=google&utm_medium=cpc&utm_campaign=gads_va_ene27
+
+Nombre: TEST 59
+Teléfono: 3057124059
+Email: hmlizarralde+59@gmail.com
+

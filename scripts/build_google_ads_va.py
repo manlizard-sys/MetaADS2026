@@ -70,7 +70,7 @@ def w(name, header, rows):
 w("1_campaigns.csv", ["Campaign", "Campaign Type", "Networks", "Budget", "Budget type", "Bid Strategy Type", "Max CPC Bid Limit",
                       "Languages", "Location", "Ad Schedule", "Final URL suffix", "Campaign Status"],
   [[n, "Search", "Google search", b, "Daily", s, cap, "en;es", "United States",
-    "(Monday-Friday) 8:00 AM - 7:00 PM" if n == C_VA else "", sfx, "Paused"] for n, b, s, cap, sfx in campaigns])
+    ";".join(f"({d}[08:00-19:00])" for d in ["Monday","Tuesday","Wednesday","Thursday","Friday"]) if n == C_VA else "", sfx, "Paused"] for n, b, s, cap, sfx in campaigns])
 w("2_adgroups.csv", ["Campaign", "Ad Group", "Ad Group Status"],
   [[C_VA, g, "Enabled"] for g in adgroups] + [[C_BR, "Marca", "Enabled"]])
 kw = []
