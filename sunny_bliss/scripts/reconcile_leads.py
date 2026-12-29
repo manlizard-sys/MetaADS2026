@@ -11,6 +11,8 @@ SINCE = sys.argv[sys.argv.index("--since") + 1] if "--since" in sys.argv else "2
 GHL = "https://services.leadconnectorhq.com"
 GHL_H = {"Authorization": "Bearer proxy-injected", "Version": "2021-07-28", "Accept": "application/json"}
 LOC = "FWSYVq6jT5aL8WUhVV5E"
+# Junk leads the user asked to drop (Meta API refuses to delete leads: "#110 owned by session user").
+IGNORE = {"1712788117173603"}
 
 
 def digits(p):
@@ -60,6 +62,8 @@ def main():
                 print(f"  ! {f['name']}: {r['error'].get('message')}")
                 break
             for l in r.get("data", []):
+                if l["id"] in IGNORE:
+                    continue
                 if dt.datetime.fromisoformat(l["created_time"].replace("+0000", "+00:00")).timestamp() < since_ts:
                     continue
                 fd = {x["name"]: (x.get("values") or [""])[0] for x in l.get("field_data", [])}
