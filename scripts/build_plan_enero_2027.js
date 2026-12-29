@@ -123,7 +123,7 @@ s.addText([
 // ---------- 2. Resumen ----------
 s = slide("CONTENT", "Resumen");
 s.addText("Resumen", { placeholder: "title" });
-[["$1,500", "Meta", "Calentamiento $36 · Leads y retargeting $1,400"], ["$340", "Google Ads", "Asistente virtual $10/día · Marca $2/día"], ["2–4", "Calificados", "Estimado Meta · Google: 1–6 citas"]].forEach(([n, l, d], i) => {
+[["$1,500", "Meta", "Leads $1,008 · Awareness $217 · Retargeting $217 · Calentamiento $15"], ["$340", "Google Ads", "Asistente virtual $10/día · Marca $2/día"], ["2–4", "Calificados", "Estimado Meta · Google: 1–6 citas"]].forEach(([n, l, d], i) => {
   const x = 0.5 + i * 3.05;
   card(s, x, 1.2, 2.85, 2.1, `Stat ${i + 1}`);
   T(s, n, { x: x + 0.2, y: 1.35, w: 2.5, h: 0.8, fontSize: 38, bold: true, color: C.text2, fontFace: THEME.headFontFace, objectName: `Stat ${i + 1} n` });
@@ -140,7 +140,7 @@ pres.addSection({ title: "Calendario" });
 s = slide("CONTENT", "Calendario");
 s.addText("Calendario", { placeholder: "title" });
 const cal = [
-  ["1 – 3 ene", "Calentamiento", "Interacción y retargeting"],
+  ["1 – 3 ene", "Calentamiento", "Awareness, interacción y retargeting"],
   ["4 ene", "Lanzamiento", "Leads Meta + Google"],
   ["4 – 9 ene", "Monitoreo", "Revisión diaria, sin cambios"],
   ["11 ene", "Informe 1", "Semana 4–10"],
@@ -162,15 +162,16 @@ s = slide("CONTENT", "Calendario");
 s.addText("Calentamiento", { placeholder: "title" });
 s.addTable(left(tb([
   ["Campaña", "Objetivo", "$/día", "1–3 ene"],
+  ["Awareness", "Marca visible · siempre activa", "$7", "$21"],
   ["Interacción", "Reactivar audiencias IG/FB", "$5", "$15"],
   ["Retargeting", "Web, video, IG/FB y newsletter → agendar llamada", "$7", "$21"],
-  ["Total", "", "$12", "$36"],
-], { "3,0": HEX.dk2 }), [0, 1]), { x: 0.5, y: 1.15, w: 9, colW: [2.4, 4.6, 0.9, 1.1], rowH: 0.48, fontSize: 12, ...TBL });
+  ["Total", "", "$19", "$57"],
+], { "4,0": HEX.dk2 }), [0, 1]), { x: 0.5, y: 1.15, w: 9, colW: [2.4, 4.6, 0.9, 1.1], rowH: 0.42, fontSize: 12, ...TBL });
 cards(s, [
   ["Leads desde el 4", "1 ene es feriado. Leads salen con Andrea disponible."],
   ["Newsletter", "Lectores de Mailchimp como audiencia de retargeting."],
-  ["Interacción", "Se apaga el 4. En febrero la reemplaza awareness ($400/mes)."],
-], { y: 3.35, h: 1.3, bs: 11, hs: 13 });
+  ["Interacción", "Solo calentamiento. Se apaga el 4."],
+], { y: 3.55, h: 1.2, bs: 11, hs: 13 });
 
 // ---------- 5. Meta ----------
 pres.addSection({ title: "Meta" });
@@ -178,17 +179,18 @@ s = slide("CONTENT", "Meta");
 s.addText("Meta", { placeholder: "title" });
 s.addTable(left(tb([
   ["Conjunto", "Público", "$/día", "4–31 ene"],
-  ["Leads · Dueños", "Owner, founder, CEO, office manager · EE. UU. · 30–64", "$25", "$700"],
-  ["Leads · Contadores", "Contadores y preparadores de impuestos · EE. UU.", "$18", "$504"],
+  ["Leads · Dueños", "Owner, founder, CEO, office manager · EE. UU. · 30–64", "$22", "$616"],
+  ["Leads · Contadores", "Contadores y preparadores de impuestos · EE. UU.", "$14", "$392"],
   ["Retargeting", "Web, video, formulario abierto, IG/FB y newsletter", "$7", "$196"],
+  ["Awareness", "Siempre activa · piezas de Katheryne y Majo", "$7", "$196"],
   ["Total", "", "$50", "$1,400"],
-], { "4,0": HEX.dk2 }), [0, 1]), { x: 0.5, y: 1.15, w: 9, colW: [2.0, 5.0, 0.9, 1.1], rowH: 0.46, fontSize: 12, ...TBL });
+], { "5,0": HEX.dk2 }), [0, 1]), { x: 0.5, y: 1.15, w: 9, colW: [2.0, 5.0, 0.9, 1.1], rowH: 0.4, fontSize: 12, ...TBL });
 T(s, [
   { text: "Reglas", options: { bold: true, color: HEX.dk2, breakLine: true } },
   { text: "Formulario v4 (respaldo: v3) · Sin Advantage+ · Solo EE. UU. · Máx. 3 conjuntos de leads", options: { bullet: true, breakLine: true } },
   { text: "Sin cambios en 7 días · Contadores se apaga con $300 sin calificado", options: { bullet: true, breakLine: true } },
-  { text: "Total enero: $1,436 · Margen: $64", options: { bullet: true } },
-], { x: 0.5, y: 3.6, w: 9, h: 1.3, fontSize: 12, color: C.text1, valign: "top", objectName: "Meta rules" });
+  { text: "Total enero: $1,457 · Margen: $43 · Febrero: awareness sube a $400/mes", options: { bullet: true } },
+], { x: 0.5, y: 3.75, w: 9, h: 1.3, fontSize: 12, color: C.text1, valign: "top", objectName: "Meta rules" });
 
 // ---------- 6. Google ----------
 pres.addSection({ title: "Google" });
@@ -236,9 +238,9 @@ pres.addSection({ title: "Pendientes" });
 s = slide("CONTENT", "Pendientes");
 s.addText("Pendientes", { placeholder: "title" });
 const dec = [
-  ["Presupuesto enero", "$36 calentamiento + $50/día desde el 4"],
+  ["Presupuesto enero", "$57 calentamiento + $50/día desde el 4"],
   ["Anuncios Google", "Textos, fotos y \"Save $40,000\""],
-  ["Awareness", "Inicio: enero o febrero"],
+  ["Awareness", "Revisión de piezas (hoja de Katheryne y Majo)"],
   ["Promo", "$200 actual o nuevo monto"],
   ["A2P", "Responsable y fecha"],
   ["Llamada < 1 h", "Andrea desde el 4 ene"],
