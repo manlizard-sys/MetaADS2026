@@ -77,7 +77,11 @@ PARTE 5 · Campaña "Asistente virtual"
    - Títulos: los 15 del bloque J.
    - Descripciones: las 4 del bloque K.
    - No fijes ("pin") ningún título. No agregues el título "$200 Off Your First Hire".
-11. Assets: Callouts del bloque N. Structured snippet con el encabezado "Services" y los valores del bloque O. Sin sitelinks, imágenes ni llamadas.
+11. Assets: Callouts del bloque N. Structured snippet con el encabezado "Services" y los valores del bloque O.
+    - Business name: Orchid. Business logo: gads_logo_orchid_1200x1200.png.
+    - Images (Image assets): en el grupo "VA · Contratar" las dos fotos gads_photo_entry_*, en "VA · Bilingüe" las gads_photo_inter_* y en "VA · Ejecutivo remoto" las gads_photo_adv_* (cada una en 1200x1200 y 1200x628). Si Google solo deja ponerlas a nivel de campaña, sube las 6 ahí.
+    - Descárgalas de https://github.com/manlizard-sys/metaads2026/tree/claude/admiring-franklin-wrfknt/build/google_ads/imagenes (abre cada archivo y usa "Download"). No recortes ni edites las imágenes en Google; si Google pide recortar, acepta el recorte centrado.
+    - Sin sitelinks ni llamadas.
 12. Budget: $10 diarios. Antes de publicar, muéstrame el resumen de la campaña (fecha de inicio, presupuesto, redes, ubicación, idiomas) y espera mi OK.
 13. Después de publicar: campaña → Audiences, keywords and content → Search keywords → Negative keywords → + → agrega a ESTA campaña la lista del bloque H, una palabra por línea.
 
