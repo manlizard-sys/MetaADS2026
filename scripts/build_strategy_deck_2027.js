@@ -205,7 +205,7 @@ T(s, [
   { text: "Optimizar por Leads en Q1; desde abril, por Cita.", options: { bullet: true, breakLine: true } },
   { text: "Pausa del 21 dic al 1 ene.", options: { bullet: true } },
 ], { x: 6.75, y: 1.2, w: 2.65, h: 3.6, fontSize: 10.5, color: C.text1, valign: "top", paraSpaceAfter: 3, objectName: "Rules text" });
-note(s, "$2,200 desde febrero si se aprueba; en enero sigue en $1,500 con awareness a $7/día (siempre activa). Máximo tres conjuntos de leads a la vez, para salir de aprendizaje.", 4.3, 0.5);
+note(s, "$2,200 desde febrero si se aprueba; en enero sigue en $1,500 con awareness ($7/día) e interacción ($5/día) siempre activas. Máximo tres conjuntos de leads a la vez, para salir de aprendizaje.", 4.3, 0.5);
 
 // ---------- 7. Contadores ----------
 s = slide("CONTENT", "Meta");
