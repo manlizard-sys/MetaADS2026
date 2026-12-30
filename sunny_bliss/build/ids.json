@@ -399,6 +399,27 @@
     "si7img_sib_es_45": "4261bdcd833753ab99ccdd07e544f31d",
     "si7img_sib_es_916": "11275eae90a7325aa8d479f397347ea1",
     "si7cr_sib_es": "1747160806753943",
-    "si7ad_sib_es": "120255782477670640"
+    "si7ad_sib_es": "120255782477670640",
+    "rt_camp": "120255789709730640",
+    "rt_adset_A": "120255789710520640",
+    "rtimg_jk_en_45": "2375a2e0d88573fedd732bb70c461920",
+    "rtimg_jk_en_916": "98374746aa73ff84963298f646a9b1be",
+    "rtcr_jk_en": "1162513663216124",
+    "rtad_jk_en": "120255789717630640",
+    "rtimg_jk_es_45": "8483359b936c26376541cd648d73b6c7",
+    "rtimg_jk_es_916": "cbc5292c14c6e8bac27a709626ee4c6b",
+    "rtcr_jk_es": "2408558199964385",
+    "rtad_jk_es": "120255789724910640",
+    "rt_adset_B": "120255789725580640",
+    "rtimg_sb_en_45": "f571137c67b4e8fa81009f0a30f35b10",
+    "rtimg_sb_en_916": "188870b10f51289e3adf009848f05cb9",
+    "rtcr_sb_en": "2376987999822340",
+    "rtad_sb_en": "120255789730570640",
+    "rtimg_sb_es_45": "28618cdc6c2a8389dac3403c298609bd",
+    "rtimg_sb_es_916": "88d7f25979f9194abdc7c2a027e16c33",
+    "rtcr_sb_es": "1263324262687013",
+    "rtad_sb_es": "120255789734560640",
+    "rt_aware_7": "700",
+    "rt_camp_on": "on"
   }
 }

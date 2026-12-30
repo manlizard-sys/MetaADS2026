@@ -164,3 +164,11 @@ No old form or trigger was deleted or changed.
   - SI7A · tech + customer · EN 120255782474900640 / ES 120255782475650640
   - SI7B · brazing · EN 120255782476310640 / ES 120255782477670640
 - Budget unchanged ($69/day). Activation reminder Jan 1 00:05 ET (trig_01NUqXZDAPUqVrFpD4Z76X8k); pause reminder Jan 31 23:59 ET (trig_01T6Jp9HyYEDnomTurdTgFAX).
+
+## 2026-12-30 · Retargeting launched, awareness cut, IAQ6 ES pause scheduled (approved by the user)
+- Why: Dec 16-29, 6 of 10 leads were renters; IAQ6 ES 22 of 30 (owner CPL ~$56) vs tune-up ads ~$11 per owner lead.
+- New campaign "SB · Retargeting · Dec 2026" (120255789709730640), $20/day, Florida 25+, Advantage audience off, Lead Form Submitted 90d excluded. Script scripts/rt_publish.py, images build/ads/rt.
+  - RT A · Jake's Electric customers, $8/day (120255789710520640): jk ads EN 120255789717630640 / ES 120255789724910640, v5 tune-up form (Jake's leads arrive in GHL as "tune-up").
+  - RT B · SB customers (PCust) + website visitors 180d, $12/day (120255789725580640): sb ads EN 120255789730570640 / ES 120255789734560640, v5 panel form.
+- Awareness ad set $17 to $7/day. Total stays $96/day max ($69 leads + $7 awareness + $20 retargeting); ZIP test already paused since Dec 22.
+- IAQ6 ES (120255519282940640) to be paused on Jan 1 with the Silver activation (trig_01NUqXZDAPUqVrFpD4Z76X8k).
