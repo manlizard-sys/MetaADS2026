@@ -27,7 +27,7 @@ Participantes: Héctor/Manuel, Katheryne, Andrea, Josué. Última reunión del a
 | Optimizar campañas de Meta antes de desconectarse el 30 dic; awareness/interacción con todos los posts | Manuel |
 
 ## Puntos a corregir (de Claude)
-- Al 30 dic en Meta **no hay nada programado** para el 1 ene: interacción está pausada desde el 22 dic, no hay campaña de awareness activa y la de leads terminó el 21 dic (sus conjuntos aún incluyen Canadá).
+- Al 30 dic no había nada programado en Meta para el 1 ene. **Resuelto el 30 dic:** campañas de enero creadas (ver CHANGELOG_META.md).
 - Los anuncios de Google no mejoran el posicionamiento orgánico (SEO): ayudan a la visibilidad de marca, pero no al ranking.
 - Un review pagado ($200) debe declararse como incentivado y no puede condicionarse a que sea positivo (reglas de la FTC y de Google/Meta).
 - Los nombres de las fotos IA (Erika, Camila, Stephanie) son solo internos: no van en anuncios.

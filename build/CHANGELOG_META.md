@@ -244,3 +244,14 @@ Las horas están en hora de Nueva York (zona horaria de la cuenta).
 - Campaña 🟢 Orchid · Engagement · Holiday · Dic 2026 (120258101700770196): ACTIVE → PAUSED.
 - Motivo: el equipo está en pausa del 21 dic al 1 ene y la campaña de leads ya se apagó. Gastaba ~$6.5/día en reacciones (CTR 0.49%) sin aportar leads.
 - Para reactivar el 2 ene: poner status ACTIVE en la misma campaña (o decidir si se reemplaza en el plan 2027).
+
+## 2026-12-30 · Enero 2027 configurado (aprobado por Manuel: "si")
+Todo solo EE. UU., sin Advantage+, presupuesto por conjunto. Script: `scripts/launch_ene2027.py`.
+- **🟢 Awareness · Siempre activa · 2027** (120258525005550196): conjunto AW 25-65 $7/día desde el 1 ene 00:00 ET. 5 posts de IG: Small firm, Delegate darling, Every place is an office, Quick intro, Monday 9am.
+- **🟢 Interacción · Siempre activa · 2027** (120258525007480196): conjunto INT 30-65 $5/día desde el 1 ene. Robot representative, Flexible schedule, Great hire, Less overwhelm (IG) y New Year resolution. Omitidos: "Documentary overseas" y "Trust small things" (Meta no deja promocionar reels con música con derechos).
+- **🟢 Retargeting · Siempre activa · 2027** (120258525011430196): conjunto RT $7/día desde el 1 ene. Video 60D + FB 365D + IG 365D + Web 180D, excluye WEB - Leads 180D. Anuncios con los creativos de diciembre (Six figure Foto, get_help, Finance save_40k).
+- **🟢 Leads · Ene 2027** (120258525011840196), desde el 4 ene:
+  - Entrepreneurs (120258525011880196) $20/día, 35-64: público v2 "Dueños + cargos" + Attorney, Attorney at Law, Lawyer, Chiropractor/Owner, General contractor, Independent Insurance Agent. 5 anuncios: get_help, Realtors 40k_less, Finance save_40k, Six figure Foto y Texto.
+  - 🟣 Contadores (120258525012960196) $12/día, interés Accounting, hasta el 15 abr. 5 anuncios: Entry, Intermedio, Avanzado, Save $30,000+, Carrusel.
+- Los anuncios de leads y retargeting reutilizan el creativo de diciembre (mismo post, likes y formulario).
+- Sin cambios: Interacción Holiday (pausada) y Leads Broad IF Dic 2026 (terminó el 21 dic).
