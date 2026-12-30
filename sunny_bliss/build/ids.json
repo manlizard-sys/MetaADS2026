@@ -383,6 +383,22 @@
     "drimg_drb_es_45": "4fd5064d10f4d1bf25ab546146d533b2",
     "drimg_drb_es_916": "5bab44b51d88ec0800da196555fba0be",
     "drcr_drb_es": "30358182383869191",
-    "drad_drb_es": "120255718562340640"
+    "drad_drb_es": "120255718562340640",
+    "si7img_sia_en_45": "8396a85c36c8d8b2ec49cee6f5225637",
+    "si7img_sia_en_916": "858e93a59e9fd6bc602babba4caaea32",
+    "si7cr_sia_en": "1856799379339719",
+    "si7ad_sia_en": "120255782474900640",
+    "si7img_sia_es_45": "0da7d7ada0ea1f050627c199a6e86b54",
+    "si7img_sia_es_916": "07ee29ee8c533d4135466ebb4467ea94",
+    "si7cr_sia_es": "2480109695853129",
+    "si7ad_sia_es": "120255782475650640",
+    "si7img_sib_en_45": "30ebca91720c20766f206c1a6b171edf",
+    "si7img_sib_en_916": "03b7699c14f3ce261a13411245e6ebd0",
+    "si7cr_sib_en": "1221470503747474",
+    "si7ad_sib_en": "120255782476310640",
+    "si7img_sib_es_45": "4261bdcd833753ab99ccdd07e544f31d",
+    "si7img_sib_es_916": "11275eae90a7325aa8d479f397347ea1",
+    "si7cr_sib_es": "1747160806753943",
+    "si7ad_sib_es": "120255782477670640"
   }
 }

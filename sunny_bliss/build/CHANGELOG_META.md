@@ -158,3 +158,9 @@ No old form or trigger was deleted or changed.
   - DR149A · trench · EN 120255718557730640 / ES 120255718558980640
   - DR149B · clogged · EN 120255718560600640 / ES 120255718562340640
 - Budget unchanged ($69/day leads ad set). Offer runs Dec 26 to Jan 2; auto-pause reminder for Jan 2 23:59 ET (trig_01SifgapsKm8zTMAUTwQoKNV).
+
+## 2026-12-29 (evening ET) · Silver Plan New Year ads created, PAUSED (approved by the user)
+- 4 ads in the leads ad set (120254888157690640), v5 Silver form (si), homeowners only, $150/yr (reg. $300), "January only". Logo and badge placed above the photo so no faces are covered. Script scripts/si_publish.py, images build/ads/si (real Slack photos).
+  - SI7A · tech + customer · EN 120255782474900640 / ES 120255782475650640
+  - SI7B · brazing · EN 120255782476310640 / ES 120255782477670640
+- Budget unchanged ($69/day). Activation reminder Jan 1 00:05 ET (trig_01NUqXZDAPUqVrFpD4Z76X8k); pause reminder Jan 31 23:59 ET (trig_01T6Jp9HyYEDnomTurdTgFAX).
