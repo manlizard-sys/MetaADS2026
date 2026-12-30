@@ -255,3 +255,10 @@ Todo solo EE. UU., sin Advantage+, presupuesto por conjunto. Script: `scripts/la
   - 🟣 Contadores (120258525012960196) $12/día, interés Accounting, hasta el 15 abr. 5 anuncios: Entry, Intermedio, Avanzado, Save $30,000+, Carrusel.
 - Los anuncios de leads y retargeting reutilizan el creativo de diciembre (mismo post, likes y formulario).
 - Sin cambios: Interacción Holiday (pausada) y Leads Broad IF Dic 2026 (terminó el 21 dic).
+
+## 2026-12-30 · Creativos New Year (aprobado por Manuel)
+- 3 creativos nuevos (Higgsfield, editados a partir de los de mejor desempeño en diciembre), en feed 4:5 y 9:16: `build/creatives/newyear2027/`.
+- Entrepreneurs: NY27 "New year, smarter hire" (Save $40,000), "Resolution #1: finally get help" y "Your 2027 resolution: a better hire" ($40,000 less, con texto general para dueños). Pausados los navideños: Finance save_40k, get_help y Realtors 40k_less.
+- Retargeting: NY27 Save $40,000 y Finally get help; pausados sus navideños.
+- Interacción: pausado "Less overwhelm" (gorro de Santa).
+- Mismo formulario (2199090954333696) y textos de diciembre; en get_help se quitó "Canadian time zones". Script: `scripts/launch_newyear_ene2027.py`.
