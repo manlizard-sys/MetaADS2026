@@ -26,12 +26,14 @@ const C = {
  en:{tag:'🎉 New Year special',hook:'Start 2027 worry-free',sub:'One plan keeps your AC and plumbing in shape all year.',plan:'Silver Maintenance Plan',price:'$150/yr',reg:'50% off · reg. $300',bullets:['2 AC tune-ups a year','1 plumbing visit','No dispatch fee','10% off repairs'],pill:'January only',call:'Call 305-239-4987',fine:'Annual plan. Lic. CAC1823405 · CFC1433145 · sunnybliss.com'},
  es:{tag:'🎉 Especial de Año Nuevo',hook:'Empieza el 2027 sin preocupaciones',sub:'Un solo plan cuida tu A/C y tu plomería todo el año.',plan:'Plan de Mantenimiento Silver',price:'$150/año',reg:'50% menos · antes $300',bullets:['2 mantenimientos de A/C','1 visita de plomería','Sin cargo por visita','10% menos en reparaciones'],pill:'Solo en enero',call:'Llama al 305-239-4987',fine:'Plan anual. Lic. CAC1823405 · CFC1433145 · sunnybliss.com'}
 };
-const PH={a:{src:'../../assets/slack/water_heater_customer.jpg',pos:'center 14%'},b:{src:'../../assets/slack/brazing_air_handler.jpg',pos:'70% 42%'}};
+const PH={a:{src:'../../assets/slack/water_heater_customer.jpg',pos:'center 10%',pos9:'center 12%'},b:{src:'../../assets/slack/brazing_air_handler.jpg',pos:'70% 22%',pos9:'70% 28%'}};
 function si(lang, r, v){
   const t=C[lang], tall=r==='r916', ph=PH[v];
   return `<div class="ad ${r}" style="background:var(--teal);color:#fff">
-    <div style="height:${tall?425:300}px;flex:none;background:url(${ph.src}) ${ph.pos}/cover;position:relative">
-      <img class="logo" src="../../assets/logo.png" alt="Sunny Bliss Plumbing &amp; Air"><span class="own">${OWN[lang]}</span>
+    <div style="height:${tall?104:90}px;flex:none;position:relative">
+      <img class="logo" src="../../assets/logo.png" alt="Sunny Bliss Plumbing &amp; Air" style="top:${tall?14:10}px;height:${tall?72:64}px"><span class="own" style="top:${tall?30:22}px">${OWN[lang]}</span>
+    </div>
+    <div style="height:${tall?341:224}px;flex:none;background:url(${ph.src}) ${tall?ph.pos9:ph.pos}/cover;position:relative">
       <span style="position:absolute;left:18px;bottom:14px;background:var(--orange);color:#fff;font:900 14px 'Nunito';letter-spacing:1px;text-transform:uppercase;padding:8px 12px;border-radius:12px">${t.tag}</span>
     </div>
     <div style="height:8px;flex:none;background:var(--orange)"></div>
