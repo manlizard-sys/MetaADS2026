@@ -262,3 +262,9 @@ Todo solo EE. UU., sin Advantage+, presupuesto por conjunto. Script: `scripts/la
 - Retargeting: NY27 Save $40,000 y Finally get help; pausados sus navideños.
 - Interacción: pausado "Less overwhelm" (gorro de Santa).
 - Mismo formulario (2199090954333696) y textos de diciembre; en get_help se quitó "Canadian time zones". Script: `scripts/launch_newyear_ene2027.py`.
+
+## 2026-12-30 · Revisión de coherencia creativo/copy (pedido de Manuel)
+- Revisados todos los anuncios activos de enero (Entrepreneurs, Retargeting, Contadores; awareness e interacción usan el texto del propio post).
+- Corregido "$40,000 less" NY27: título → "A hire that costs $40,000 less" (igual a la imagen); descripción de realtors → "Free 30-min call · No commitment". Nuevo ad 120258526242760196, pausado 120258525346720196.
+- Corregido "New year, smarter hire" NY27: el texto era para asesores financieros; ahora repite la tabla de la imagen (costo, tiempo, reemplazo, idioma). ENT 120258526244660196 y RT 120258526245470196; pausados 120258525344450196 y 120258525344890196.
+- Sin cambios: get_help NY27, Six figure (Foto/Texto) y los 5 de Contadores (tarifas, BLS y "Only for accountants & tax preparers" coinciden con la imagen). Script: `scripts/fix_newyear_copy.py`.
