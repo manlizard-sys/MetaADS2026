@@ -172,3 +172,7 @@ No old form or trigger was deleted or changed.
   - RT B · SB customers (PCust) + website visitors 180d, $12/day (120255789725580640): sb ads EN 120255789730570640 / ES 120255789734560640, v5 panel form.
 - Awareness ad set $17 to $7/day. Total stays $96/day max ($69 leads + $7 awareness + $20 retargeting); ZIP test already paused since Dec 22.
 - IAQ6 ES (120255519282940640) to be paused on Jan 1 with the Silver activation (trig_01NUqXZDAPUqVrFpD4Z76X8k).
+
+## 2027-01-01 (12:05 am ET) · Silver New Year ads live, IAQ6 ES paused (approved by the user on Dec 30)
+- SI7A EN/ES and SI7B EN/ES set ACTIVE; review passed, effective_status ACTIVE. Pause reminder Jan 31 23:59 ET.
+- IAQ6 ES (120255519282940640) PAUSED (73% renters Dec 16-29). Budgets unchanged: leads $69, awareness $7, retargeting $20.
