@@ -268,3 +268,8 @@ Todo solo EE. UU., sin Advantage+, presupuesto por conjunto. Script: `scripts/la
 - Corregido "$40,000 less" NY27: título → "A hire that costs $40,000 less" (igual a la imagen); descripción de realtors → "Free 30-min call · No commitment". Nuevo ad 120258526242760196, pausado 120258525346720196.
 - Corregido "New year, smarter hire" NY27: el texto era para asesores financieros; ahora repite la tabla de la imagen (costo, tiempo, reemplazo, idioma). ENT 120258526244660196 y RT 120258526245470196; pausados 120258525344450196 y 120258525344890196.
 - Sin cambios: get_help NY27, Six figure (Foto/Texto) y los 5 de Contadores (tarifas, BLS y "Only for accountants & tax preparers" coinciden con la imagen). Script: `scripts/fix_newyear_copy.py`.
+
+## 2027-01-01 · Ajuste de presupuesto (aprobado por Manuel: "Si porfa")
+- Retargeting (120258525011480196): $7 → $3/día. En las primeras ~10 h gastó $5.94 en 71 personas (CPM $73), un público caliente muy pequeño.
+- Awareness (120258525005730196): $7 → $11/día. CPM $0.89; hace crecer el público de retargeting.
+- Total diario sin cambio ($19 en siempre activas).
